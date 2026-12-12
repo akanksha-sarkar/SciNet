@@ -95,3 +95,25 @@ reproduces the paper's small-world results. On this ~2k-node network, though, th
 saturates, so δw can be fitted only on the early part of the curve (δw* ≈ 17). At that
 value the walk is far burstier than the literature, which is indistinguishable from its
 locally reshuffled null.
+
+### Structure-preserving ERRW variant
+
+`experiments/signaling-innovation-errw-weighted/` reruns the ERRW on the claim graph with
+parallel edges collapsed into one edge weighted by multiplicity (w⁰ = number of KG edges
+between the pair, not 1), and every walk starting at the earliest paper's first concept
+(`SRC@orth`, kremer1991). It includes a 2×2 ablation of the two changes.
+
+```sh
+cd experiments/signaling-innovation-errw-weighted
+python3 run.py && python3 frozen.py && python3 plots.py
+```
+
+Headline: with both changes, a plain random walk (δw* ≈ 0) matches the literature's early
+β (0.865 ± 0.002 vs 0.868), so reinforcement is no longer needed. The walk still saturates
+the finite graph, and on this sparse graph (⟨k⟩ ≈ 4) it is bursty even without
+reinforcement, unlike the literature. The *order* in which it discovers concepts matches
+the literature only at Spearman ρ ≈ 0.3 per walk (0.47 in expectation). That is no better
+than ranking by node strength, and it finds late-arriving hubs (mTORC1, YAP1, PD-L1) far
+too early. On graphs frozen at 2005/2010/2015, so no future information
+leaks in, a walk predicts where the next five years' new concepts attach (AUC ≈ 0.69)
+exactly as well as node strength, and no better.

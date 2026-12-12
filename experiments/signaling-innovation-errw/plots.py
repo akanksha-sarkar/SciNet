@@ -3,6 +3,7 @@
   fig2_sw.png        beta vs dw on the paper's small-world nets (simulator check, paper Fig. 2b)
   fig_beta_dw.png    beta vs dw on the signaling substrates vs the empirical beta
   fig3_heaps.png     S(t): literature vs plain RW vs ERRW at the fitted dw* (paper Fig. 3c)
+  fig3_heaps_no_rw.png  same, without the plain-RW line
   fig4_corr.png      f(dt), repeated windows, H(n) vs glob/loc nulls (paper Fig. 4)
 """
 from __future__ import annotations
@@ -104,27 +105,29 @@ def fig_beta_dw():
     save(fig, "fig_beta_dw.png")
 
 
-def fig_heaps():
+def fig_heaps(with_rw: bool = True):
     t1, fit = load("table1"), load("fit")
     S = np.array(t1["sequences"]["distinct"]["S"])
     T = len(S)
     labels, edges = run.substrates()["cooccurrence"]
-    rw, _ = errw.simulate(errw.Graph(len(labels), edges), T, 0.0, run.REPS, 3)
     f = fit["cooccurrence/distinct/early"]
     t = np.arange(1, T + 1)
     fig, ax = plt.subplots(figsize=(5, 3.6))
     ax.loglog(t, S, color=INK, label=f"literature (β = {t1['sequences']['distinct']['beta']['full']:.2f})")
-    ax.loglog(t, rw, color=BLUE, label="random walk, δw = 0")
-    ax.loglog(t, f["S_mean"], color=ORANGE, label=f"ERRW, δw* = {f['dw']:.3g}")
+    if with_rw:
+        rw, _ = errw.simulate(errw.Graph(len(labels), edges), T, 0.0, run.REPS, 3)
+        ax.loglog(t, rw, color=BLUE, label="random walk, δw = 0")
+    ax.loglog(t, f["S_mean"], color=ORANGE if with_rw else BLUE, label=f"ERRW, δw* = {f['dw']:.3g}")
     ax.axvline(1000, color=NEUTRAL, lw=1, ls=":")
     ax.text(1050, 3, "early-fit\nwindow ends", color=INK2, fontsize=8)
     ax.axhline(len(labels), color=NEUTRAL, lw=1, ls=":")
     ax.text(150, len(labels) * 1.12, f"N = {len(labels):,} (network size)", color=INK2, fontsize=8)
     ax.set_xlabel("t (concept tokens / walk steps)")
     ax.set_ylabel("S(t), distinct concepts")
-    ax.set_title("Heaps' law: literature vs walks on the co-occurrence net")
+    if with_rw:
+        ax.set_title("Heaps' law: literature vs walks on the co-occurrence net")
     ax.legend(loc="upper left")
-    save(fig, "fig3_heaps.png")
+    save(fig, "fig3_heaps.png" if with_rw else "fig3_heaps_no_rw.png")
 
 
 def fig_corr():
@@ -163,4 +166,5 @@ if __name__ == "__main__":
     fig_sw()
     fig_beta_dw()
     fig_heaps()
+    fig_heaps(with_rw=False)
     fig_corr()
