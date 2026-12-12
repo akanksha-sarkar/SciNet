@@ -105,7 +105,7 @@ between the pair, not 1), and every walk starting at the earliest paper's first 
 
 ```sh
 cd experiments/signaling-innovation-errw-weighted
-python3 run.py && python3 frozen.py && python3 plots.py
+python3 run.py && python3 frozen.py && python3 synthetic.py && python3 synthetic_large.py && python3 plots.py
 ```
 
 Headline: with both changes, a plain random walk (δw* ≈ 0) matches the literature's early
@@ -116,4 +116,9 @@ the literature only at Spearman ρ ≈ 0.3 per walk (0.47 in expectation). That 
 than ranking by node strength, and it finds late-arriving hubs (mTORC1, YAP1, PD-L1) far
 too early. On graphs frozen at 2005/2010/2015, so no future information
 leaks in, a walk predicts where the next five years' new concepts attach (AUC ≈ 0.69)
-exactly as well as node strength, and no better.
+exactly as well as node strength, and no better. Synthetic control graphs (Watts–Strogatz /
+Holme–Kim × ⟨k⟩ 4/16 × low/high clustering × four integer-weight schemes) show the claim
+graph behaves like its own degree sequence, and that on every topology, fitting β forces a
+bursty walk that the literature does not show. On six large (N = 50,000) graphs the full-curve fit,
+impossible on the 2k-node graph, works. Mean degree sets the reinforcement needed and
+clustering lowers it, but every fitted walk still revisits concepts within 2–4 steps.

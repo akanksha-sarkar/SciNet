@@ -6,6 +6,12 @@
                    primary variant at dw = 0 (its best fit; no dw > 0 reaches the target)
   fig5_order.png   walk discovery order vs the literature's order, with graph-only baselines
   fig6_frozen.png  frozen-graph test (frozen.py): where new concepts attach, walk vs baselines
+  fig7_synthetic_beta.png     beta(dw) on the synthetic control graphs (synthetic.py)
+  fig8_synthetic_summary.png  beta(0), burstiness at dw = 0 and dw*, order-vs-strength per graph
+  fig9_large_heaps.png        N = 50,000 graphs (synthetic_large.py): local Heaps' slope over 10^5 steps
+  fig10_large_summary.png     N = 50,000 graphs: beta(0), dw*, burstiness, and N = 1,773 vs 50,000
+  fig11_frozen_length.png     frozen-graph test vs walk length (frozen.py length sweep)
+  fig12_frozen_start.png      frozen-graph test vs walk length for 1-, 2- and 3-year start windows
 """
 from __future__ import annotations
 
@@ -292,9 +298,297 @@ def fig_frozen():
     save(fig, "fig6_frozen.png")
 
 
+W_STYLE = {  # weighting -> (color, marker, label)
+    "unit": (BLUE, "o", "unit"),
+    "claim iid": (ORANGE, "s", "claim-like, random placement"),
+    "claim + deg": (AQUA, "^", "claim-like, degree-linked"),
+    "zipf": (YELLOW, "D", "Zipf α = 2 (heavier)"),
+    "actual": (INK, "*", "actual claim multiplicities"),
+}
+SYN_LAYOUT = [["ws4_lo", "ws4_hi", "ws16_lo", "ws16_hi", "claim_cm"],
+              ["hk4_lo", "hk4_hi", "hk16_lo", "hk16_hi", "claim"]]
+
+
+def fig_synthetic_beta():
+    syn = sub.load_json("synthetic")
+    topo = {t["key"]: t for t in syn["topologies"]}
+    fig, axes = plt.subplots(2, 5, figsize=(16, 6.4), sharex=True, sharey=True)
+    for r, row in enumerate(SYN_LAYOUT):
+        for c, key in enumerate(row):
+            ax = axes[r, c]
+            for run in [x for x in syn["runs"] if x["topology"] == key]:
+                color, marker, lab = W_STYLE[run["weights"]]
+                cv = run["beta_curve"]
+                ax.plot([x["dw"] if x["dw"] > 0 else ZERO_X for x in cv], [x["early"] for x in cv],
+                        "-", marker=marker, color=color, ms=4 if marker != "*" else 7, lw=1.4, label=lab)
+            ax.axhline(syn["target_early"], color=INK, lw=1, ls="--")
+            t = topo[key]
+            ax.set_title(f"{t['label']}\nC = {t['C']:.2f}, L = {t['L']:.1f}, degree CV = {t['k_cv']:.2f}",
+                         fontsize=8.5)
+            ax.set_xscale("log")
+            ax.set_xticks([ZERO_X, 1e-2, 1, 100], ["0", "0.01", "1", "100"])
+            ax.set_ylim(0, 1.02)
+            if c == 0:
+                ax.set_ylabel("β, t ∈ [10, 1000]")
+            if r == 1:
+                ax.set_xlabel("δw")
+    axes[0, 0].text(ZERO_X * 1.3, syn["target_early"] - 0.07, "literature", fontsize=7.5, color=INK2)
+    handles = [plt.Line2D([], [], color=W_STYLE[w][0], marker=W_STYLE[w][1], lw=1.4,
+                          ms=5 if w != "actual" else 8, label=W_STYLE[w][2]) for w in W_STYLE]
+    fig.legend(handles=handles, loc="lower center", ncol=5, fontsize=8, bbox_to_anchor=(0.5, -0.04))
+    fig.suptitle("β(δw) on synthetic graphs, N = 1,773, T = 4,471, 100 random-start walks per point "
+                 "(top: Watts–Strogatz, homogeneous degrees; bottom: Holme–Kim, scale-free)",
+                 color=INK2, fontsize=9)
+    fig.tight_layout(rect=(0, 0.03, 1, 1))
+    save(fig, "fig7_synthetic_beta.png")
+
+
+def fig_synthetic_summary():
+    syn = sub.load_json("synthetic")
+    keys = [k for row in SYN_LAYOUT for k in row]
+    keys = [k for k in keys if k.startswith("ws")] + [k for k in keys if k.startswith("hk")] + ["claim_cm", "claim"]
+    topo = {t["key"]: t for t in syn["topologies"]}
+    y = {k: i for i, k in enumerate(keys[::-1])}
+    off = {w: (i - 2) * 0.13 for i, w in enumerate(W_STYLE)}
+    fig, axes = plt.subplots(1, 4, figsize=(16, 4.8), sharey=True)
+    for run in syn["runs"]:
+        k, w = run["topology"], run["weights"]
+        color, marker, _ = W_STYLE[w]
+        yy = y[k] + off[w]
+        ms = 6 if marker != "*" else 9
+        axes[0].plot(run["beta0"]["early"], yy, marker, color=color, ms=ms)
+        b = run["burst"]
+        axes[1].plot(b["median_dt"] / b["median_dt_loc"], yy, marker, color=color, ms=ms)
+        if run["burst_at_dw_star"]:
+            b = run["burst_at_dw_star"]
+            axes[2].plot(b["median_dt"] / b["median_dt_loc"], yy, marker, color=color, ms=ms)
+        else:
+            axes[2].plot(1.6, yy, marker, ms=ms, mfc="none", mec=color, mew=1)
+        axes[3].plot(run["order"]["rho_expected_vs_strength"], yy, marker, color=color, ms=ms)
+    axes[0].axvline(syn["target_early"], color=INK, lw=1, ls="--")
+    axes[0].set_xlabel("β at δw = 0 (literature: dashed)")
+    axes[0].set_title("(a) Exploration speed, no reinforcement")
+    for ax, title in [(axes[1], "(b) Burstiness at δw = 0"), (axes[2], "(c) Burstiness at fitted δw* (hollow: none)")]:
+        ax.set_xscale("log")
+        ax.axvline(282 / 291, color=INK, lw=1, ls="--")
+        ax.set_xlim(0.008, 2.2)
+        ax.set_xlabel("median return time ÷ loc null's (literature: dashed)")
+        ax.set_title(title)
+    axes[3].set_xlabel("Spearman ρ, expected walk order vs strength")
+    axes[3].set_xlim(0, 1)
+    axes[3].set_title("(d) Is the walk's order just strength?")
+    axes[0].set_yticks(list(y.values()), [f"{topo[k]['label']}  (C = {topo[k]['C']:.2f})" for k in y])
+    for ax in axes:
+        ax.grid(axis="y", visible=False)
+        for k in ("hk4_lo", "claim_cm"):
+            ax.axhline(y[k] + 0.5, color=GRID, lw=1)
+    handles = [plt.Line2D([], [], ls="", color=W_STYLE[w][0], marker=W_STYLE[w][1],
+                          ms=6 if w != "actual" else 9, label=W_STYLE[w][2]) for w in W_STYLE]
+    fig.legend(handles=handles, loc="lower center", ncol=5, fontsize=8, bbox_to_anchor=(0.5, -0.05))
+    fig.suptitle("Synthetic controls: what each graph property does to the walk", color=INK2, fontsize=9)
+    fig.tight_layout(rect=(0, 0.03, 1, 1))
+    save(fig, "fig8_synthetic_summary.png")
+
+
+# large graphs: colour = family and mean degree, dash = clustering
+L_STYLE = {"hk4": (BLUE, "HK ⟨k⟩=4"), "hk16": (ORANGE, "HK ⟨k⟩=16"), "ws16": (AQUA, "WS ⟨k⟩=16")}
+
+
+def _lstyle(key):
+    fam, lvl = key.split("_")
+    return L_STYLE[fam][0], "-" if lvl == "lo" else "--"
+
+
+def fig_large_heaps():
+    lg = sub.load_json("synthetic_large")
+    t = np.array(lg["checkpoints"])
+    topo = {x["key"]: x for x in lg["topologies"]}
+    fig, axes = plt.subplots(1, 3, figsize=(15, 4.3), sharey=False)
+    for ax, scheme, title in [(axes[0], "unit", "(a) Local exponent, unit weights, δw = 0"),
+                              (axes[1], "zipf", "(b) Local exponent, Zipf weights, δw = 0")]:
+        for run in [r for r in lg["runs"] if r["weights"] == scheme]:
+            color, ls = _lstyle(run["topology"])
+            sl = np.convolve(np.array(run["long"]["0"]["local_slope"]), np.ones(9) / 9, mode="same")
+            keep = (t >= 30) & (t <= t[-5])  # trim the smoothing window's edges
+            ax.semilogx(t[keep], sl[keep], ls, color=color, lw=1.8,
+                        label=f"{topo[run['topology']]['label']} (C = {topo[run['topology']]['C']:.2f})")
+        ax.axhline(lg["target"]["full"], color=INK, lw=1, ls=":")
+        ax.axvline(lg["T_lit"], color=NEUTRAL, lw=1, ls=":")
+        ax.text(lg["T_lit"] * 1.1, 0.42, "literature\nlength", fontsize=7.5, color=INK2)
+        ax.text(35, lg["target"]["full"] - 0.035, "literature β", fontsize=7.5, color=INK2)
+        ax.set_ylim(0.4, 1.02)
+        ax.set_xlabel("t (walk steps)")
+        ax.set_ylabel("local slope d log S / d log t")
+        ax.set_title(title)
+    axes[0].legend(loc="lower left", fontsize=7.5)
+    fig.text(0.01, -0.02, "Local slope smoothed over 9 log-spaced checkpoints.", fontsize=7.5, color=INK2)
+    ax = axes[2]
+    for run in [r for r in lg["runs"] if r["weights"] == "unit"]:
+        color, ls = _lstyle(run["topology"])
+        ax.loglog(t, np.array(run["long"]["0"]["S"]), ls, color=color, lw=1.8)
+    ax.loglog(t, t, color=NEUTRAL, lw=1, ls=":")
+    ax.text(30, 60, "S = t", color=INK2, fontsize=7.5)
+    ax.axhline(50_000, color=NEUTRAL, lw=1, ls=":")
+    ax.text(12, 58_000, "N = 50,000", color=INK2, fontsize=7.5)
+    ax.set_ylim(1, 1.5e5)
+    ax.set_xlabel("t (walk steps)")
+    ax.set_ylabel("S(t), distinct nodes")
+    ax.set_title("(c) Heaps' curves, unit weights, δw = 0")
+    fig.suptitle("Large synthetic graphs (N = 50,000): how fast a plain random walk keeps discovering "
+                 "(mean of 16 walks of 10⁵ steps; solid = low clustering, dashed = high)", color=INK2, fontsize=9)
+    fig.tight_layout()
+    save(fig, "fig9_large_heaps.png")
+
+
+def fig_large_summary():
+    lg = sub.load_json("synthetic_large")
+    small = {(r["topology"], r["weights"]): r for r in sub.load_json("synthetic")["runs"]}
+    topo = {x["key"]: x for x in lg["topologies"]}
+    keys = [x["key"] for x in lg["topologies"]]
+    y = {k: i for i, k in enumerate(keys[::-1])}
+    mk = {"unit": ("o", "unit weights"), "zipf": ("D", "Zipf weights")}
+    off = {"unit": 0.12, "zipf": -0.12}
+    fig, axes = plt.subplots(1, 4, figsize=(16, 4.2), sharey=True)
+    for run in lg["runs"]:
+        k, w = run["topology"], run["weights"]
+        color, _ = _lstyle(k)
+        m, _ = mk[w]
+        yy = y[k] + off[w]
+        axes[0].plot(run["fit_curve"][0]["full"], yy, m, color=color, ms=7)
+        d = run["dw_star"]["full"]
+        if d is not None:
+            axes[1].plot(d, yy, m, color=color, ms=7)
+        else:
+            axes[1].plot(0.1, yy, m, ms=7, mfc="none", mec=color, mew=1.4)
+        axes[2].plot(run["burst0"]["median_dt"], yy, m, ms=7, mfc="none", mec=color, mew=1.6)
+        if run["burst_star"]:
+            axes[2].plot(run["burst_star"]["median_dt"], yy, m, color=color, ms=7)
+        if (k, w) in small:
+            axes[3].plot(small[(k, w)]["beta0"]["early"], yy, m, ms=7, mfc="none", mec=color, mew=1.6)
+            axes[3].annotate("", xy=(run["fit_curve"][0]["early"], yy),
+                             xytext=(small[(k, w)]["beta0"]["early"], yy),
+                             arrowprops=dict(arrowstyle="->", color=color, lw=1.2))
+            axes[3].plot(run["fit_curve"][0]["early"], yy, m, color=color, ms=7)
+    axes[0].axvline(lg["target"]["full"], color=INK, lw=1, ls="--")
+    axes[0].set_xlabel("β over the full literature-length walk,\nδw = 0")
+    axes[0].set_title("(a) Exploration speed (literature: dashed)")
+    axes[1].set_xscale("log")
+    axes[1].set_xlim(0.07, 50)
+    axes[1].set_xlabel("δw* for literature full-curve β\n(hollow: none)")
+    axes[1].set_title("(b) Reinforcement needed")
+    axes[2].set_xscale("log")
+    axes[2].axvline(282, color=INK, lw=1, ls="--")
+    axes[2].set_xlim(1, 600)
+    axes[2].set_xlabel("median steps between repeat visits\n(literature: dashed, 282)")
+    axes[2].set_title("(c) Return time: hollow δw = 0, filled δw*")
+    axes[3].set_xlabel("β on t ∈ [10, 1000],\nδw = 0")
+    axes[3].set_title("(d) Size effect: N = 1,773 (hollow) → 50,000")
+    axes[0].set_yticks(list(y.values()), [f"{topo[k]['label']}  (C = {topo[k]['C']:.2f})" for k in y])
+    for ax in axes:
+        ax.grid(axis="y", visible=False)
+    handles = [plt.Line2D([], [], ls="", marker=mk[w][0], color=INK2, ms=7, label=mk[w][1]) for w in mk]
+    fig.legend(handles=handles, loc="lower center", ncol=2, fontsize=8, bbox_to_anchor=(0.5, -0.04))
+    fig.suptitle("Large synthetic graphs (N = 50,000), walks of the literature's length T = 4,471",
+                 color=INK2, fontsize=9)
+    fig.tight_layout(rect=(0, 0.03, 1, 1))
+    save(fig, "fig10_large_summary.png")
+
+
+def fig_frozen_length():
+    fz = sub.load_json("frozen")
+    sw = fz["length_sweep_pooled"]
+    Ls = np.array(fz["sweep_lengths"], dtype=float)
+    x = np.where(Ls == 0, 0.4, Ls)  # L = 0 (start only) drawn left of L = 1
+    ticks = ([0.4, 1, 10, 100, 1000, 10000], ["start\nonly", "1", "10", "100", "1,000", "10,000"])
+    fig, axes = plt.subplots(1, 3, figsize=(15, 4.2))
+
+    a = axes[0]
+    ex = fz["length_sweep_exact_pooled"]["1y"]
+    for i, (shade, r) in enumerate(zip(CUTOFF_SHADES, fz["cutoffs"])):
+        a.semilogx(x, [row["auc"][i] for row in ex], "-o", color=shade, ms=4,
+                   label=f"G_{r['t']} → {r['window']}")
+        a.axhline(r["predictors"]["strength"]["auc"], color=shade, lw=1, ls=":")
+        m = next(row for row in r["length_sweep_exact"]["1y"] if row["matched"])
+        a.plot(m["L"], m["auc"], "o", ms=10, mfc="none", mec=shade, mew=1.5)
+    a.set_xticks(*ticks)
+    a.set_xlabel("walk length L (steps)")
+    a.set_ylabel("AUC for future entry points")
+    a.set_title("(a) δw = 0 (exact), per cutoff\n(dotted: strength; ring: the matched length used before)", fontsize=9)
+    a.legend(loc="lower right", fontsize=7.5)
+
+    b = axes[1]
+    for rows, color, lab in [(ex, BLUE, "δw = 0 (exact expectation)"), (sw["3"], ORANGE, "δw = 3 (300 walks)")]:
+        b.fill_between(x, [r["d_lo"] for r in rows], [r["d_hi"] for r in rows], color=color, alpha=0.15, lw=0)
+        b.semilogx(x, [r["d_mean"] for r in rows], "-o", color=color, ms=4, label=lab)
+    b.axhline(0, color=INK, lw=1, ls="--")
+    b.text(0.45, 0.004, "= strength", fontsize=7.5, color=INK2)
+    b.set_xticks(*ticks)
+    b.set_xlabel("walk length L (steps)")
+    b.set_ylabel("AUC − strength's AUC (pooled, 95% CI)")
+    b.set_title("(b) Gain over strength, mean of 3 cutoffs")
+    b.legend(loc="lower right", fontsize=7.5)
+
+    c = axes[2]
+    for rows, color, lab in [(ex, BLUE, "δw = 0 (exact)"), (sw["3"], ORANGE, "δw = 3 (300 walks)")]:
+        c.semilogx(x, [np.mean(r["rho_strength"]) for r in rows], "-o", color=color, ms=4, label=lab)
+    c.set_xticks(*ticks)
+    c.set_ylim(0, 1)
+    c.set_xlabel("walk length L (steps)")
+    c.set_ylabel("Spearman ρ, visit counts vs strength")
+    c.set_title("(c) How much the walk's scores are just strength")
+    c.legend(loc="lower right", fontsize=7.5)
+    fig.suptitle("Frozen-graph test vs walk length: walks starting from year-t concepts "
+                 "(δw = 0: exact expected visits; δw = 3: 300 walks, scored from prefixes)",
+                 color=INK2, fontsize=9, y=1.02)
+    fig.tight_layout()
+    save(fig, "fig11_frozen_length.png")
+
+
+def fig_frozen_start():
+    fz = sub.load_json("frozen")
+    ex = fz["length_sweep_exact_pooled"]
+    Ls = np.array(fz["sweep_lengths"], dtype=float)
+    x = np.where(Ls == 0, 0.4, Ls)
+    ticks = ([0.4, 1, 10, 100, 1000, 10000], ["start\nonly", "1", "10", "100", "1k", "10k"])
+    win = [("1y", BLUE, "o", "year t only"), ("2y", ORANGE, "s", "years t−1…t"), ("3y", AQUA, "^", "years t−2…t")]
+    fig, axes = plt.subplots(1, 4, figsize=(17, 4.0), gridspec_kw={"width_ratios": [1.3, 1, 1, 1]})
+    a = axes[0]
+    for key, color, mk, lab in win:
+        rows = ex[key]
+        a.fill_between(x, [r["d_lo"] for r in rows], [r["d_hi"] for r in rows], color=color, alpha=0.12, lw=0)
+        a.semilogx(x, [r["d_mean"] for r in rows], "-", marker=mk, color=color, ms=4, label=f"start: {lab}")
+    a.axhline(0, color=INK, lw=1, ls="--")
+    a.text(0.45, 0.004, "= strength", fontsize=7.5, color=INK2)
+    a.set_xticks(*ticks)
+    a.set_xlabel("walk length L (steps)")
+    a.set_ylabel("AUC − strength's AUC (pooled, 95% CI)")
+    a.set_title("(a) Gain over strength, mean of 3 cutoffs")
+    a.legend(loc="lower right", fontsize=7.5)
+    for ax, (i, r) in zip(axes[1:], enumerate(fz["cutoffs"])):
+        for key, color, mk, lab in win:
+            ax.semilogx(x, [row["auc"][i] for row in ex[key]], "-", marker=mk, color=color, ms=3.5)
+        ax.axhline(r["predictors"]["strength"]["auc"], color=INK, lw=1, ls=":")
+        ax.set_xticks(*ticks)
+        ax.set_ylim(0.52, 0.75)
+        ax.set_xlabel("walk length L (steps)")
+        ax.set_title(f"({'bcd'[i]}) G_{r['t']} → {r['window']}")
+        if i == 0:
+            ax.set_ylabel("AUC (dotted: strength)")
+    fig.suptitle("Where the walk starts: concepts from the last 1, 2 or 3 years of papers "
+                 "(δw = 0, exact expected visits)", color=INK2, fontsize=9, y=1.02)
+    fig.tight_layout()
+    save(fig, "fig12_frozen_start.png")
+
+
 if __name__ == "__main__":
     fig_beta_dw()
     fig_heaps()
     fig_corr()
     fig_order()
     fig_frozen()
+    fig_synthetic_beta()
+    fig_synthetic_summary()
+    fig_large_heaps()
+    fig_large_summary()
+    fig_frozen_length()
+    fig_frozen_start()

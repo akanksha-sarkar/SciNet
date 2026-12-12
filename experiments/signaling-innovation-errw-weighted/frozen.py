@@ -28,6 +28,13 @@ G_t:
   hops from focus      shortest-path distance from the nearest year-t concept (closer = higher)
   random
 
+Walk-length sweep: the same comparison for walks of 0 (start only) to 10,000 steps, at
+dw = 0 and 3, scored from prefixes of 300 walks of 10,000 steps per cutoff. Repeated at
+dw = 0 with wider start windows: concept tokens of papers from the last 2 and 3 years.
+At dw = 0 the expected visit counts are also computed exactly (start distribution times
+powers of the transition matrix), which removes the sampling noise of 300 walks; this
+matters most for short walks.
+
 Metrics over K_t: AUC for "is an entry point", Spearman rho with the number of new concepts
 entering via each node, and hit@k = share of anchored new concepts with an entry point
 among the predictor's top-k nodes.
@@ -41,7 +48,7 @@ from collections import defaultdict
 
 import networkx as nx
 import numpy as np
-from scipy import stats
+from scipy import sparse, stats
 
 import substrate as sub
 import werrw
@@ -53,6 +60,10 @@ REPS = 300
 DWS = [0.0, 0.3, 3.0, 30.0]
 HIT_K = [10, 25, 50, 100, 200]
 N_BOOT = 1000
+SWEEP_LENGTHS = [0, 1, 3, 10, 30, 100, 300, 1000, 3000, 10000]
+SWEEP_DWS = [0.0, 3.0]
+SWEEP_REPS = 300
+START_YEARS = [2, 3]  # extra start windows: papers from the last 2 / 3 years
 
 
 def papers() -> tuple[list[str], dict[str, int], dict[str, list[tuple[str, str]]]]:
@@ -135,7 +146,7 @@ def run_cutoff(t, keys, year, edges, rng) -> dict:
     positive = count > 0
 
     # the field's focus at t: concept tokens of year-t papers (distinct per paper)
-    focus = [idx[x] for k in keys if year[k] == t for x in concepts(edges[k]) if x in idx]
+    focus = focus_tokens(keys, year, edges, idx, t, 1)
     recent = np.zeros(n)
     for k in keys:
         if t - RECENT < year[k] <= t:
@@ -188,6 +199,91 @@ def run_cutoff(t, keys, year, edges, rng) -> dict:
     w0 = scores["walk δw=0"]
     out["rho_walk0_vs_strength"] = float(stats.spearmanr(w0, g.strengths)[0])
     out["rho_walk0_vs_recent"] = float(stats.spearmanr(w0, recent)[0])
+    # separate generator so the results above do not depend on whether the sweep runs
+    out["length_sweep"] = length_sweep(g, focus, T, positive, count, np.random.default_rng(7000 + t))
+    # wider start windows: concept tokens of papers in the last 2 and 3 years, dw = 0 only
+    out["length_sweep_starts"] = {}
+    for yrs in START_YEARS:
+        f = focus_tokens(keys, year, edges, idx, t, yrs)
+        out[f"focus_tokens_{yrs}y"] = len(f)
+        out["length_sweep_starts"][f"{yrs}y"] = length_sweep(
+            g, f, T, positive, count, np.random.default_rng(7000 + 100 * yrs + t), dws=[0.0])["0"]
+    # exact expected visits at dw = 0 (no sampling noise), for every start window
+    out["length_sweep_exact"] = {
+        f"{yrs}y": exact_length_sweep(g, focus_tokens(keys, year, edges, idx, t, yrs), T, positive,
+                                      count, np.random.default_rng(7500 + t))
+        for yrs in [1, *START_YEARS]}
+    return out
+
+
+def exact_length_sweep(g, focus, T, positive, count, rng) -> list[dict]:
+    """Like length_sweep at dw = 0, but with the expected visit counts instead of a
+    300-walk estimate. With no reinforcement the walk is a Markov chain with transition
+    matrix P = D^-1 W, so the expected visits over the first L steps are
+    sum_{s=0..L} p0 P^s, where p0 is the start distribution (each focus token equally
+    likely). At L = 0 this is p0 itself, so with a 3-year window the ranking is exactly
+    the "recent attention" baseline."""
+    n = g.n
+    rows_i = np.repeat(np.arange(n), [len(x) for x in g.nbr])
+    W = sparse.csr_matrix((np.concatenate(g.w0), (rows_i, np.concatenate(g.nbr))), shape=(n, n))
+    P = sparse.diags(1 / g.strengths) @ W
+    PT = P.T.tocsr()
+    p = np.bincount(focus, minlength=n) / len(focus)
+    lengths = sorted(set(SWEEP_LENGTHS) | {T})
+    want = set(lengths)
+    strength = g.strengths
+    boots = [b for b in (rng.integers(n, size=n) for _ in range(N_BOOT))
+             if positive[b].any() and not positive[b].all()]
+    base = [auc(strength[b], positive[b]) for b in boots]
+    rows, v = [], p.copy()
+    for L in range(lengths[-1] + 1):
+        if L > 0:
+            p = PT @ p
+            v += p
+        if L in want:
+            rows.append({"L": L, "matched": L == T, "auc": auc(v, positive),
+                         "rho_count": float(stats.spearmanr(v, count)[0]),
+                         "rho_strength": float(stats.spearmanr(v, strength)[0]),
+                         "draws": [auc(v[b], positive[b]) - s for b, s in zip(boots, base)]})
+    return rows
+
+
+def focus_tokens(keys, year, edges, idx, t, years_back) -> list[int]:
+    """Concept tokens (distinct per paper) of papers with year in (t - years_back, t], as
+    G_t node indices. A walk starts at a uniform draw from this list, so a concept is
+    weighted by how many of those papers mention it."""
+    return [idx[x] for k in keys if t - years_back < year[k] <= t
+            for x in concepts(edges[k]) if x in idx]
+
+
+def length_sweep(g, focus, T, positive, count, rng, dws=None) -> dict:
+    """Walk-length sweep. For each dw in SWEEP_DWS, run SWEEP_REPS walks of the longest
+    length from the field's focus. A walk's first L steps are themselves an L-step walk
+    (the dynamics are causal), so every length is scored from prefixes of the same walks.
+    Score at length L = mean visits over the first L steps plus the start (L = 0: the start
+    distribution alone). Each length gets AUC, rho with the entry count, rho with strength,
+    and paired bootstrap draws of AUC - AUC(strength) on shared node resamples."""
+    n = g.n
+    lengths = sorted(set(SWEEP_LENGTHS) | {T})
+    Lmax = lengths[-1]
+    strength = g.strengths
+    boots = [b for b in (rng.integers(n, size=n) for _ in range(N_BOOT))
+             if positive[b].any() and not positive[b].all()]
+    base = [auc(strength[b], positive[b]) for b in boots]
+    out = {}
+    for dw in SWEEP_DWS if dws is None else dws:
+        visits = np.zeros((len(lengths), n))
+        for _ in range(SWEEP_REPS):
+            path = werrw.walk(g, Lmax, dw, rng, start=int(rng.choice(focus)))
+            for i, L in enumerate(lengths):
+                visits[i] += np.bincount(path[:L + 1], minlength=n)
+        rows = []
+        for L, v in zip(lengths, visits / SWEEP_REPS):
+            rows.append({"L": L, "matched": L == T, "auc": auc(v, positive),
+                         "rho_count": float(stats.spearmanr(v, count)[0]),
+                         "rho_strength": float(stats.spearmanr(v, strength)[0]),
+                         "draws": [auc(v[b], positive[b]) - s for b, s in zip(boots, base)]})
+        out[f"{dw:g}"] = rows
     return out
 
 
@@ -220,11 +316,48 @@ def main():
                         "lo": float(np.percentile(avg, 2.5)), "hi": float(np.percentile(avg, 97.5))}
         print(f"pooled ΔAUC vs strength  {name:18s} {pooled[name]['mean']:+.3f} "
               f"[{pooled[name]['lo']:+.3f}, {pooled[name]['hi']:+.3f}]")
+    # walk-length sweep: pool over cutoffs at each fixed length (the matched length differs
+    # by cutoff, so it is reported per cutoff only)
+    sweep = {dw: pool_sweep(res, lambda r, dw=dw: r["length_sweep"][dw], f"1y dw={dw}")
+             for dw in (f"{d:g}" for d in SWEEP_DWS)}
+    sweep_starts = {f"{y}y": pool_sweep(res, lambda r, y=y: r["length_sweep_starts"][f"{y}y"], f"{y}y dw=0")
+                    for y in START_YEARS}
+    sweep_exact = {f"{y}y": pool_sweep(res, lambda r, y=y: r["length_sweep_exact"][f"{y}y"], f"{y}y exact")
+                   for y in [1, *START_YEARS]}
     for r in res:
         for p in r["predictors"].values():
             p.get("auc_minus_strength", {}).pop("draws", None)
+        for rows in [*r["length_sweep"].values(), *r["length_sweep_starts"].values(),
+                     *r["length_sweep_exact"].values()]:
+            for x in rows:
+                x.pop("draws", None)
     sub.save_json("frozen.json", {"cutoffs": res, "pooled_auc_minus_strength": pooled,
+                                  "length_sweep_pooled": sweep, "length_sweep_starts_pooled": sweep_starts,
+                                  "length_sweep_exact_pooled": sweep_exact,
+                                  "start_years": START_YEARS, "sweep_lengths": SWEEP_LENGTHS,
                                   "horizon": HORIZON, "reps": REPS, "recent_years": RECENT})
+
+
+def pool_sweep(res, get, tag) -> list[dict]:
+    """Pool a length sweep over cutoffs at each fixed length: per-cutoff AUC and rho with
+    strength, and mean AUC - AUC(strength) with a 95% interval from the per-cutoff
+    bootstrap draws averaged by index. (The matched length differs by cutoff, so it is
+    reported per cutoff only.)"""
+    rows = []
+    for L in SWEEP_LENGTHS:
+        per = [next(x for x in get(r) if x["L"] == L) for r in res]
+        m = min(len(x["draws"]) for x in per)
+        avg = np.mean([x["draws"][:m] for x in per], axis=0)
+        rows.append({"L": L, "auc": [x["auc"] for x in per],
+                     "rho_strength": [x["rho_strength"] for x in per],
+                     "d_mean": float(np.mean([x["auc"] for x in per])
+                                     - np.mean([r["predictors"]["strength"]["auc"] for r in res])),
+                     "d_lo": float(np.percentile(avg, 2.5)), "d_hi": float(np.percentile(avg, 97.5))})
+        print(f"sweep {tag:9s} L={L:6d}  AUC " + " / ".join(f"{a:.3f}" for a in rows[-1]["auc"]) +
+              f"  ΔAUC vs strength {rows[-1]['d_mean']:+.3f} [{rows[-1]['d_lo']:+.3f}, "
+              f"{rows[-1]['d_hi']:+.3f}]  rho(visits, strength) " +
+              " / ".join(f"{a:.2f}" for a in rows[-1]["rho_strength"]))
+    return rows
 
 
 if __name__ == "__main__":

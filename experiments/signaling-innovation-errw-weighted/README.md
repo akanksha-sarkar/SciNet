@@ -25,7 +25,9 @@ walk code.
 
 ```bash
 python3 run.py      # stages: table1 sweep fit corr order   (~4 min on 8 cores)
-python3 frozen.py   # frozen-graph test (~20 s)
+python3 frozen.py   # frozen-graph test, walk-length and start-window sweeps (~2.5 min)
+python3 synthetic.py  # synthetic control graphs (~3 min on 8 cores)
+python3 synthetic_large.py  # six N = 50,000 graphs (~3 min on 8 cores)
 python3 plots.py    # figures/*.png
 ```
 
@@ -220,9 +222,213 @@ uses only what was known then.
    act like the locality predictor, and it loses about 0.05 AUC. Moderate δw (≤ 3) makes
    no difference, consistent with δw* ≈ 0 from the Heaps' fit.
 
+**Walk length (`figures/fig11_frozen_length.png`).** The walks above run for the matched
+length, as many steps as the literature produced concepts in the window (752–1,319). The
+sweep scores lengths from 0 steps (the start concepts alone) to 10,000.
+
+- **δw = 0 is computed exactly.** With no reinforcement the walk is a Markov chain, so
+  its expected visits over the first L steps are sum over s = 0…L of p₀·Pˢ, where p₀ is the
+  start distribution and P the transition matrix. That has no sampling noise.
+- **δw = 3 has no exact form,** so it uses the first L steps of the same 300 walks per
+  cutoff. That is valid because the first L steps of a walk are themselves an L-step walk.
+
+An earlier version used the 300-walk estimate for δw = 0 too. That understated short
+walks: at L = 10 it gave −0.030 against strength, where the exact value is −0.013 and not
+significant. With too few walks, many concepts get no visits at all. The 300-walk
+numbers are still in `frozen.json` (`length_sweep`).
+
+| L (steps) | AUC 2005 / 2010 / 2015, δw = 0 exact | ΔAUC vs strength, pooled [95% CI] | ρ(visits, strength) |
+|---|---|---|---|
+| 0 (start only) | 0.62 / 0.58 / 0.53 | −0.116 [−0.151, −0.084] | 0.19 |
+| 1 | 0.69 / 0.63 / 0.60 | −0.057 [−0.088, −0.026] | 0.48 |
+| 3 | 0.70 / 0.65 / 0.63 | −0.035 [−0.061, −0.007] | 0.59 |
+| 10 | 0.70 / 0.68 / 0.66 | −0.013 [−0.032, +0.007] | 0.74 |
+| 30 | 0.70 / 0.70 / 0.67 | −0.002 [−0.015, +0.012] | 0.85 |
+| 100 – 10,000 | 0.69 / 0.71 / 0.69 | +0.002 to +0.003 [≈ −0.008, +0.014] | 0.90 |
+| *strength* | *0.67 / 0.71 / 0.70* | | |
+
+- **No length beats strength.** Very short walks (≤ 3 steps) stay near the start and are
+  significantly worse. From about 10 steps the walk is within noise of strength, and
+  from about 100 steps its expected visits have converged (ρ ≈ 0.9 with strength). The
+  matched lengths used above sit on that plateau, so the original result does not depend
+  on the length chosen.
+- **The start location on its own predicts little.** The start distribution alone
+  (L = 0) gives an AUC of 0.53–0.62, and the prediction improves as the walk moves away
+  from it.
+- **Reinforcement never catches up.** At δw = 3 the walk keeps revisiting its own early
+  path, its visit counts plateau at ρ ≈ 0.8 with strength, and it stays 0.01–0.02 AUC below
+  strength at every length.
+
+**Start window (`figures/fig12_frozen_start.png`).** One year of papers is a thin
+snapshot (11–18 papers), so the sweep was repeated with the walk starting from concepts
+in the last 2 years (t−1…t) or 3 years (t−2…t), weighted by how many of those papers
+mention each concept. That gives 120–269 tokens for one year, 194–648 for two and 339–902
+for three. All runs use the exact δw = 0 expectation. As a check, the 3-year start at
+L = 0 is the same ranking as the "recent attention" baseline, and it reproduces that
+baseline's AUC exactly (0.621 / 0.700 / 0.596).
+
+| start window | L = 0 | L = 1 | L = 3 | L = 10 | L ≥ 30 | best pooled ΔAUC vs strength [95% CI] |
+|---|---|---|---|---|---|---|
+| year t | −0.116 | −0.057 | −0.035 | −0.013 | ≈ 0 | +0.003 [−0.007, +0.014] |
+| years t−1…t | −0.081 | −0.032 | −0.014 | −0.002 | ≈ 0 | +0.004 [−0.008, +0.017] |
+| years t−2…t | −0.055 | −0.017 | −0.007 | −0.002 | ≈ 0 | +0.003 [−0.009, +0.015] |
+
+(Pooled AUC minus strength's AUC.)
+
+- **A wider window gets the walk to strength-level performance sooner, but never past
+  it.** A broader, less noisy picture of recent work is a better starting point: the gap
+  to strength at L = 0 halves, and the walk catches up within about 3 steps instead of
+  about 30. Once the walk has spread out, all three windows give the same answer as
+  strength.
+- **Per cutoff, the start window changes the result in both directions.** In 2010 the
+  3-year start beats strength at short lengths (0.73 at L = 1 vs 0.71). In 2005 it does
+  worse at every length (0.64–0.66 vs 0.67), and in 2015 it ties. Pooled, no
+  combination of start window and length is significantly better than strength.
+- The long-walk AUC can differ slightly from strength within a cutoff (e.g. 2005: 0.694
+  vs 0.674). G_t has small components that a walk from the field's focus never reaches,
+  so their nodes get zero visits; on the main component the ranking is strength.
+
 The random row is one random ordering per cutoff (expected AUC 0.5). Its 0.46–0.55 spread
 shows the noise level of a single AUC here, which is why differences are judged by the
 paired bootstrap.
+
+### Synthetic controls (`synthetic.py`, `figures/fig7_synthetic_beta.png`, `fig8_synthetic_summary.png`)
+
+These are graphs with known structure, used to separate what the walk results owe to
+clustering, average degree, degree spread and edge weights. Every graph has N = 1,773
+nodes, the size of the claim graph.
+
+**Topologies.** A 2×2×2 design, plus two references:
+- **degree spread:** even degrees (Watts–Strogatz) or heavy-tailed (Holme–Kim, scale-free);
+- **average degree:** ⟨k⟩ = 4 (as in the claim graph) or 16;
+- **clustering:** low (WS rewiring p = 1; HK triad probability 0) or high (WS p = 0.05; HK triad probability 1);
+- **references:** the claim graph itself, and a rewiring of it that keeps every node's
+  degree but removes clustering (configuration model).
+
+| graph | ⟨k⟩ | C | L | degree CV |
+|---|---|---|---|---|
+| WS, low C / high C, ⟨k⟩ = 4 | 4 | 0.00 / 0.43 | 5.8 / 13.0 | 0.35 / 0.11 |
+| WS, low C / high C, ⟨k⟩ = 16 | 16 | 0.01 / 0.60 | 3.0 / 4.4 | 0.18 / 0.05 |
+| HK, low C / high C, ⟨k⟩ = 4 | 4 | 0.02 / 0.74 | 4.4 / 5.6 | 1.29 / 1.50 |
+| HK, low C / high C, ⟨k⟩ = 16 | 16 | 0.04 / 0.36 | 2.8 / 3.2 | 1.01 / 1.03 |
+| claim degrees, rewired | 4.2 | 0.02 | 4.2 | 1.70 |
+| claim graph | 4.1 | 0.07 | 4.6 | 1.81 |
+
+**Edge weights** (positive integers, used as the walk's initial weights):
+- **unit:** every edge weighs 1.
+- **claim-like, random placement:** drawn from the claim graph's distribution (81% ones,
+  max 23) and placed at random.
+- **claim-like, degree-linked:** the same distribution, placed so that Spearman(w, k_i·k_j)
+  = 0.24, matching the claim graph.
+- **Zipf:** P(w) ∝ w⁻², capped at 100 (61% ones, mean ≈ 3.2).
+- **actual:** the claim graph's real weights (claim graph only).
+
+**Measurements.** Walks start at random nodes. β(δw) uses 100 walks per point and
+δw* is fitted to the literature's early β of 0.868. Burstiness (5 walks) is the median
+return time divided by that of the loc reshuffle, measured at δw = 0 and at δw*. Order is
+Spearman ρ between the walk's expected discovery order and node strength.
+
+Findings (`fig8` panels a–d):
+
+1. **Clustering sets the no-reinforcement β, but only on sparse graphs.** At ⟨k⟩ = 4, high
+   clustering drops β(0) from 0.91–0.94 to 0.70–0.85, below the literature's 0.868. That
+   leaves no δw* at all, since reinforcement can only lower β further. At ⟨k⟩ = 16,
+   clustering barely matters (0.92–0.95 → 0.88–0.92).
+2. **Denser graphs need more reinforcement.** δw* is about 0.4–1.1 at ⟨k⟩ = 4 and 1.1–12
+   at ⟨k⟩ = 16, which reproduces the paper's observation (δw* grows with ⟨k⟩). Heavier
+   weights raise it further on dense graphs (Zipf: 10–12) and lower it on sparse ones.
+3. **Weights matter only when heavy-tailed.** Claim-like weights move β(0) by at most
+   0.02, whether placed at random or by degree. Zipf weights lower β(0) by up to 0.1 and
+   make the walk bounce along heavy edges (median return time 2–3 steps).
+4. **The claim graph behaves like its own degree sequence.** The rewired copy matches it
+   on β(0) (0.90 vs 0.91), on δw* (0.9 vs 0.4–0.7) and on burstiness. The claim graph's
+   modest clustering (0.07) is not doing anything; sparsity and degree spread are.
+5. **No graph matches both β and the literature's low burstiness.** At δw = 0, only the
+   dense, low-clustering graphs are as non-bursty as the literature, with return-time
+   ratios of 0.8–1.0 against the literature's 0.97. But their β(0) of about 0.93–0.95 is
+   too high, and the δw* that fixes it makes them strongly bursty: ratios of 0.01–0.05 at
+   δw* on **every** graph, against 0.97. Matching the literature's discovery rate with a
+   walk always produces local, bursty reuse. The literature finds concepts at that rate
+   without any.
+6. **"The walk's order is just strength" holds for most graphs, but not all.** The
+   expected walk order correlates ρ = 0.82–0.96 with strength, except on highly clustered
+   sparse graphs: WS ⟨k⟩ = 4 high C (0.25–0.36) and HK ⟨k⟩ = 4 high C (0.57–0.75). There,
+   long paths and local structure make position matter more than strength. The claim
+   graph (0.85–0.87) is in the strength-dominated group, which is why the walk added
+   nothing beyond strength in the frozen test.
+
+Caveat for (5): the literature's `distinct` sequence lists each concept once per paper, so
+it cannot repeat a concept within about 8 tokens, while a walk can come straight back in 2
+steps. That inflates the walk's burstiness somewhat. But the gap is 20–100× in the
+return-time ratio, far larger than the within-paper window could explain.
+
+### Large synthetic graphs, N = 50,000 (`synthetic_large.py`, `figures/fig9_large_heaps.png`, `fig10_large_summary.png`)
+
+Six graphs at N = 50,000, in the range of the paper's networks (48k–289k concepts). At
+this size a walk of the literature's length (4,471 steps) visits only 2–8% of the nodes.
+Each graph is run with unit weights and with Zipf weights.
+
+| graph | ⟨k⟩ | C | L | degree CV | k_max |
+|---|---|---|---|---|---|
+| HK ⟨k⟩=4, low C | 4 | 0.00 | 5.6 | 1.71 | 513 |
+| HK ⟨k⟩=4, high C | 4 | 0.75 | 7.5 | 2.56 | 1,234 |
+| HK ⟨k⟩=16, low C | 16 | 0.00 | 3.6 | 1.39 | 1,131 |
+| HK ⟨k⟩=16, high C | 16 | 0.32 | 4.4 | 1.59 | 2,348 |
+| WS ⟨k⟩=16, low C | 16 | 0.00 | 4.2 | 0.18 | 31 |
+| WS ⟨k⟩=16, high C | 16 | 0.60 | 6.7 | 0.05 | 21 |
+
+The rows below come from 50 walks of length 4,471 per δw.
+
+| graph | weights | β(0), full curve | δw* (full / early) | median return steps at δw = 0 → δw* |
+|---|---|---|---|---|
+| HK ⟨k⟩=4, low C | unit / Zipf | 0.975 / 0.937 | 1.6 / 1.3 · 2.3 / 1.4 | 2 → 2 · 2 → 2 |
+| HK ⟨k⟩=4, high C | unit / Zipf | 0.899 / **0.860** | 0.37 / 0.09 · **none** | 4 → 3 · 2 |
+| HK ⟨k⟩=16, low C | unit / Zipf | 0.988 / 0.981 | 11.5 / 10.9 · 22.5 / 20.1 | 119 → 2 · 2 → 2 |
+| HK ⟨k⟩=16, high C | unit / Zipf | 0.980 / 0.967 | 10.7 / 9.6 · 16.8 / 14.1 | 9 → 2 · 2 → 2 |
+| WS ⟨k⟩=16, low C | unit / Zipf | 0.995 / 0.995 | 9.5 / 6.4 · 16.9 / 14.3 | 2 → 2 · 2 → 2 |
+| WS ⟨k⟩=16, high C | unit / Zipf | 0.958 / 0.936 | 3.6 / 3.0 · 6.2 / 3.5 | 7 → 4 · 3 → 2 |
+| *literature* | | *0.862* | | *282* |
+
+How each property shapes discovery:
+
+- **Size first.** At N = 1,773, the full-curve fit was impossible (base experiment and
+  above). At N = 50,000 it works on 11 of 12 graphs, and the full and early-window δw*
+  agree within a factor of about 1.5. The base experiment's failure was a finite-size
+  effect, as suspected. Even the "early" window t ≤ 1000 was not size-free on the small
+  graphs: the same generator gives an early β 0.02–0.07 lower at N = 1,773 than at 50,000
+  (`fig10` d). By t = 1000 a small-graph walk has already seen about a third of the nodes.
+  Early-window δw* values on the small graphs are therefore somewhat too low.
+- **A plain walk on a large, unclustered graph finds something new almost every step.**
+  On low-clustering graphs the local Heaps' exponent stays at 0.95–1.0 for the first
+  ~10³ steps (`fig9`), and 67–92% of steps between t = 100 and 1000 reach a new node. It
+  then declines everywhere as the walk starts covering the graph: by 10⁵ steps it has
+  visited 33–84% of the nodes, and only 13–19% of steps are new. The literature's
+  β = 0.862 sits below the unsaturated exponent of every graph except the sparse,
+  clustered ones, which is why reinforcement is needed.
+- **Clustering slows early discovery and makes it decline more slowly later.** Triangles
+  keep the walker circling locally. HK ⟨k⟩ = 4 high C has a local exponent of about 0.8–0.9
+  at t < 10³, against about 0.97 without clustering. Having explored less, it then decays
+  more slowly (0.67 vs 0.56 at t ≈ 8·10⁴). Clustering therefore lowers the reinforcement
+  needed: δw* falls from 1.6 to 0.37 (HK ⟨k⟩ = 4) and from 9.5 to 3.6 (WS ⟨k⟩ = 16). With
+  heavy weights as well, the sparse clustered graph is already at the literature's β with
+  no reinforcement (0.860).
+- **Mean degree is the main control on how much reinforcement is needed.** With more
+  neighbours the walker rarely steps back, so β(0) approaches 1, and fitting the
+  literature needs δw* ≈ 10–22 at ⟨k⟩ = 16, against 0.4–2.3 at ⟨k⟩ = 4. That is the
+  paper's ⟨k⟩–δw* relationship again.
+- **Degree spread matters little once ⟨k⟩ and C are fixed.** Scale-free vs homogeneous at
+  ⟨k⟩ = 16 with low C gives β(0) 0.988 vs 0.995 and δw* 11.5 vs 9.5. Hubs slow exploration
+  slightly, because walkers keep returning to them.
+- **Heavy-tailed weights act like extra reinforcement built into the graph.** Zipf weights
+  lower β(0) a little on sparse graphs (0.975 → 0.937), where the walk bounces along a
+  heavy edge, and barely at all on dense ones. Because the walk's preference is relative
+  (δw against the existing weights), they roughly double the δw* needed on dense graphs.
+- **Burstiness gets no better at scale.** At δw* the median time between repeat visits
+  is 2–4 steps on every large graph: the walker steps straight back along a freshly
+  reinforced edge. The literature's median is 282 tokens. Without reinforcement, only the
+  dense unclustered unit-weight graph comes close (119). Even there, the repeats that do
+  occur are mostly immediate reversals, because a walk that almost always finds something
+  new rarely revisits anything else.
 
 ## Takeaways
 
@@ -242,6 +448,14 @@ paired bootstrap.
    as node strength, and its start at the field's current focus adds nothing. The signal
    is real, not leakage, but it is preferential attachment; the walk dynamics add nothing
    to it.
+5. Synthetic controls show this is general, not a quirk of this graph. The claim graph
+   behaves like any sparse graph with its degree sequence. On every topology tested,
+   fitting β forces a bursty walk, so the ERRW family cannot reproduce a literature that
+   discovers at β ≈ 0.87 without local reuse.
+6. At N = 50,000 the finite-size problem disappears: the full-curve β can be fitted on 11
+   of 12 large graphs. Mean degree sets how much reinforcement is needed (δw* ≈ 1 at
+   ⟨k⟩ = 4, ≈ 10–20 at ⟨k⟩ = 16), and clustering lowers it. Every fitted walk still revisits
+   concepts within 2–4 steps, against 282 tokens in the literature.
 
 ## Caveats
 
