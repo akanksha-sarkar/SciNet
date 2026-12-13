@@ -35,6 +35,7 @@ several edges), so it is reported as a robustness check only. The claim graph it
 
 ```bash
 python3 run.py      # stages: table1 sweep fit corr sw  (~2 min on 8 cores)
+python3 order.py    # discovery order vs the literature (~10 s)
 python3 plots.py    # figures/*.png
 ```
 
@@ -133,6 +134,44 @@ not match the temporal structure.
 (The `mentions` variant does look bursty, with median Δt 5 vs 212 for loc, but that comes
 from repeats within a paper, not from reuse of a concept across papers.)
 
+### Discovery order (`order.py`)
+
+Heaps' law only counts *how many* concepts have appeared. This test compares *which* ones,
+in what order. Each walk runs for exactly the literature's length (T = 4,471), from a
+random start as in the paper, at δw = 0 and at the fitted early-window δw*. A walk's order
+is the order in which it first visits concepts. Concepts it never reaches are tied at last
+place, so ρ also rewards finding the right concepts at all. The literature order is the
+first-appearance order of the same nodes. Results are from 200 walks per setting.
+
+| substrate, δw | concepts found by T | ρ, single walk | ρ, expected order (mean over walks) | ρ among found concepts only | overlap of first 10 / 100 / 600 |
+|---|---|---|---|---|---|
+| co-occurrence, δw = 0 | 1,332 / 1,951 | 0.15 ± 0.05 | 0.21 | 0.15 | 0.03 / 0.13 / 0.39 |
+| **co-occurrence, δw* = 22.7** | 688 / 1,951 | **0.15** | 0.24 | 0.13 ± 0.19 | 0.02 / 0.13 / 0.39 |
+| claim graph, δw = 0 | 1,047 / 1,773 | 0.29 | 0.46 | 0.22 | 0.03 / 0.19 / 0.49 |
+| claim graph, δw* = 0.64 | 799 / 1,773 | 0.28 | 0.45 | 0.20 | 0.03 / 0.19 / 0.49 |
+| *rank by degree, co-occurrence* | | *0.20* | | | *0.10 / 0.39 / 0.42* |
+| *rank by degree, claim graph* | | *0.42* | | | *0.20 / 0.37 / 0.57* |
+| *random order* | | *0.00* | | | *0.01 / 0.05 / 0.31–0.34* |
+
+(± is the sd across walks. Overlap at n only counts walks that found at least n concepts.)
+
+- **The fitted ERRW barely predicts the order.** On its own substrate, the co-occurrence
+  network at δw* = 22.7, one walk's discovery order correlates with the literature's at
+  ρ = 0.15. Of the literature's first 100 concepts it finds 13% among its own first 100,
+  against 5% by chance and 39% for simply listing the highest-degree concepts first.
+- **Reinforcement changes nothing about the order.** ρ and overlap are the same at δw = 0
+  and at δw*, on both substrates. Reinforcement controls how often the walk revisits
+  concepts, which is what sets β, not which concepts it finds first. So fitting δw to
+  Heaps' law says nothing about order.
+- **What signal there is comes mostly from degree.**
+  - Averaging over walks, which removes the random start, gives ρ = 0.21–0.24 on
+    co-occurrence (degree alone: 0.20) and 0.45–0.46 on the claim graph (degree: 0.42).
+  - Controlling for degree, the expected order keeps a partial ρ of 0.12–0.20. That is
+    small, and it is the average over many walks, not something a single run of the
+    model produces.
+  - These graphs are built from all papers through 2026, so degree also carries some
+    hindsight; the weighted variant's frozen-graph test removes that.
+
 ## Takeaways
 
 1. The simulator reproduces the paper's synthetic results, so the differences below come from the data.
@@ -141,6 +180,9 @@ from repeats within a paper, not from reuse of a concept across papers.)
    finding concepts at a constant rate for as long as the literature does.
 3. Where β can be fitted, the fitted reinforcement predicts strong burstiness that the
    signaling literature does not show at token resolution.
+4. Matching β does not mean matching the order of discovery. A fitted walk's order agrees
+   with the literature's at ρ ≈ 0.15 on the co-occurrence network, below simply ranking
+   concepts by degree (0.20). Reinforcement has no effect on the order.
 
 ## Caveats
 

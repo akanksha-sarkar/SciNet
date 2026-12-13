@@ -87,14 +87,16 @@ reinforcement δw fitted so the walk reproduces the empirical exponent β.
 
 ```sh
 cd experiments/signaling-innovation-errw
-python3 run.py && python3 plots.py   # numpy, scipy, networkx, matplotlib
+python3 run.py && python3 order.py && python3 plots.py   # numpy, scipy, networkx, matplotlib
 ```
 
 Headline: the literature's β = 0.86 falls inside the paper's range, and the simulator
 reproduces the paper's small-world results. On this ~2k-node network, though, the walk
 saturates, so δw can be fitted only on the early part of the curve (δw* ≈ 23). At that
 value the walk is far burstier than the literature, which is indistinguishable from its
-locally reshuffled null.
+locally reshuffled null. Nor does the fitted walk predict the order in which concepts appear
+(Spearman ρ ≈ 0.15 per walk, below ranking by degree at 0.20); reinforcement does not change
+the order at all.
 
 ### Structure-preserving ERRW variant
 
@@ -153,3 +155,20 @@ recent visits confines it to the 819 concepts reachable from its start (early β
 any memory window or δw), because the 712 concepts that no claim points to can only be
 reached by outside novelty. Teleporting to the literature's last 3 years of concepts is
 the best frozen-test target (−0.039 AUC vs strength), but it doesn't reach strength.
+
+### First-visit order across all ERRW variants
+
+`experiments/signaling-innovation-errw-order5k/` runs every variant above (base, weighted,
+directed; δw = 0 and each fitted δw*) for 5,000 steps. Within the concepts each walk
+visits, it compares the order of first visits with the order those concepts first appear
+in the literature.
+
+```sh
+cd experiments/signaling-innovation-errw-order5k
+python3 order5k.py && python3 plots.py
+```
+
+Headline: per-walk Spearman ρ is 0.09–0.26 for every variant (best: weighted walk from
+the earliest paper's concept, 0.26). Simply ranking the same concepts by node strength
+gives 0.29–0.58, so every walk is 0.13–0.49 behind. Reinforcement never improves the
+order.
