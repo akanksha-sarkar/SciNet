@@ -580,6 +580,120 @@ def fig_frozen_start():
     save(fig, "fig12_frozen_start.png")
 
 
+def fig_attachment_kernel():
+    k = sub.load_json("frozen_features")["kernel"]
+    fig, axes = plt.subplots(1, 2, figsize=(10.5, 4.0), gridspec_kw={"width_ratios": [1.4, 1]})
+    a = axes[0]
+    d = k["degree_bins"]
+    km = np.array([x["k_mean"] for x in d])
+    r = np.array([x["ratio"] for x in d])
+    se = np.array([x["ratio_se"] for x in d])
+    a.errorbar(km, r, yerr=1.96 * se, fmt="o", color=BLUE, ms=5, capsize=2, lw=1.2,
+               label="observed / uniform attachment")
+    w = np.array([x["observed"] for x in d])
+    al = k["degree"]["alpha"]
+    c0 = np.exp(np.average(np.log(r) - al * np.log(km), weights=w))
+    c1 = np.exp(np.average(np.log(r) - np.log(km), weights=w))
+    kk = np.geomspace(1, km.max() * 1.3, 50)
+    a.loglog(kk, c0 * kk ** al, color=BLUE, lw=1.5, label=f"Poisson fit: Π(k) ∝ k^{al:.2f} ± {k['degree']['alpha_se']:.2f}")
+    a.loglog(kk, c1 * kk, color=NEUTRAL, lw=1, ls="--", label="linear preferential attachment (k¹)")
+    a.axhline(1, color=INK2, lw=0.8, ls=":")
+    a.text(1.05, 1.08, "uniform", fontsize=7.5, color=INK2)
+    a.set_xlabel("degree k in G_{y−1}")
+    a.set_ylabel("attachment rate relative to uniform")
+    a.set_title(f"(a) Where new concepts attach, {k['years'][0]}–{k['years'][1]}\n"
+                f"({k['attachments']:.0f} attachments over {k['node_years']:,} node-years)", fontsize=9)
+    a.legend(loc="upper left", fontsize=7.5)
+
+    b = axes[1]
+    ag = k["degree_age"]
+    labs = ["0", "1–2", "3–5", "6–10", "11+"]
+    x = np.arange(len(labs))
+    m, lo, hi = map(np.array, (ag["age_mult"], ag["age_lo"], ag["age_hi"]))
+    b.errorbar(x[1:], m[1:], yerr=[m[1:] - lo[1:], hi[1:] - m[1:]], fmt="s", color=ORANGE, ms=5, capsize=3, lw=1.2)
+    b.plot(0, 1, "s", color=ORANGE, mfc="none", ms=5)
+    b.axhline(1, color=INK2, lw=0.8, ls=":")
+    b.set_xticks(x, labs)
+    b.set_ylim(0.4, 1.6)
+    b.set_xlabel("concept age (years since first mention)")
+    b.set_ylabel("attachment multiplier at fixed degree")
+    b.set_title(f"(b) Aging: none detectable\n(relative to age 0; α = {ag['alpha']:.2f} with age terms)", fontsize=9)
+    fig.suptitle("Attachment kernel: Poisson regression of new-concept attachments on year effects, "
+                 "log degree and age (95% CI, robust SE)", color=INK2, fontsize=9, y=1.02)
+    fig.tight_layout()
+    save(fig, "fig13_attachment_kernel.png")
+
+
+FEATURE_LABEL = {"growth": "strength growth (t−2…t)", "growth share": "growth share", "age": "age",
+                 "years since last": "years since last mention", "recent attention": "recent attention",
+                 "degree": "degree", "clustering": "clustering", "constraint": "Burt's constraint",
+                 "betweenness": "betweenness", "core number": "core number",
+                 "participation": "participation coef.", "neighbour degree": "mean neighbour degree",
+                 "group:temporal": "all temporal", "group:structural": "all structural",
+                 "group:all": "everything"}
+
+
+def fig_frozen_features():
+    ff = sub.load_json("frozen_features")
+    P, T = ff["pooled"], ff["transfer_pooled"]
+    names = ff["temporal"] + ["group:temporal"] + ff["structural"] + ["group:structural", "group:all"]
+    y = np.arange(len(names))[::-1].astype(float)
+    y[len(ff["temporal"]) + 1:] -= 0.6          # gap between the temporal and structural blocks
+    y[-1] -= 0.6
+    fig, axes = plt.subplots(1, 2, figsize=(12, 6.2), gridspec_kw={"width_ratios": [1.5, 1]}, sharey=True)
+    a = axes[0]
+    for off, src, color, mk, lab in [(0.22, P, BLUE, "o", "cross-validated within each cutoff"),
+                                     (0.0, T, ORANGE, "s", "out of time (fit at t − 5, test at t)")]:
+        for yi, nm in zip(y, names):
+            p = src[nm]
+            a.errorbar(p["d_auc"], yi + off, xerr=[[p["d_auc"] - p["lo"]], [p["hi"] - p["d_auc"]]],
+                       fmt=mk, color=color, ms=5, capsize=2, lw=1.2, label=lab if nm == names[0] else None)
+    for yi, nm in zip(y, names):
+        p = P[nm]
+        if "null_d_auc" in p:
+            a.errorbar(p["null_d_auc"], yi - 0.22, xerr=[[max(0, p["null_d_auc"] - p["null_d_lo"])], [max(0, p["null_d_hi"] - p["null_d_auc"])]],
+                       fmt="D", color=NEUTRAL, ms=4, capsize=2, lw=1,
+                       label="rewired null (degree kept), CV" if nm == "degree" else None)
+    a.axvline(0, color=INK, lw=1, ls="--")
+    a.set_yticks(y, [FEATURE_LABEL[n] for n in names])
+    for lbl, nm in zip(a.get_yticklabels(), names):
+        if nm.startswith("group:"):
+            lbl.set_fontweight("bold")
+    a.set_xlabel("AUC(strength + feature) − AUC(strength), pooled over 3 cutoffs, 95% CI")
+    a.set_title("(a) What a feature adds to strength")
+    a.legend(loc="upper right", bbox_to_anchor=(1.0, 0.56), fontsize=7.5)
+    a.grid(axis="y", visible=False)
+
+    b = axes[1]
+    single = [n for n in names if not n.startswith("group:")]
+    ys = [yi for yi, n in zip(y, names) if not n.startswith("group:")]
+    b.plot([P[n]["within_bin_auc"] for n in single], np.array(ys) + 0.11, "o", color=BLUE, ms=5,
+           label="real graph")
+    for yi, n in zip(ys, single):
+        if "null_within_bin_auc" in P[n]:
+            p = P[n]
+            b.errorbar(p["null_within_bin_auc"], yi - 0.11,
+                       xerr=[[max(0, p["null_within_bin_auc"] - p["null_within_lo"])], [max(0, p["null_within_hi"] - p["null_within_bin_auc"])]],
+                       fmt="D", color=NEUTRAL, ms=4, capsize=2, lw=1, label="rewired null" if n == "degree" else None)
+    b.axvline(0.5, color=INK, lw=1, ls="--")
+    sref = np.mean([c["strength_within_bin_auc"] for c in ff["cutoffs"]])
+    b.axvline(sref, color=NEUTRAL, lw=1, ls=":")
+    b.text(sref + 0.002, y[len(ff["temporal"])] + 0.35, f"strength itself ({sref:.2f}):\nresidual strength\nwithin bins",
+           fontsize=7, color=INK2, va="top")
+    b.set_xlim(0.42, 0.58)
+    b.text(0.502, y[0] + 0.5, "no information\nbeyond strength", fontsize=7.5, color=INK2, va="top")
+    b.text(0.425, y[-1] - 0.3, "← low values\n     → entry point", fontsize=7.5, color=INK2)
+    b.text(0.578, y[-1] - 0.3, "high values →\nentry point", fontsize=7.5, color=INK2, ha="right")
+    b.set_xlabel("AUC of the feature within strength bins (mean of 3 cutoffs)")
+    b.set_title("(b) Direction once strength is held fixed")
+    b.legend(loc="lower center", fontsize=7.5, bbox_to_anchor=(0.5, 0.06))
+    b.grid(axis="y", visible=False)
+    fig.suptitle("Frozen-graph test: does anything beyond strength predict where new concepts attach? "
+                 "(cutoffs 2005 / 2010 / 2015, 5-year windows)", color=INK2, fontsize=9, y=1.0)
+    fig.tight_layout()
+    save(fig, "fig14_frozen_features.png")
+
+
 if __name__ == "__main__":
     fig_beta_dw()
     fig_heaps()
@@ -592,3 +706,5 @@ if __name__ == "__main__":
     fig_large_summary()
     fig_frozen_length()
     fig_frozen_start()
+    fig_attachment_kernel()
+    fig_frozen_features()

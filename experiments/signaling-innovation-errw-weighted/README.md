@@ -17,8 +17,8 @@ begin at the same concept. The base experiment's sequence, Heaps' fitter, correl
 measures and nulls are imported unchanged (`substrate.py` puts that directory on the path).
 
 To separate the two changes, every stage runs a 2×2 ablation: {weighted, unweighted} ×
-{earliest start, random start}. `unweighted/random` is the base `kg` setup. With the base
-scoring convention it reproduces the base `sweep.json` to 1e-16, which validates the new
+{earliest start, random start}. `unweighted/random` is the base `kg` setup, and it
+reproduces the base `sweep.json` exactly (bit for bit, same seeds), which validates the new
 walk code.
 
 ## Pipeline
@@ -26,6 +26,7 @@ walk code.
 ```bash
 python3 run.py      # stages: table1 sweep fit corr order   (~4 min on 8 cores)
 python3 frozen.py   # frozen-graph test, walk-length and start-window sweeps (~2.5 min)
+python3 frozen_features.py  # features beyond strength + attachment kernel (~2 min)
 python3 synthetic.py  # synthetic control graphs (~3 min on 8 cores)
 python3 synthetic_large.py  # six N = 50,000 graphs (~3 min on 8 cores)
 python3 plots.py    # figures/*.png
@@ -35,14 +36,14 @@ Needs numpy, scipy, networkx, matplotlib. `substrate.py` builds the weighted gra
 the start node, `werrw.py` holds the weighted walk, and `run.py` / `plots.py` follow the
 base experiment's stage layout.
 
-## One fix relative to the base experiment
+## Scoring convention (off-by-one fixed in both experiments)
 
-The base `errw.simulate` scores a walk with `heaps_curve(walk(T))[1:]`. Its S(t) therefore
-counts t + 1 visited nodes, while the literature's S(t) counts t tokens. The free token
-inflates S at small t and **lowers every fitted β by about 0.02** (0.851 → 0.865 for the
-primary walk at δw = 0). Here `werrw.simulate` scores the first t nodes, so S(1) = 1 for
-both walk and literature. All numbers below use the aligned scoring. The base experiment's
-results still have the offset, which pushes its δw* values up.
+The base `errw.simulate` used to score a walk with `heaps_curve(walk(T))[1:]`. Its S(t)
+therefore counted t + 1 visited nodes, while the literature's S(t) counts t tokens. The
+free token inflates S at small t and **lowers every fitted β by about 0.02** (0.851 → 0.865
+for the primary walk at δw = 0). `werrw.simulate` scores the first t nodes, so S(1) = 1
+for both walk and literature. The base experiment now uses the same convention, and its
+results have been regenerated, so the numbers here and there are directly comparable.
 
 ## Substrate
 
@@ -292,6 +293,98 @@ The random row is one random ordering per cutoff (expected AUC 0.5). Its 0.46–
 shows the noise level of a single AUC here, which is why differences are judged by the
 paired bootstrap.
 
+### Beyond strength: growth, attachment kernel, local structure (`frozen_features.py`, `figures/fig13_attachment_kernel.png`, `fig14_frozen_features.png`)
+
+The walk had to tie strength. An unreinforced walk on an undirected weighted graph visits
+each node in proportion to its strength in the long run, so a long walk *is* the strength
+ranking, and a short one is recent attention spread to neighbours. So the useful question
+is whether any other node property, temporal or structural, adds to strength. The setup
+is the same as above: G_t, 5-year entry-point targets, cutoffs 2005 / 2010 / 2015.
+
+**Method.**
+- **What a feature adds.** For each feature f, an L2 logistic regression on
+  [log strength, f] is cross-validated: stratified 5-fold CV, repeated 5 times. Its AUC is
+  compared with strength's AUC on the same folds, with a paired node bootstrap and pooled
+  over cutoffs as before.
+- **AUC inside each fold.** AUC is computed inside each test fold and then averaged. Pooling
+  out-of-fold scores across folds mixes models with different intercepts. That cost the
+  strength-only model 0.015 AUC, and it let a pure-noise feature "gain" +0.007. With
+  per-fold AUC the noise feature scores −0.002 ± 0.006, so the pipeline is calibrated.
+- **Out of time.** The same models are fitted at one cutoff and tested at the next
+  (2005 → 2010, 2010 → 2015). The coefficients see only an earlier window.
+- **Direction.** The AUC of f alone inside each of 10 strength-quantile bins (weighted mean
+  over bins). A value of 0.5 means no information once strength is fixed. Strength itself
+  scores 0.52 here, because strength still varies a little inside each bin, so a feature
+  that tracks strength sits near 0.52 for that reason alone.
+- **Structural null.** Each structural feature is recomputed on 20 degree-preserving
+  rewirings of G_t (double edge swaps), keeping the labels and strength.
+
+**Features (all known at t).**
+- *Temporal:* strength gained in papers from t−2…t; that gain as a share of strength; age
+  since first mention; years since last mention; recent attention.
+- *Structural (unweighted G_t):* degree, local clustering, Burt's constraint, betweenness,
+  core number, participation coefficient (Louvain communities), mean neighbour degree.
+
+| feature | ΔAUC vs strength, CV [95% CI] | ΔAUC, out of time [95% CI] | AUC within strength bins | rewired null: ΔAUC / within-bin |
+|---|---|---|---|---|
+| strength growth (t−2…t) | +0.001 [−0.004, +0.007] | +0.003 [−0.003, +0.011] | 0.538 | — |
+| growth share | −0.002 [−0.007, +0.003] | −0.003 [−0.009, +0.004] | 0.529 | — |
+| age | +0.005 [−0.004, +0.014] | −0.012 [−0.021, −0.001] | 0.510 | — |
+| years since last mention | +0.007 [−0.002, +0.017] | +0.006 [−0.009, +0.019] | 0.451 | — |
+| recent attention | +0.007 [−0.005, +0.019] | +0.006 [−0.006, +0.019] | 0.561 | — |
+| **all temporal** | +0.018 [+0.001, +0.035] | −0.005 [−0.027, +0.018] | — | — |
+| degree | −0.003 [−0.006, +0.001] | −0.001 [−0.004, +0.002] | 0.523 | −0.003 / 0.523 |
+| clustering | −0.005 [−0.013, +0.002] | −0.003 [−0.012, +0.004] | 0.481 | −0.002 / 0.500 |
+| Burt's constraint | −0.001 [−0.004, +0.002] | −0.001 [−0.002, +0.002] | 0.471 | −0.001 / 0.477 |
+| betweenness | −0.002 [−0.004, +0.000] | −0.001 [−0.004, +0.002] | 0.526 | −0.001 / 0.521 |
+| core number | −0.001 [−0.005, +0.002] | −0.001 [−0.004, +0.002] | 0.515 | −0.001 / 0.512 |
+| participation coefficient | −0.003 [−0.006, +0.001] | −0.002 [−0.006, +0.002] | 0.513 | −0.002 / 0.513 |
+| mean neighbour degree | +0.001 [−0.007, +0.008] | −0.001 [−0.010, +0.009] | 0.504 | +0.000 / 0.499 |
+| **all structural** | −0.013 [−0.027, +0.001] | −0.008 [−0.023, +0.008] | — | −0.013 |
+| **everything** | +0.000 [−0.021, +0.023] | −0.012 [−0.036, +0.012] | — | — |
+
+(Pooled over the three cutoffs; out of time pools the two test cutoffs.)
+
+- **Recency points the same way every time, but is too weak to use.** At fixed strength,
+  concepts that are being written about now are more likely entry points. Recent attention
+  scores 0.55 / 0.59 / 0.55 within strength bins, and years since last mention scores
+  0.44 / 0.44 / 0.47. As a gain in AUC this is only +0.006 to +0.007, and the interval
+  includes 0 both in CV and out of time.
+- **The temporal group's gain doesn't hold up out of time.** Fitted within each window it
+  adds +0.018 [+0.001, +0.035]. Fitted on the previous window it adds −0.005. The weights
+  shift between windows: age gets coefficients of +0.24, −0.05 and +0.33, and out of time
+  age hurts (−0.012). The within-window gain is the model fitting each window's own
+  pattern, not a stable rule.
+- **Local structure adds nothing.**
+  - Every structural feature's gain over strength is between −0.005 and +0.001, the same
+    as on the rewired graphs.
+  - Constraint, betweenness, core number and participation look the same on the rewired
+    graphs inside the strength bins too, so they are degree in disguise.
+  - Clustering is the one exception: 0.481 vs the null's 0.500 [0.492, 0.507]. At fixed
+    strength, concepts whose neighbours are not linked to each other are slightly more
+    likely entry points. That fits the idea that new concepts arrive at structural holes,
+    but the effect is far too small to improve the ranking (ΔAUC −0.005).
+  - Seven structural features together lose 0.013, the same as seven rewired ones
+    (−0.013). That is the cost of overfitting, not a signal.
+
+**Attachment kernel (`fig13`).** For every year y from 1998 to 2026, the new concepts in
+year-y papers are matched to the nodes of G_{y−1} they attach to. That gives 1,668
+attachments over 27,540 node-years. A Poisson regression of each node's count on year
+effects, α·log k and age bins (with robust standard errors) gives:
+- **Close to linear preferential attachment in degree:** α = 0.93 ± 0.04, and 0.92 with
+  age terms. A degree-1 concept attracts new concepts at 0.4× the uniform rate, and
+  concepts with degree ≥ 41 at 14–16×.
+- **A weaker exponent in strength:** α = 0.82 ± 0.04. Repeated claims about the same pair
+  count for less than distinct neighbours do.
+- **No detectable aging.** At fixed degree, the age multipliers (relative to age 0) are
+  0.89–1.00, with intervals of about ±0.35. Old hubs keep attracting new concepts at the
+  rate their degree predicts. The attention-decay term needed for citations
+  (Wang, Song & Barabási 2013) is not needed here.
+
+So in this corpus, where new concepts attach is close to linear preferential attachment
+with no aging. That is why strength, and the long walk that reproduces it, is hard to
+beat.
+
 ### Synthetic controls (`synthetic.py`, `figures/fig7_synthetic_beta.png`, `fig8_synthetic_summary.png`)
 
 These are graphs with known structure, used to separate what the walk results owe to
@@ -456,6 +549,12 @@ How each property shapes discovery:
    of 12 large graphs. Mean degree sets how much reinforcement is needed (δw* ≈ 1 at
    ⟨k⟩ = 4, ≈ 10–20 at ⟨k⟩ = 16), and clustering lowers it. Every fitted walk still revisits
    concepts within 2–4 steps, against 282 tokens in the literature.
+7. Nothing tested beats strength at predicting where new concepts attach. New concepts
+   attach by near-linear preferential attachment in degree (α ≈ 0.93) with no detectable
+   aging. Recency points the same way at every cutoff but adds ≤ 0.007 AUC. Local
+   structure (clustering, constraint, betweenness, coreness, community bridging) adds
+   nothing beyond degree, and a temporal model's within-window gain (+0.018) disappears
+   out of time.
 
 ## Caveats
 
@@ -482,5 +581,3 @@ How each property shapes discovery:
   target. Three cutoffs with 5-year windows on a ~400-paper corpus leave 127–180 positives
   per cutoff, so per-cutoff AUC differences under ~0.03 are not resolvable. The pooled
   intervals are the ones to read.
-- **Off-by-one.** The base experiment's numbers are not directly comparable to the ones
-  here. Use the `unweighted/random` row above for an aligned comparison.

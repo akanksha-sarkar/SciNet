@@ -82,8 +82,8 @@ def simulate(g: WGraph, T: int, dw: float, reps: int, seed: int, start: int | No
     counts distinct nodes among the first t visited, start included, so a walk is scored
     on exactly as many tokens as the literature sequence (S(1) = 1 for both).
 
-    The base errw.simulate uses heaps_curve(walk(T))[1:], i.e. t+1 nodes at time t. That
-    extra token inflates S at small t and lowers the fitted beta by ~0.02."""
+    Same convention as the base errw.simulate (which formerly scored
+    heaps_curve(walk(T))[1:], i.e. t+1 nodes at time t, lowering beta by ~0.02)."""
     rng = np.random.default_rng(seed)
     curves = np.array([errw.heaps_curve(walk(g, T - 1, dw, rng, start)) for _ in range(reps)],
                       dtype=float)

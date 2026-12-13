@@ -96,7 +96,7 @@ def frozen_graph(keys, year, edges, t):
     return labels, [(idx[a], idx[b], float(m)) for (a, b), m in mult.items()]
 
 
-def window_targets(keys, year, edges, t, idx):
+def window_targets(keys, year, edges, t, idx, horizon=HORIZON):
     """Walk length (concept tokens in the window, distinct per paper), per-node count of
     new concepts entering through it, and each new concept's entry-point set (empty if
     it attaches to no K_t concept)."""
@@ -104,7 +104,7 @@ def window_targets(keys, year, edges, t, idx):
     count = np.zeros(len(idx))
     entries, tokens = [], 0
     for k in keys:
-        if not (t < year[k] <= t + HORIZON):
+        if not (t < year[k] <= t + horizon):
             continue
         ms = concepts(edges[k])
         tokens += len(ms)

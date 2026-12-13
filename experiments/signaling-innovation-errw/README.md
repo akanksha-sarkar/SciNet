@@ -42,12 +42,24 @@ Needs numpy, scipy, networkx, matplotlib (the system `python3` here has them).
 `errw.py` holds the walk and the Heaps' fit; `correlations.py` holds the Fig. 4 measures and
 the null models; `common.py` handles data loading.
 
+**Scoring convention (fixed).** A walk is scored on the same number of tokens as the
+literature: the start node plus T − 1 steps, so S(1) = 1 for both and S(t) counts the
+distinct nodes among the first t visited. An earlier version of `errw.simulate` scored
+`heaps_curve(walk(T))[1:]`, i.e. t + 1 nodes at time t. That free extra token inflated
+S at small t and biased every simulated β down by ~0.01–0.02 (more in the early window).
+All numbers below use the fixed convention. The fix raised the δw = 0 ceiling from 0.83
+to 0.84–0.85, which is still below 0.86, and moved the early-window δw* (co-occurrence
+17.5 → 22.7, claim graph 0.29 → 0.64). The conclusions are unchanged. With the fix, the
+claim-graph sweep matches the `unweighted/random` variant of
+`../signaling-innovation-errw-weighted/` exactly; that variant was written separately and
+uses the same seeds.
+
 ## Results
 
 ### Simulator check: the paper's small-world networks (Fig. 2b)
 
 N = 10⁵, m = 1, T = 5·10⁴, 10 walks. Without reinforcement the walk recovers the paper's
-limits, β = 0.49 on the ring (theory 1/2) and 0.97 at p = 1 (theory 1). β falls
+limits, β = 0.51 on the ring (theory 1/2) and 0.98 at p = 1 (theory 1). β falls
 monotonically with δw for every p, as in the paper. `figures/fig2_sw.png`
 
 ### Table 1 analogue
@@ -69,11 +81,12 @@ network looks like theirs: highly clustered, with short paths. It is ~50× small
 ### Fitting δw (Fig. 3, Table 1 last column)
 
 **The paper's full-curve fit has no solution here.** Even with no reinforcement (δw = 0) the
-walk only reaches β ≈ 0.83 on either substrate, below the literature's 0.86. Reinforcement
+walk only reaches β ≈ 0.84 on either substrate (the best over the whole δw grid is 0.847 on
+co-occurrence and 0.843 on the claim graph), below the literature's 0.86. Reinforcement
 can only lower β (`figures/fig_beta_dw.png`, left).
 
 The cause is finite size (`figures/fig3_heaps.png`). Up to t ≈ 1000 the literature finds
-concepts slightly *slower* than a plain random walk (β 0.87 vs 0.90), which is the paper's
+concepts slightly *slower* than a plain random walk (β 0.87 vs 0.92), which is the paper's
 regime. After that the walk's discovery rate decays as it uses up a ~2k-node network, ending
 at ~1,330 of 1,951 nodes. The literature keeps a near-constant rate of ~0.43 new concepts per
 token until it has named all 1,982, which it does by construction.
@@ -82,13 +95,13 @@ Fitting only the unsaturated window (t ∈ [10, 1000]) does give a solution:
 
 | substrate / sequence | β target | δw* | β at δw* (mean ± sd over walks) |
 |---|---|---|---|
-| co-occurrence / distinct | 0.868 | **17.5** | 0.874 ± 0.21 |
-| co-occurrence / mentions | 0.774 | 47.2 | 0.736 ± 0.30 |
-| claim graph / distinct | 0.868 | 0.29 | 0.858 ± 0.11 |
-| claim graph / mentions | 0.774 | 3.3 | 0.745 ± 0.28 |
+| co-occurrence / distinct | 0.868 | **22.7** | 0.860 ± 0.17 |
+| co-occurrence / mentions | 0.774 | 42.1 | 0.829 ± 0.26 |
+| claim graph / distinct | 0.868 | 0.64 | 0.866 ± 0.19 |
+| claim graph / mentions | 0.774 | 2.6 | 0.782 ± 0.28 |
 
 As in the paper, the denser substrate needs much stronger reinforcement for the same β. The
-paper fitted δw = 6–330 for ⟨k⟩ = 19–172; δw* = 17.5 at ⟨k⟩ = 45 falls inside that range. The
+paper fitted δw = 6–330 for ⟨k⟩ = 19–172; δw* = 22.7 at ⟨k⟩ = 45 falls inside that range. The
 per-walk spread at δw* is large. In this regime some walks get trapped on a few reinforced
 edges and others escape, so the fitted value is only meaningful as a mean.
 
@@ -101,11 +114,11 @@ permutation. Null values are means over 10 draws. `figures/fig4_corr.png`
 | sequence | median Δt (real / loc / glob) | mean entropy H (real / loc / glob) |
 |---|---|---|
 | literature | 282 / 291 / 332 | 0.647 / 0.649 / 0.694 |
-| ERRW, δw* = 17.5 | **28** / 187 / 224 | **0.560** / 0.722 / 0.748 |
-| plain RW, δw = 0 | 388 / 433 / 462 | 0.626 / 0.669 / 0.679 |
+| ERRW, δw* = 22.7 | **4** / 173 / 215 | **0.505** / 0.726 / 0.753 |
+| plain RW, δw = 0 | 387 / 429 / 464 | 0.624 / 0.666 / 0.679 |
 
 The ERRW reproduces the paper's model-side result. It is strongly bursty, with return times
-~7× shorter than loc, lower entropy, and repeated short subsequences that the nulls lack.
+~40× shorter than loc, lower entropy, and repeated short subsequences that the nulls lack.
 **The literature sequence is not**: on inter-event times and entropy it sits on top of its
 loc null (ΔH = 0.002; loc sd 0.008). Its only departure from glob is the one loc also has,
 namely that concepts can't recur before they are introduced. Its one real signal is in
@@ -117,7 +130,7 @@ repeats persist past l = 20. The paper found correlations in real sequences like
 the model. Here the fitted model is far more correlated than the data, so matching β does
 not match the temporal structure.
 
-(The `mentions` variant does look bursty, with median Δt 5 vs 211 for loc, but that comes
+(The `mentions` variant does look bursty, with median Δt 5 vs 212 for loc, but that comes
 from repeats within a paper, not from reuse of a concept across papers.)
 
 ## Takeaways
@@ -143,4 +156,6 @@ from repeats within a paper, not from reuse of a concept across papers.)
   log-linear interpolation of the β(δw) curve. Fig. 4 measures follow Tria et al. 2014;
   the supplement's exact definitions could not be machine-read from the PDF.
 - **Interpolation on a noisy curve.** For `mentions`, β re-simulated at δw* lands
-  0.03–0.04 below the target, inside the per-walk sd.
+  0.008 (claim graph) to 0.055 (co-occurrence) above the target, inside the per-walk sd.
+  β(δw) is steep and noisy near the co-occurrence crossing, so δw* there is only
+  approximate.

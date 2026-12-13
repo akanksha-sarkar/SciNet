@@ -70,9 +70,15 @@ def fit_beta(S: np.ndarray, t_min: int = 10, t_max: int | None = None, n_pts: in
 
 
 def simulate(g: Graph, T: int, dw: float, reps: int, seed: int):
-    """Mean S(t) over `reps` walks and the per-walk S(t) curves."""
+    """Mean S(t) over `reps` walks and the per-walk S(t) curves, t = 1..T.
+
+    S(t) counts distinct nodes among the first t visited, start included, so a walk is
+    scored on exactly as many tokens as the literature sequence (S(1) = 1 for both): a
+    T-token walk is the start plus T - 1 steps. (An earlier version scored
+    heaps_curve(walk(T))[1:], i.e. t + 1 nodes at time t; the free extra token inflated
+    S at small t and lowered the fitted beta by ~0.02.)"""
     rng = np.random.default_rng(seed)
-    curves = np.array([heaps_curve(walk(g, T, dw, rng))[1:] for _ in range(reps)], dtype=float)
+    curves = np.array([heaps_curve(walk(g, T - 1, dw, rng)) for _ in range(reps)], dtype=float)
     return curves.mean(axis=0), curves
 
 

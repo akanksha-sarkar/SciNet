@@ -92,7 +92,7 @@ python3 run.py && python3 plots.py   # numpy, scipy, networkx, matplotlib
 
 Headline: the literature's β = 0.86 falls inside the paper's range, and the simulator
 reproduces the paper's small-world results. On this ~2k-node network, though, the walk
-saturates, so δw can be fitted only on the early part of the curve (δw* ≈ 17). At that
+saturates, so δw can be fitted only on the early part of the curve (δw* ≈ 23). At that
 value the walk is far burstier than the literature, which is indistinguishable from its
 locally reshuffled null.
 
@@ -105,7 +105,7 @@ between the pair, not 1), and every walk starting at the earliest paper's first 
 
 ```sh
 cd experiments/signaling-innovation-errw-weighted
-python3 run.py && python3 frozen.py && python3 synthetic.py && python3 synthetic_large.py && python3 plots.py
+python3 run.py && python3 frozen.py && python3 frozen_features.py && python3 synthetic.py && python3 synthetic_large.py && python3 plots.py
 ```
 
 Headline: with both changes, a plain random walk (δw* ≈ 0) matches the literature's early
@@ -116,9 +116,40 @@ the literature only at Spearman ρ ≈ 0.3 per walk (0.47 in expectation). That 
 than ranking by node strength, and it finds late-arriving hubs (mTORC1, YAP1, PD-L1) far
 too early. On graphs frozen at 2005/2010/2015, so no future information
 leaks in, a walk predicts where the next five years' new concepts attach (AUC ≈ 0.69)
-exactly as well as node strength, and no better. Synthetic control graphs (Watts–Strogatz /
+exactly as well as node strength, and no better. Nothing else tested beats strength either:
+new concepts attach by near-linear preferential attachment in degree (α ≈ 0.93) with no
+detectable aging; recency helps by ≤ 0.007 AUC, and local structure (clustering,
+constraint, betweenness, coreness, community bridging) adds nothing beyond degree.
+Synthetic control graphs (Watts–Strogatz /
 Holme–Kim × ⟨k⟩ 4/16 × low/high clustering × four integer-weight schemes) show the claim
 graph behaves like its own degree sequence, and that on every topology, fitting β forces a
 bursty walk that the literature does not show. On six large (N = 50,000) graphs the full-curve fit,
 impossible on the 2k-node graph, works. Mean degree sets the reinforcement needed and
 clustering lowers it, but every fitted walk still revisits concepts within 2–4 steps.
+
+### Directed multigraph ERRW variant
+
+`experiments/signaling-innovation-errw-directed/` keeps the claim graph exactly as
+extracted. Every claim is its own directed, unit-weight edge (parallel edges kept,
+reinforced copy by copy, in the claim's direction only), and all 1,982 concepts are used.
+The 731 dead-end concepts (no outgoing claim) force a teleport, either to a uniformly
+random concept or back to the walk's start.
+
+```sh
+cd experiments/signaling-innovation-errw-directed
+python3 run.py && python3 frozen_directed.py && python3 recent.py && python3 plots.py
+```
+
+Headline: the directed walker hits a dead end every ~2.8 steps, so teleport handling
+dominates. Uniform teleport finds concepts too fast (early β 0.905 vs 0.868), which makes
+reinforcement necessary again (δw* ≈ 2.9). Restart is far too slow, because only 819
+concepts are reachable from the earliest paper's concept. Keeping direction removes the
+spurious burstiness of the undirected walks: the plain directed walk is as unbursty as the
+literature. But it predicts *which* concepts come next worse than undirected strength
+(order ρ 0.29 vs 0.43; frozen-graph AUC −0.06). New concepts attach both upstream and
+downstream of known ones, and a walk that moves only along claim direction sees only
+one side. Teleporting to recently active concepts doesn't fix this. Teleporting to the walk's own
+recent visits confines it to the 819 concepts reachable from its start (early β ≤ 0.76 at
+any memory window or δw), because the 712 concepts that no claim points to can only be
+reached by outside novelty. Teleporting to the literature's last 3 years of concepts is
+the best frozen-test target (−0.039 AUC vs strength), but it doesn't reach strength.
