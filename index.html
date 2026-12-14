@@ -1,24 +1,74 @@
 <!doctype html>
-<html lang="en" data-theme="dark" data-domain="signaling">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Cell Signaling · SciNet</title>
-    <meta name="description" content="A knowledge graph mined from the cell-signaling literature — every claim traceable to its source quote. CS 6850: scientific discovery using network dynamics." />
+    <title>SciNet · Scientific discovery using network dynamics</title>
+    <meta name="description" content="SciNet — interactive dashboards over curated, quote-anchored knowledge graphs mined from the scientific literature. Every edge is a claim traceable to its source quote. CS 6850." />
     <meta name="theme-color" content="#0e1116" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="SciNet" />
+    <meta property="og:description" content="Interactive dashboards over curated, quote-anchored scientific knowledge graphs. Pick a domain to explore." />
     <link rel="stylesheet" href="./style.css" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%95%B8%EF%B8%8F%3C/text%3E%3C/svg%3E" />
   </head>
   <body>
     <header class="topbar">
-      <a class="brand" href="#/overview" title="Overview">
+      <div class="brand">
         <span class="brand-mark">🕸️</span>
-        <span class="brand-name" id="brand-name">Cell Signaling</span>
-      </a>
-      <nav class="nav" id="nav"></nav>
+        <span class="brand-name">SciNet</span>
+      </div>
       <button class="theme-toggle" id="theme-toggle" title="Toggle theme">◑</button>
     </header>
-    <main id="view" class="view"></main>
-    <script type="module" src="./app.js"></script>
+    <main class="view">
+      <h1>SciNet</h1>
+      <p class="tagline">Scientific discovery using network dynamics · CS 6850</p>
+      <p class="lead">Interactive dashboards over curated, quote-anchored knowledge
+        graphs mined from the scientific literature — every edge is a claim that
+        traces back to a verbatim quote in a source paper. Pick a domain to explore.</p>
+      <div class="grid domain-cards" id="domains">
+        <div class="empty">Loading domains…</div>
+      </div>
+    </main>
+    <script type="module">
+      import { loadDomains, fmt } from "./data.js";
+
+      // Theme toggle — inlined so the landing needs none of the dashboard engine.
+      const rootEl = document.documentElement;
+      try {
+        const saved = localStorage.getItem("skb-theme");
+        if (saved) rootEl.dataset.theme = saved;
+      } catch {}
+      document.getElementById("theme-toggle").addEventListener("click", () => {
+        const next = rootEl.dataset.theme === "light" ? "dark" : "light";
+        rootEl.dataset.theme = next;
+        try { localStorage.setItem("skb-theme", next); } catch {}
+      });
+
+      const esc = (s) =>
+        (s || "").replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
+      const wrap = document.getElementById("domains");
+      try {
+        const domains = await loadDomains();
+        // Largest graphs first, so the biggest knowledge bases lead.
+        domains.sort((a, b) => (b.stats?.edges || 0) - (a.stats?.edges || 0));
+        wrap.innerHTML = domains.length
+          ? domains
+              .map(
+                (d) => `
+            <a class="card domain-card" href="./${encodeURIComponent(d.name)}/">
+              <div class="domain-card-title">${esc(d.title || d.name)}</div>
+              ${d.description ? `<div class="domain-card-desc muted">${esc(d.description)}</div>` : ""}
+              ${d.stats ? `<div class="domain-card-stats muted mono">${fmt(d.stats.papers)} papers · ${fmt(d.stats.claims)} claims · ${fmt(d.stats.edges)} edges</div>` : ""}
+              <div class="domain-card-go muted">Explore →</div>
+            </a>`,
+              )
+              .join("")
+          : `<div class="empty">No domains built yet.</div>`;
+      } catch (e) {
+        wrap.innerHTML = `<div class="empty">Failed to load domains.</div>`;
+        console.error(e);
+      }
+    </script>
   </body>
 </html>
