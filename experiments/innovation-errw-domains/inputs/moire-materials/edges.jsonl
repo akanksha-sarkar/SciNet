@@ -1,0 +1,806 @@
+{"claim_id": "ahn2019:findings:000", "subject": "fragile topology of the nearly flat bands in twisted bilayer graphene at magic angle", "object": "nontrivial topology of two-dimensional real wave functions characterized by the Euler class", "relation": "explained_by"}
+{"claim_id": "ahn2019:findings:002", "subject": "two-band system with the Euler class e2", "object": "band crossing points whose total winding number is equal to \u22122e2", "relation": "hosts"}
+{"claim_id": "ahn2019:findings:002", "subject": "systems with a nonzero Euler class", "object": "conventional Nielsen-Ninomiya theorem", "relation": "contradicts"}
+{"claim_id": "ahn2019:findings:003", "subject": "topological phase transition between two insulators carrying distinct Euler classes", "object": "pair creation and annihilation of vortices accompanied by winding number changes across Dirac strings", "relation": "explained_by"}
+{"claim_id": "ahn2019:findings:005", "subject": "nontrivial second-order topology", "object": "additional chiral symmetry", "relation": "requires"}
+{"claim_id": "ahn2019:findings:005", "subject": "associated corner charges", "object": "additional chiral symmetry", "relation": "requires"}
+{"claim_id": "ahn2019:findings:006", "subject": "two lower bands", "object": "two Dirac points with the same winding number", "relation": "hosts"}
+{"claim_id": "ahn2019:findings:006", "subject": "unit Euler class |e2|=1", "object": "Wilson loop spectrum", "relation": "measured_by"}
+{"claim_id": "ahn2019:findings:007", "subject": "checkerboard lattice model", "object": "quadratic band crossing point at M", "relation": "hosts"}
+{"claim_id": "ahn2019:findings:007", "subject": "the total winding number", "object": "\u03c0 Berry phase along non-contractible cycles of the Brillouin zone", "relation": "explained_by"}
+{"claim_id": "ahn2019:context:000", "subject": "obstruction to constructing well-localized Wannier functions describing the four nearly flat bands in TBG", "object": "the two Dirac points in each valley-filtered two-band system have the same winding number", "relation": "explained_by"}
+{"claim_id": "ahn2019:context:000", "subject": "Wannier obstruction", "object": "trivial bands", "relation": "tuned_by"}
+{"claim_id": "ahn2019:context:002", "subject": "low-energy continuum theory", "object": "massless Dirac points at K and K' in the nearly flat bands of TBG", "relation": "predicts"}
+{"claim_id": "ahn2019:context:002", "subject": "several theoretical studies", "object": "massless Dirac points at K and K' in the nearly flat bands of TBG", "relation": "confirms"}
+{"claim_id": "ahn2019:context:002", "subject": "quantum oscillation measurement", "object": "massless Dirac points at K and K' in the nearly flat bands of TBG", "relation": "confirms"}
+{"claim_id": "alexeev2019:findings:000", "subject": "MoSe2/WS2 heterobilayers", "object": "hybridised exciton (hX) states", "relation": "hosts"}
+{"claim_id": "alexeev2019:findings:000", "subject": "twist-dependent redshift of up to 60 meV of the PL peaks of the hybridised exciton (hX) states", "object": "excitonic bands hybridise", "relation": "explained_by"}
+{"claim_id": "alexeev2019:findings:000", "subject": "redshift of up to 60 meV of the PL peaks of the hybridised exciton (hX) states", "object": "photoluminescence (PL)", "relation": "measured_by"}
+{"claim_id": "alexeev2019:findings:003", "subject": "P1 PL peak energy", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "alexeev2019:findings:008", "subject": "hX*", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "alexeev2019:findings:008", "subject": "hX3", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "alexeev2019:findings:008", "subject": "hX2", "object": "T\u2248220K", "relation": "requires"}
+{"claim_id": "alexeev2019:findings:008", "subject": "new PL feature corresponding to hX2", "object": "thermal activation", "relation": "explained_by"}
+{"claim_id": "alexeev2019:findings:009", "subject": "Theoretical hX band calculations", "object": "twist-angle dependence of the P1/\u0393-hX PL peak energy", "relation": "confirms"}
+{"claim_id": "alexeev2019:context:002", "subject": "graphene/hBN structures", "object": "electronic minibands", "relation": "hosts"}
+{"claim_id": "alexeev2019:context:002", "subject": "twisted graphene bilayers", "object": "superconductor-insulator transition", "relation": "hosts"}
+{"claim_id": "alexeev2019:context:002", "subject": "superconductor-insulator transition", "object": "magic twist angles", "relation": "tuned_by"}
+{"claim_id": "bistritzer2011:findings:000", "subject": "Dirac-point velocity", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "bistritzer2011:findings:002", "subject": "low energy spectrum", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "bistritzer2011:findings:002", "subject": "large interlayer coupling effects", "object": "high energy van Hove singularities", "relation": "requires"}
+{"claim_id": "bultinck2020:findings:005", "subject": "K-IVC order parameter", "object": "sublattice potential (hBN alignment)", "relation": "tuned_by"}
+{"claim_id": "burg2019:findings:000", "subject": "TDBG samples", "object": "single-particle band gaps", "relation": "hosts"}
+{"claim_id": "burg2019:findings:000", "subject": "single-particle band gaps", "object": "resistivity", "relation": "measured_by"}
+{"claim_id": "burg2019:findings:000", "subject": "single-particle band gaps", "object": "filling of the first moir\u00e9 band", "relation": "tuned_by"}
+{"claim_id": "burg2019:findings:004", "subject": "\u03c1xx", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "burg2019:context:000", "subject": "gap in a half-filled band", "object": "strong correlation physics", "relation": "explained_by"}
+{"claim_id": "burg2019:context:000", "subject": "ultra-cold atoms trapped in optical lattices", "object": "gap in a half-filled band", "relation": "hosts"}
+{"claim_id": "cai2023:findings:000", "subject": "twisted MoTe2 bilayer", "object": "ferromagnetism", "relation": "hosts"}
+{"claim_id": "cai2023:findings:000", "subject": "ferromagnetism", "object": "fractionally hole filled moir\u00e9 minibands", "relation": "tuned_by"}
+{"claim_id": "cai2023:findings:000", "subject": "ferromagnetism", "object": "Magnetic circular dichroism", "relation": "measured_by"}
+{"claim_id": "cai2023:findings:002", "subject": "v = -1 state", "object": "predicted QAH state", "relation": "confirms"}
+{"claim_id": "cai2023:findings:002", "subject": "non-ferromagnetic states on the electron doping side", "object": "trivial correlated insulators", "relation": "hosts"}
+{"claim_id": "cai2023:findings:004", "subject": "PL intensity", "object": "v = -1 and -2/3", "relation": "tuned_by"}
+{"claim_id": "cai2023:findings:004", "subject": "weak feature at v = -3/5", "object": "magnetic field of ~1T", "relation": "requires"}
+{"claim_id": "cai2023:findings:005", "subject": "critical electric field Dc for suppressing the ferromagnetic state", "object": "fractionally filled insulating state v = -2/3", "relation": "tuned_by"}
+{"claim_id": "cai2023:findings:006", "subject": "coercive field \u00b5oHC", "object": "hole doping", "relation": "tuned_by"}
+{"claim_id": "cai2023:findings:007", "subject": "Curie temperature", "object": "filling factors", "relation": "tuned_by"}
+{"claim_id": "cai2023:findings:008", "subject": "v = -1 ferromagnetic insulating state", "object": "QAH state", "relation": "hosts"}
+{"claim_id": "cai2023:findings:008", "subject": "C = -2/3 and -3/5 ferromagnetic insulating states at fractional fillings", "object": "fractional quantum anomalous Hall state", "relation": "hosts"}
+{"claim_id": "cai2023:findings:009", "subject": "exact diagonalization calculations", "object": "the two observed FQAH states", "relation": "confirms"}
+{"claim_id": "cai2023:findings:009", "subject": "many-body Chern numbers for v = -2/3 and -3/5", "object": "exact diagonalization calculations", "relation": "measured_by"}
+{"claim_id": "cai2023:findings:010", "subject": "correlated insulating state at v = -1", "object": "displacement field", "relation": "tuned_by"}
+{"claim_id": "cai2023:findings:010", "subject": "v = -2/3 state", "object": "displacement field", "relation": "tuned_by"}
+{"claim_id": "cai2023:findings:010", "subject": "RMCD signal", "object": "displacement field", "relation": "tuned_by"}
+{"claim_id": "cai2023:findings:010", "subject": "ferromagnetism", "object": "displacement field", "relation": "tuned_by"}
+{"claim_id": "cai2023:findings:012", "subject": "ferromagnetic v = -2/3 state", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "cai2023:context:000", "subject": "near 4-degree twisted MoTe2 homobilayers", "object": "electrically tunable ferromagnetic states that spontaneously break time-reversal symmetry", "relation": "hosts"}
+{"claim_id": "cai2023:context:002", "subject": "graphene", "object": "quantum anomalous Hall effect", "relation": "hosts"}
+{"claim_id": "cai2023:context:002", "subject": "the search for the fractional analog", "object": "quantum anomalous Hall effect", "relation": "motivated_by"}
+{"claim_id": "cai2023:context:003", "subject": "theoretical works", "object": "topological flat bands with opposite Chern numbers in the two spin/valley sectors", "relation": "predicts"}
+{"claim_id": "cai2023:context:003", "subject": "theoretical works", "object": "integer and fractional QAH states", "relation": "predicts"}
+{"claim_id": "cai2023:context:003", "subject": "this experimental search", "object": "theoretical works", "relation": "motivated_by"}
+{"claim_id": "cao2018a:findings:000", "subject": "resulting flat band structure near charge neutrality", "object": "theoretically predicted magic angle", "relation": "tuned_by"}
+{"claim_id": "cao2018a:findings:000", "subject": "resulting flat band structure near charge neutrality", "object": "strongly-correlated electronic system", "relation": "hosts"}
+{"claim_id": "cao2018a:findings:000", "subject": "these flat bands", "object": "half-filling insulating phases", "relation": "hosts"}
+{"claim_id": "cao2018a:findings:000", "subject": "half-filling insulating phases", "object": "electrons localized in the moir\u00e9 superlattice", "relation": "explained_by"}
+{"claim_id": "cao2018a:findings:001", "subject": "superlattice gaps", "object": "hybridization", "relation": "explained_by"}
+{"claim_id": "cao2018a:findings:001", "subject": "superlattice gaps", "object": "thermal activation", "relation": "measured_by"}
+{"claim_id": "cao2018a:findings:005", "subject": "25-fold reduction in Fermi velocity near charge neutrality", "object": "temperature-dependent Shubnikov-de Haas oscillation amplitude", "relation": "measured_by"}
+{"claim_id": "cao2018a:findings:005", "subject": "25-fold reduction in Fermi velocity near charge neutrality", "object": "flat bands", "relation": "confirms"}
+{"claim_id": "cao2018a:findings:006", "subject": "capacitance data of device D2 near the Dirac point", "object": "Fermi velocity reduced to about 0.15v0", "relation": "requires"}
+{"claim_id": "cao2018a:findings:009", "subject": "HFIPs", "object": "perpendicular magnetic field", "relation": "tuned_by"}
+{"claim_id": "cao2018a:findings:009", "subject": "HFIPs", "object": "in-plane magnetic field", "relation": "tuned_by"}
+{"claim_id": "cao2018a:context:001", "subject": "superlattice gap insulating states", "object": "hybridization", "relation": "explained_by"}
+{"claim_id": "cao2018b:findings:000", "subject": "twisted bilayer graphene (TBG)", "object": "ultra-flat bands near charge neutrality", "relation": "hosts"}
+{"claim_id": "cao2018b:findings:000", "subject": "ultra-flat bands near charge neutrality", "object": "1.1\u00b0", "relation": "tuned_by"}
+{"claim_id": "cao2018b:findings:000", "subject": "correlated insulating states at half-filling", "object": "ultra-flat bands near charge neutrality", "relation": "explained_by"}
+{"claim_id": "cao2018b:findings:001", "subject": "zero-resistance state", "object": "electrostatic doping", "relation": "tuned_by"}
+{"claim_id": "cao2018b:findings:002", "subject": "small Fermi surfaces", "object": "quantum oscillations", "relation": "measured_by"}
+{"claim_id": "cao2018b:findings:011", "subject": "critical field", "object": "doping density", "relation": "tuned_by"}
+{"claim_id": "cao2018b:findings:012", "subject": "periodic oscillations of resistance and critical current", "object": "phase-coherent transport through arrays of Josephson junctions", "relation": "explained_by"}
+{"claim_id": "cao2018b:findings:013", "subject": "perpendicular critical field of device M1", "object": "Ginzburg-Landau theory", "relation": "confirms"}
+{"claim_id": "cao2018b:findings:015", "subject": "correlated insulator", "object": "magnetic field", "relation": "tuned_by"}
+{"claim_id": "cao2018b:findings:015", "subject": "correlated insulator", "object": "Zeeman effect", "relation": "explained_by"}
+{"claim_id": "cao2018b:context:001", "subject": "Coulomb energy", "object": "quantum kinetic energy", "relation": "competes_with"}
+{"claim_id": "cao2018b:context:001", "subject": "correlated insulator at half-filling", "object": "competition between Coulomb energy and quantum kinetic energy", "relation": "explained_by"}
+{"claim_id": "cao2018b:context:001", "subject": "Mott-like insulating states", "object": "doping density ns/2 \u2248 1.2~1.6\u00d710^12 cm^-2", "relation": "requires"}
+{"claim_id": "cao2018b:context:001", "subject": "doping density required to reach the Mott-like insulating states", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "cao2018b:context:001", "subject": "Mott-like insulating state", "object": "superconductivity", "relation": "coexists_with"}
+{"claim_id": "cao2018b:context:002", "subject": "Mott-like insulator phase", "object": "strong magnetic field around 6 T", "relation": "tuned_by"}
+{"claim_id": "cao2018b:context:003", "subject": "Fractional Landau fan values (s)", "object": "Hofstadter's butterfly", "relation": "explained_by"}
+{"claim_id": "cao2018b:context:003", "subject": "Hofstadter's butterfly", "object": "magnetic field", "relation": "tuned_by"}
+{"claim_id": "cao2018b:context:003", "subject": "Hofstadter's butterfly", "object": "intersection of Landau levels with different integer s", "relation": "requires"}
+{"claim_id": "cao2020:context:001", "subject": "present measured g-factors", "object": "possible purely spin-polarized ground state", "relation": "contradicts"}
+{"claim_id": "cao2021:findings:001", "subject": "resistive 'wedge'-like feature", "object": "superconducting dome", "relation": "competes_with"}
+{"claim_id": "cao2021:findings:002", "subject": "superconductivity", "object": "small perpendicular magnetic field", "relation": "tuned_by"}
+{"claim_id": "cao2021:findings:002", "subject": "superconductor-to-insulator transition", "object": "small magnetic field", "relation": "tuned_by"}
+{"claim_id": "cao2021:findings:003", "subject": "superconducting dome", "object": "perpendicular field", "relation": "tuned_by"}
+{"claim_id": "cao2021:findings:005", "subject": "superconductivity", "object": "in-plane magnetic field angle", "relation": "tuned_by"}
+{"claim_id": "cao2021:findings:005", "subject": "superconductivity", "object": "resistivity", "relation": "measured_by"}
+{"claim_id": "cao2021:findings:008", "subject": "critical current Ic of device B", "object": "in-plane magnetic field direction", "relation": "tuned_by"}
+{"claim_id": "cao2021:findings:008", "subject": "two critical currents at 110 nA and 210 nA", "object": "differential resistance", "relation": "measured_by"}
+{"claim_id": "cao2021:findings:010", "subject": "valley-dependent momentum shift", "object": "in-plane field", "relation": "tuned_by"}
+{"claim_id": "cao2021:findings:010", "subject": "de-pairing energy", "object": "in-plane field", "relation": "tuned_by"}
+{"claim_id": "carr2017:findings:002", "subject": "van Hove singularity", "object": "hybridization at the overlap of Dirac cones from the two layers' valleys", "relation": "explained_by"}
+{"claim_id": "carr2017:findings:002", "subject": "van Hove singularity", "object": "STM", "relation": "measured_by"}
+{"claim_id": "carr2017:findings:003", "subject": "DoS at the VHS", "object": "AB (BA) stacking", "relation": "tuned_by"}
+{"claim_id": "carr2017:findings:004", "subject": "relative stability of AB and AA stacking", "object": "Li-ion intercalation", "relation": "tuned_by"}
+{"claim_id": "carr2017:findings:004", "subject": "twist angle", "object": "Li-ion intercalation", "relation": "tuned_by"}
+{"claim_id": "carr2017:findings:005", "subject": "first, second, and third VHS", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "carr2017:findings:007", "subject": "the peak of the VHS", "object": "magnetic field", "relation": "tuned_by"}
+{"claim_id": "carr2017:findings:007", "subject": "these results", "object": "experimental STM measurements", "relation": "confirms"}
+{"claim_id": "carr2017:findings:009", "subject": "good quantization of \u03c3xy", "object": "integrating over the entire configuration space \u03a9", "relation": "requires"}
+{"claim_id": "carr2017:context:000", "subject": "electronic density of states", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "carr2017:context:000", "subject": "conductivity", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "carr2017:context:000", "subject": "domain-wall phase", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "carr2017:context:000", "subject": "domain-wall phase", "object": "stacking configuration", "relation": "explained_by"}
+{"claim_id": "carr2017:context:000", "subject": "this paper's method", "object": "domain-wall phase", "relation": "motivated_by"}
+{"claim_id": "carr2017:context:001", "subject": "large super-cell approximations", "object": "special values of the twist angle", "relation": "requires"}
+{"claim_id": "chen2020:findings:000", "subject": "TLG/hBN's moir\u00e9 minibands", "object": "perpendicular electric field", "relation": "tuned_by"}
+{"claim_id": "chen2020:findings:000", "subject": "TLG/hBN's moir\u00e9 minibands", "object": "magneto-transport", "relation": "measured_by"}
+{"claim_id": "chen2020:findings:003", "subject": "hole minibands", "object": "correlated insulator", "relation": "hosts"}
+{"claim_id": "chen2020:context:001", "subject": "lattice models with complex hopping parameters", "object": "Chern insulators with integer quantum Hall effects", "relation": "predicts"}
+{"claim_id": "chen2020a:findings:002", "subject": "tMBG", "object": "ferromagnetism", "relation": "hosts"}
+{"claim_id": "chen2020a:findings:002", "subject": "ferromagnetism", "object": "electrostatic doping", "relation": "tuned_by"}
+{"claim_id": "chen2020a:findings:002", "subject": "ferromagnetism", "object": "anomalous Hall effect", "relation": "coexists_with"}
+{"claim_id": "chen2020a:findings:002", "subject": "magnetization direction", "object": "electrostatic doping", "relation": "tuned_by"}
+{"claim_id": "chen2020a:findings:003", "subject": "the resistive state", "object": "anomalous Hall effect", "relation": "hosts"}
+{"claim_id": "chen2020a:findings:009", "subject": "ferromagnetic AHE state", "object": "chiral edge conduction", "relation": "hosts"}
+{"claim_id": "chen2020a:findings:009", "subject": "chiral edge conduction", "object": "Nonlocal resistance measurements", "relation": "measured_by"}
+{"claim_id": "chen2020a:context:000", "subject": "correlated insulator", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "chen2020a:context:000", "subject": "correlated insulator", "object": "pressure", "relation": "tuned_by"}
+{"claim_id": "chen2020a:context:000", "subject": "superconductivity", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "chen2020a:context:000", "subject": "superconductivity", "object": "pressure", "relation": "tuned_by"}
+{"claim_id": "chen2020a:context:000", "subject": "ferromagnetism", "object": "boron nitride (BN) substrate", "relation": "requires"}
+{"claim_id": "chen2020a:context:000", "subject": "quantum anomalous Hall effect", "object": "boron nitride (BN) substrate", "relation": "requires"}
+{"claim_id": "chen2020a:context:001", "subject": "twisted double bilayer graphene", "object": "spin-polarized correlated insulator states", "relation": "hosts"}
+{"claim_id": "chen2020a:context:001", "subject": "spin-polarized correlated insulator states", "object": "perpendicular electric field", "relation": "tuned_by"}
+{"claim_id": "chen2020a:context:002", "subject": "correlated and topological states", "object": "flat bands with non-zero Chern numbers", "relation": "explained_by"}
+{"claim_id": "chen2020a:context:005", "subject": "tBLG devices slightly detuned from the magic angle", "object": "insulating state", "relation": "hosts"}
+{"claim_id": "chen2020a:context:005", "subject": "insulating state", "object": "quantum oscillations", "relation": "hosts"}
+{"claim_id": "chen2020a:context:005", "subject": "insulating state", "object": "finite perpendicular field", "relation": "tuned_by"}
+{"claim_id": "chen2020a:context:006", "subject": "model of the isolated conduction band of tMBG as four overlapping flat bands with varying spin and valley order", "object": "spontaneous polarization of carriers into a single symmetry-broken band with non-zero Chern number", "relation": "predicts"}
+{"claim_id": "chen2020a:context:006", "subject": "single symmetry-broken band with non-zero Chern number", "object": "quantum anomalous Hall effect", "relation": "hosts"}
+{"claim_id": "dean2013:context:000", "subject": "2D electrons subjected to both a magnetic field and a periodic electrostatic potential", "object": "self-similar recursive energy spectrum, known as Hofstadter's butterfly", "relation": "hosts"}
+{"claim_id": "dean2013:findings:000", "subject": "bilayer graphene/hBN device", "object": "moir\u00e9 pattern with triangular symmetry", "relation": "hosts"}
+{"claim_id": "dean2013:findings:000", "subject": "moir\u00e9 pattern with triangular symmetry and wavelength 15.5 \u00b1 0.9 nm", "object": "AFM imaging", "relation": "measured_by"}
+{"claim_id": "dean2013:findings:001", "subject": "satellite resistance peaks", "object": "Zero-field transport", "relation": "measured_by"}
+{"claim_id": "dean2013:findings:001", "subject": "satellite resistance peaks", "object": "depression in density of states at the superlattice Brillouin zone band edge", "relation": "explained_by"}
+{"claim_id": "dean2013:findings:001", "subject": "satellite features", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "dean2013:findings:001", "subject": "satellite features", "object": "BLG-hBN coupling", "relation": "explained_by"}
+{"claim_id": "dean2013:findings:002", "subject": "additional quantum Hall states", "object": "magnetic field", "relation": "tuned_by"}
+{"claim_id": "dean2013:findings:002", "subject": "additional quantum Hall states", "object": "Hofstadter-type fractal spectrum", "relation": "explained_by"}
+{"claim_id": "dean2013:findings:005", "subject": "mini quantum Hall series centered around B1/2", "object": "recursive nature of the Hofstadter spectrum", "relation": "confirms"}
+{"claim_id": "devakul2021:findings:005", "subject": "top two moir\u00e9 bands", "object": "opposite Chern numbers [+1,-1]", "relation": "hosts"}
+{"claim_id": "devakul2021:findings:010", "subject": "Berry curvature of the top band", "object": "\u03b8 = 1.67\u00b0", "relation": "tuned_by"}
+{"claim_id": "devakul2021:findings:014", "subject": "Exact diagonalization of the magnon excitation spectrum above the ferromagnetic state", "object": "Hartree-Fock phase boundaries for the metal-to-QAH transition", "relation": "confirms"}
+{"claim_id": "devakul2021:findings:018", "subject": "effective XXZ+DM spin model", "object": "critical twist angle \u03b8 = 0.95\u00b0 for the transition between AFMxy and FMxy phases", "relation": "predicts"}
+{"claim_id": "devakul2021:findings:018", "subject": "critical twist angle \u03b8 = 0.95\u00b0", "object": "HF results", "relation": "confirms"}
+{"claim_id": "guo2025:findings:000", "subject": "5 degree twisted bilayer WSe2", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "guo2025:findings:000", "subject": "superconductivity", "object": "displacement field", "relation": "tuned_by"}
+{"claim_id": "guo2025:findings:000", "subject": "superconductivity", "object": "metallic state", "relation": "coexists_with"}
+{"claim_id": "guo2025:findings:000", "subject": "metallic state", "object": "Fermi surface reconstruction", "relation": "hosts"}
+{"claim_id": "guo2025:findings:000", "subject": "Fermi surface reconstruction", "object": "antiferromagnetic order", "relation": "explained_by"}
+{"claim_id": "guo2025:findings:004", "subject": "TBKT/Tc", "object": "low-disorder superconductor", "relation": "explained_by"}
+{"claim_id": "guo2025:findings:005", "subject": "critical field", "object": "Ginzburg-Landau equation", "relation": "confirms"}
+{"claim_id": "guo2025:findings:005", "subject": "superconductivity", "object": "clean limit", "relation": "hosts"}
+{"claim_id": "guo2025:findings:006", "subject": "excess resistance", "object": "displacement field", "relation": "tuned_by"}
+{"claim_id": "guo2025:findings:006", "subject": "excess resistance", "object": "Fermi surface reconstruction", "relation": "explained_by"}
+{"claim_id": "guo2025:findings:006", "subject": "Fermi surface reconstruction", "object": "antiferromagnetic order", "relation": "explained_by"}
+{"claim_id": "guo2025:findings:007", "subject": "superconducting pocket", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "guo2025:findings:007", "subject": "superconductivity", "object": "magnetic phase", "relation": "coexists_with"}
+{"claim_id": "guo2025:findings:008", "subject": "hysteresis at the SC-AFM transition", "object": "first-order phase transition across the SC-AFM boundary", "relation": "confirms"}
+{"claim_id": "guo2025:findings:009", "subject": "failed superconductor", "object": "mixed phase of AFM and superconducting regions", "relation": "explained_by"}
+{"claim_id": "guo2025:findings:011", "subject": "metallic at all doping levels and displacement fields", "object": "larger twist angle", "relation": "explained_by"}
+{"claim_id": "guo2025:findings:011", "subject": "metallic at all doping levels and displacement fields", "object": "reduced BN thickness", "relation": "explained_by"}
+{"claim_id": "guo2025:context:000", "subject": "theoretical studies", "object": "superconductivity", "relation": "predicts"}
+{"claim_id": "guo2025:context:001", "subject": "Band structure calculations", "object": "regime of moderate correlations", "relation": "predicts"}
+{"claim_id": "halbertal2021:findings:000", "subject": "stacking energy landscape of bilayer structures", "object": "moir\u00e9 metrology", "relation": "measured_by"}
+{"claim_id": "halbertal2021:findings:001", "subject": "model", "object": "fine curving of single domain walls", "relation": "confirms"}
+{"claim_id": "halbertal2021:findings:007", "subject": "MX' stacking configuration", "object": "STM", "relation": "measured_by"}
+{"claim_id": "halbertal2021:findings:007", "subject": "DDW formation", "object": "STM", "relation": "measured_by"}
+{"claim_id": "halbertal2021:findings:007", "subject": "modeling", "object": "STM", "relation": "confirms"}
+{"claim_id": "halbertal2021:findings:008", "subject": "non-local photocurrent generation regime", "object": "100 K", "relation": "tuned_by"}
+{"claim_id": "halbertal2021:findings:008", "subject": "non-local photocurrent generation regime", "object": "high doping of 3 \u00d7 1012 cm\u22122", "relation": "tuned_by"}
+{"claim_id": "halbertal2021:findings:008", "subject": "non-local photocurrent generation regime", "object": "Cryogenic nano-photocurrent imaging", "relation": "measured_by"}
+{"claim_id": "halbertal2021:context:002", "subject": "balance between rhombohedral and Bernal phases", "object": "charging and biasing", "relation": "tuned_by"}
+{"claim_id": "jiang2019:findings:001", "subject": "pseudogap", "object": "Fermi level", "relation": "tuned_by"}
+{"claim_id": "jiang2019:findings:001", "subject": "pseudogap feature", "object": "dI/dV", "relation": "measured_by"}
+{"claim_id": "jiang2019:findings:003", "subject": "spectral weight redistribution from the LB to the UB", "object": "Fermi level", "relation": "tuned_by"}
+{"claim_id": "jiang2019:findings:003", "subject": "spectral weight redistribution from the LB to the UB", "object": "Mott-like insulating phase", "relation": "explained_by"}
+{"claim_id": "jiang2019:findings:004", "subject": "local charge", "object": "spectral weight transfer", "relation": "measured_by"}
+{"claim_id": "jin2019:findings:003", "subject": "peak I", "object": "electron doping", "relation": "tuned_by"}
+{"claim_id": "jin2019:findings:003", "subject": "peak III", "object": "electron doping", "relation": "tuned_by"}
+{"claim_id": "jin2019:findings:003", "subject": "peak II", "object": "electron doping", "relation": "tuned_by"}
+{"claim_id": "jin2019:findings:004", "subject": "empirical moir\u00e9 exciton model", "object": "experimental absorption spectrum", "relation": "confirms"}
+{"claim_id": "jin2019:findings:005", "subject": "theoretical model", "object": "experimental spectrum", "relation": "contradicts"}
+{"claim_id": "jin2019:findings:007", "subject": "relative twist angle between the WSe2 and WS2 layers", "object": "polarization-dependent SHG", "relation": "measured_by"}
+{"claim_id": "jin2019:context:000", "subject": "TMDC heterostructures", "object": "moir\u00e9 exciton minibands", "relation": "hosts"}
+{"claim_id": "jin2019:context:000", "subject": "moir\u00e9 exciton minibands", "object": "strong electron-hole correlation", "relation": "explained_by"}
+{"claim_id": "jin2019:context:002", "subject": "moir\u00e9 superlattice", "object": "STM", "relation": "measured_by"}
+{"claim_id": "kang2018:findings:001", "subject": "constructed Wannier states", "object": "space group and time reversal symmetries", "relation": "hosts"}
+{"claim_id": "kang2018:findings:001", "subject": "constructed Wannier states", "object": "non-trivial representation of the site symmetry group", "relation": "hosts"}
+{"claim_id": "kang2018:findings:006", "subject": "tight-binding model constructed from the maximally localized Wannier states", "object": "microscopic DFT-based tight-binding model", "relation": "confirms"}
+{"claim_id": "kang2018:context:000", "subject": "this paper's construction of a realistic low-energy model", "object": "superconductivity and correlated insulator(s) in magic-angle twisted bilayer graphene", "relation": "motivated_by"}
+{"claim_id": "kazmierczak2021:findings:000", "subject": "complete 2D strain tensors of TBG", "object": "Bragg interferometry", "relation": "measured_by"}
+{"claim_id": "kazmierczak2021:findings:000", "subject": "Bragg interferometry", "object": "four-dimensional scanning transmission electron microscopy (4D-STEM)", "relation": "requires"}
+{"claim_id": "kazmierczak2021:findings:003", "subject": "strain field mapping", "object": "reconstruction mechanism", "relation": "confirms"}
+{"claim_id": "kazmierczak2021:findings:003", "subject": "higher-energy AA region", "object": "\u03b8RAA", "relation": "tuned_by"}
+{"claim_id": "kazmierczak2021:findings:003", "subject": "AB domains", "object": "\u03b8RAB", "relation": "tuned_by"}
+{"claim_id": "kazmierczak2021:findings:007", "subject": "fully commensurate AB stacking", "object": "\u03b8m < 0.2\u00b0", "relation": "requires"}
+{"claim_id": "kazmierczak2021:findings:010", "subject": "flat low-energy modes", "object": "\u03b8RAA", "relation": "tuned_by"}
+{"claim_id": "kazmierczak2021:findings:010", "subject": "only four such bands exist at low energy", "object": "\u03b8RAB", "relation": "tuned_by"}
+{"claim_id": "kazmierczak2021:findings:011", "subject": "finite-element relaxation simulations", "object": "experimentally extracted strain distributions", "relation": "confirms"}
+{"claim_id": "kazmierczak2021:context:000", "subject": "Prior theoretical and multiscale modelling work", "object": "geometric trends for AA and saddle-point (SP) stacking region sizes in reconstructed TBG", "relation": "predicts"}
+{"claim_id": "kazmierczak2021:context:000", "subject": "the present measurements", "object": "trends previously predicted from multiscale modeling", "relation": "confirms"}
+{"claim_id": "kazmierczak2021:context:002", "subject": "magic-angle twisted bilayer graphene", "object": "intrinsic nematic order", "relation": "hosts"}
+{"claim_id": "kazmierczak2021:context:002", "subject": "magic-angle twisted bilayer graphene", "object": "strong nematic susceptibility", "relation": "hosts"}
+{"claim_id": "kazmierczak2021:context:002", "subject": "strong nematic susceptibility", "object": "heterostrain", "relation": "tuned_by"}
+{"claim_id": "kazmierczak2021:context:002", "subject": "localized, symmetry-breaking nanoscale features", "object": "mesoscale heterostrain", "relation": "tuned_by"}
+{"claim_id": "kazmierczak2021:context:002", "subject": "localized, symmetry-breaking nanoscale features", "object": "strain field maps", "relation": "measured_by"}
+{"claim_id": "kazmierczak2021:context:002", "subject": "localized, symmetry-breaking nanoscale features", "object": "displacement pinching model", "relation": "measured_by"}
+{"claim_id": "kerelsky2019:findings:009", "subject": "superconductivity", "object": "electron-electron interactions", "relation": "explained_by"}
+{"claim_id": "kerelsky2019:context:001", "subject": "TBLG near the magic angle", "object": "insulating state", "relation": "hosts"}
+{"claim_id": "kerelsky2019:context:001", "subject": "insulating state", "object": "transport measurements", "relation": "measured_by"}
+{"claim_id": "kerelsky2019:context:001", "subject": "this work", "object": "the presence of both superconducting and insulating states in TBLG near the magic angle", "relation": "motivated_by"}
+{"claim_id": "kerelsky2019:context:004", "subject": "Fermi velocity of monolayer graphene", "object": "many-body correlation effect", "relation": "explained_by"}
+{"claim_id": "kerelsky2019:context:004", "subject": "Fermi velocity of monolayer graphene", "object": "many-body self-energy GW calculations", "relation": "measured_by"}
+{"claim_id": "khalaf2019:findings:004", "subject": "two perfectly flat bands", "object": "outer coupling \u03b11=1.14 and inner coupling \u03b12=1.64", "relation": "tuned_by"}
+{"claim_id": "khalaf2019:findings:006", "subject": "estimated Coulomb interaction scale (\u03f50\u22484)", "object": "bandwidth", "relation": "competes_with"}
+{"claim_id": "khalaf2019:context:000", "subject": "continuum-model work (Bistritzer-MacDonald and related)", "object": "flat bands at a sequence of magic twist angles", "relation": "predicts"}
+{"claim_id": "khalaf2019:context:000", "subject": "intra-sublattice coupling wAA", "object": "lattice relaxation", "relation": "tuned_by"}
+{"claim_id": "khalaf2019:context:000", "subject": "further band flattening", "object": "lattice relaxation", "relation": "explained_by"}
+{"claim_id": "khalaf2019:context:000", "subject": "perfectly flat bands", "object": "chiral limit", "relation": "requires"}
+{"claim_id": "khalaf2019:context:001", "subject": "ABC trilayer graphene stacked on hexagonal boron nitride", "object": "correlated insulator", "relation": "hosts"}
+{"claim_id": "khalaf2019:context:001", "subject": "ABC trilayer graphene stacked on hexagonal boron nitride", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "khalaf2019:context:001", "subject": "twisted double bilayer graphene", "object": "correlated insulator", "relation": "hosts"}
+{"claim_id": "khalaf2019:context:001", "subject": "twisted double bilayer graphene", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "koshino2018:findings:001", "subject": "charge-ordered state", "object": "homogeneous state", "relation": "competes_with"}
+{"claim_id": "li2021:findings:003", "subject": "the Hall resistance", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "li2021:findings:003", "subject": "the Hall resistance", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "li2021:findings:003", "subject": "the Hall resistance", "object": "magnetic ordering", "relation": "explained_by"}
+{"claim_id": "li2021:findings:004", "subject": "the rest devices", "object": "quantized Hall resistance", "relation": "hosts"}
+{"claim_id": "li2021:findings:004", "subject": "quantized Hall resistance", "object": "moderate magnetic field of about 1 T", "relation": "requires"}
+{"claim_id": "li2021:findings:004", "subject": "quantized Hall resistance under a moderate magnetic field", "object": "higher disorder levels", "relation": "explained_by"}
+{"claim_id": "li2021:findings:009", "subject": "moir\u00e9 valence bands", "object": "non-zero valley-contrasting Chern number", "relation": "hosts"}
+{"claim_id": "lu2019:findings:003", "subject": "sharp hysteretic resistance enhancement", "object": "perpendicular magnetic field above 3.6 tesla", "relation": "tuned_by"}
+{"claim_id": "lu2019:findings:003", "subject": "sharp hysteretic resistance enhancement", "object": "field driven phase transition", "relation": "explained_by"}
+{"claim_id": "lu2019:context:003", "subject": "gapped state at the CNP", "object": "twist angle disorder", "relation": "tuned_by"}
+{"claim_id": "lu2024:findings:002", "subject": "fractional quantum anomalous Hall state", "object": "displacement field", "relation": "tuned_by"}
+{"claim_id": "lu2024:findings:002", "subject": "fractional quantum anomalous Hall state", "object": "filling factor v", "relation": "tuned_by"}
+{"claim_id": "lu2024:findings:007", "subject": "Rxy", "object": "ne and v", "relation": "tuned_by"}
+{"claim_id": "lu2024:findings:012", "subject": "two devices", "object": "quantum anomalous Hall effect", "relation": "hosts"}
+{"claim_id": "lu2024:findings:012", "subject": "two devices", "object": "fractional quantum anomalous Hall state", "relation": "hosts"}
+{"claim_id": "lu2024:context:000", "subject": "twisted MoTe2", "object": "fractional quantum anomalous Hall state", "relation": "hosts"}
+{"claim_id": "lu2024:context:000", "subject": "fractional quantum anomalous Hall state", "object": "moir\u00e9 filling factor v > 1/2", "relation": "requires"}
+{"claim_id": "lu2024:context:000", "subject": "graphene-based system", "object": "fractional quantum anomalous Hall state", "relation": "hosts"}
+{"claim_id": "lu2024:context:003", "subject": "trilayer RG/hBN", "object": "Chern insulator", "relation": "hosts"}
+{"claim_id": "lu2024:context:004", "subject": "continuous CFL-to-Fermi-liquid phase transition", "object": "displacement field", "relation": "tuned_by"}
+{"claim_id": "nam2017:findings:002", "subject": "Fermi velocity", "object": "lattice relaxation", "relation": "tuned_by"}
+{"claim_id": "nam2017:findings:003", "subject": "pseudo magnetic field of more than 30T", "object": "lattice distortion", "relation": "explained_by"}
+{"claim_id": "nam2017:findings:004", "subject": "wd \u2248 5.2 nm", "object": "experimental observation of the shear boundary width of about 6 nm", "relation": "confirms"}
+{"claim_id": "nam2017:findings:006", "subject": "band flattening at the Dirac point", "object": "lattice strain", "relation": "tuned_by"}
+{"claim_id": "nam2017:findings:006", "subject": "critical angle for vanishing Fermi velocity", "object": "lattice strain", "relation": "tuned_by"}
+{"claim_id": "nam2017:context:001", "subject": "corrugation in the perpendicular direction", "object": "out-of-plane motion", "relation": "explained_by"}
+{"claim_id": "nuckolls2020:findings:001", "subject": "C = +2", "object": "magnetic field", "relation": "tuned_by"}
+{"claim_id": "nuckolls2020:findings:001", "subject": "C = \u00b11", "object": "magnetic field", "relation": "tuned_by"}
+{"claim_id": "nuckolls2020:findings:001", "subject": "C = \u00b13 and C = -2", "object": "magnetic field", "relation": "tuned_by"}
+{"claim_id": "nuckolls2020:findings:003", "subject": "quantum Hall ferromagnetic states", "object": "exchange interactions", "relation": "explained_by"}
+{"claim_id": "nuckolls2020:findings:004", "subject": "correlation-induced gaps", "object": "magnetic field", "relation": "tuned_by"}
+{"claim_id": "nuckolls2020:findings:004", "subject": "correlation-induced gaps", "object": "topological character", "relation": "hosts"}
+{"claim_id": "nuckolls2020:findings:007", "subject": "zeroth Landau levels", "object": "Haldane mass that changes sign across the CNP", "relation": "explained_by"}
+{"claim_id": "nuckolls2020:context:001", "subject": "Chern states with C = -1 at \u03bd = -3 and C = -2 at \u03bd = -2", "object": "weakly interacting single-particle picture", "relation": "explained_by"}
+{"claim_id": "nuckolls2020:context:002", "subject": "flat bands' sharp LDOS peaks (van Hove singularities)", "object": "strong electron-electron interactions", "relation": "explained_by"}
+{"claim_id": "nuckolls2020:context:002", "subject": "flat bands' sharp LDOS peaks (van Hove singularities)", "object": "DT-STS", "relation": "measured_by"}
+{"claim_id": "nuckolls2020:context:002", "subject": "flat bands' sharp LDOS peaks (van Hove singularities)", "object": "partial flat-band fillings", "relation": "tuned_by"}
+{"claim_id": "nuckolls2020:context:003", "subject": "signatures of compressibility changes", "object": "magneto-capacitance measurements", "relation": "measured_by"}
+{"claim_id": "nuckolls2020:context:003", "subject": "correlated gaps induced at EF", "object": "SCCI phases", "relation": "explained_by"}
+{"claim_id": "oh2021:findings:000", "subject": "tunneling spectra below Tc", "object": "conventional s-wave superconductor", "relation": "contradicts"}
+{"claim_id": "oh2021:findings:000", "subject": "tunneling spectra below Tc", "object": "nodal superconductor with an anisotropic pairing mechanism", "relation": "explained_by"}
+{"claim_id": "oh2021:findings:001", "subject": "tunneling gap \u0394T", "object": "mean-field BCS ratio", "relation": "contradicts"}
+{"claim_id": "oh2021:findings:001", "subject": "Andreev reflection gap ratio 2\u0394AR/kBTc ~ 6", "object": "mean-field BCS ratio", "relation": "contradicts"}
+{"claim_id": "oh2021:findings:001", "subject": "gap \u0394AR", "object": "Andreev reflection spectroscopy", "relation": "measured_by"}
+{"claim_id": "oh2021:findings:002", "subject": "tunneling gap", "object": "pseudogap", "relation": "explained_by"}
+{"claim_id": "oh2021:findings:004", "subject": "DT-STS", "object": "transport phase diagram of a correlated insulator transitioning into a superconductor", "relation": "confirms"}
+{"claim_id": "oh2021:findings:007", "subject": "Andreev reflection", "object": "point-contact spectroscopy", "relation": "measured_by"}
+{"claim_id": "oh2021:findings:007", "subject": "Signatures of Andreev reflection in point-contact spectroscopy", "object": "filling", "relation": "tuned_by"}
+{"claim_id": "oh2021:findings:007", "subject": "Signatures of Andreev reflection in point-contact spectroscopy", "object": "magnetic field", "relation": "tuned_by"}
+{"claim_id": "oh2021:findings:007", "subject": "Signatures of Andreev reflection in point-contact spectroscopy", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "oh2021:findings:007", "subject": "Signatures of Andreev reflection in point-contact spectroscopy", "object": "transport measurements", "relation": "confirms"}
+{"claim_id": "oh2021:findings:008", "subject": "Low-energy STS spectra", "object": "isotropic s-wave pairing symmetry", "relation": "contradicts"}
+{"claim_id": "oh2021:findings:009", "subject": "\u0394T ~ 0.9 meV", "object": "nodal-superconductor fit", "relation": "measured_by"}
+{"claim_id": "oh2021:findings:014", "subject": "perfect alignment between the AA sites of the G-G moir\u00e9 and the carbon-boron regions of the G-BN moir\u00e9", "object": "topographic imaging", "relation": "measured_by"}
+{"claim_id": "oh2021:findings:014", "subject": "perfect alignment between the AA sites of the G-G moir\u00e9 and the carbon-boron regions of the G-BN moir\u00e9", "object": "moir\u00e9-scale incommensurate-commensurate transition", "relation": "explained_by"}
+{"claim_id": "oh2021:findings:016", "subject": "excess current", "object": "unconventional superconductivity", "relation": "explained_by"}
+{"claim_id": "oh2021:findings:016", "subject": "excess current", "object": "isotropic BCS behavior", "relation": "contradicts"}
+{"claim_id": "oh2021:findings:017", "subject": "ratio of the enhanced conductance near zero bias to the background conductance in the Andreev spectra", "object": "equal-spin-pairing (ESP) triplet order parameter", "relation": "contradicts"}
+{"claim_id": "oh2021:context:000", "subject": "pairing in MATBG", "object": "large density of states (DOS) of its flat bands", "relation": "explained_by"}
+{"claim_id": "oh2021:context:001", "subject": "this paper's STS/PCS data", "object": "phase diagram of MATBG from transport studies", "relation": "confirms"}
+{"claim_id": "oh2021:context:003", "subject": "phase coherence", "object": "Andreev reflection", "relation": "measured_by"}
+{"claim_id": "park2021:findings:001", "subject": "MATTG", "object": "flat bands", "relation": "hosts"}
+{"claim_id": "park2021:findings:001", "subject": "MATTG", "object": "gapless Dirac bands", "relation": "hosts"}
+{"claim_id": "park2021:context:000", "subject": "MATTG's flat bands", "object": "cascade of phase transitions with chemical potential pinning at integer fillings in MATBG", "relation": "extends"}
+{"claim_id": "park2021:findings:007", "subject": "\u03bd=-2-\u03b4 dome", "object": "BKT transition", "relation": "hosts"}
+{"claim_id": "park2021:findings:007", "subject": "BKT transition temperature", "object": "current-voltage scaling", "relation": "measured_by"}
+{"claim_id": "park2021:findings:007", "subject": "BKT transition temperature", "object": "Halperin-Nelson fit of Rxx vs T", "relation": "measured_by"}
+{"claim_id": "park2021:findings:010", "subject": "superconductivity in MATTG", "object": "conventional weak coupling BCS theory", "relation": "contradicts"}
+{"claim_id": "park2021:findings:010", "subject": "superconductivity in MATTG", "object": "predictions that a divergent DOS at a vHs induces or enhances superconducting order in monolayer graphene, cuprates, and ruthenates", "relation": "contradicts"}
+{"claim_id": "park2021:context:001", "subject": "divergent density of states at a van Hove singularity", "object": "superconducting order in monolayer graphene", "relation": "predicts"}
+{"claim_id": "park2021:findings:013", "subject": "MATTG superconductivity", "object": "BCS-BEC crossover", "relation": "explained_by"}
+{"claim_id": "park2021:findings:015", "subject": "Effective mass", "object": "Lifshitz-Kosevich fits", "relation": "measured_by"}
+{"claim_id": "park2021:context:003", "subject": "magic-angle twisted bilayer graphene", "object": "approximate C2 rotational symmetry", "relation": "hosts"}
+{"claim_id": "park2021:context:003", "subject": "MATTG", "object": "approximate C2 rotational symmetry", "relation": "hosts"}
+{"claim_id": "park2021:context:003", "subject": "robust superconductivity", "object": "approximate C2 rotational symmetry", "relation": "explained_by"}
+{"claim_id": "park2023:findings:002", "subject": "Rxy features at v = -1, -2/3, -3/5", "object": "magnetic field", "relation": "tuned_by"}
+{"claim_id": "park2023:findings:002", "subject": "slopes matching Chern numbers -1, -2/3, -3/5", "object": "integer and fractional QAH states", "relation": "confirms"}
+{"claim_id": "park2023:findings:004", "subject": "Rxy", "object": "magnetic field", "relation": "tuned_by"}
+{"claim_id": "park2023:findings:006", "subject": "\u0394Rxy at v=-1", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "park2023:findings:007", "subject": "QAH state energy gap", "object": "D/\u03b50", "relation": "tuned_by"}
+{"claim_id": "park2023:findings:008", "subject": "Rxy", "object": "coercive field \u03bc0Hc~20 mT", "relation": "tuned_by"}
+{"claim_id": "park2023:findings:011", "subject": "energy gap of the -2/3 FQAH state", "object": "Arrhenius fitting", "relation": "measured_by"}
+{"claim_id": "park2023:context:000", "subject": "Haldane", "object": "quantum anomalous Hall (QAH) states", "relation": "predicts"}
+{"claim_id": "park2023:context:000", "subject": "magnetically doped topological insulator thin films", "object": "quantum anomalous Hall effect", "relation": "hosts"}
+{"claim_id": "park2023:context:000", "subject": "intrinsic magnetic topological insulators", "object": "quantum anomalous Hall effect", "relation": "hosts"}
+{"claim_id": "park2023:context:000", "subject": "synthetic moir\u00e9 materials", "object": "quantum anomalous Hall effect", "relation": "hosts"}
+{"claim_id": "park2023:context:000", "subject": "twisted MoTe2", "object": "fractional QAH effect", "relation": "hosts"}
+{"claim_id": "park2023:context:001", "subject": "twisted MoTe2", "object": "three ferromagnetic insulating states (v = -1, -2/3, and -3/5)", "relation": "hosts"}
+{"claim_id": "park2023:context:001", "subject": "three ferromagnetic insulating states (v = -1, -2/3, and -3/5)", "object": "trion sensing technique", "relation": "measured_by"}
+{"claim_id": "park2023:context:002", "subject": "the present transport measurements", "object": "quantized Hall resistance indicating dissipationless chiral edge modes and insulating bulk at zero magnetic field", "relation": "motivated_by"}
+{"claim_id": "park2023:context:003", "subject": "low contact resistance at zero perpendicular electric field", "object": "additional gates that heavily hole-dope the contact region", "relation": "requires"}
+{"claim_id": "park2023:context:004", "subject": "exact diagonalization calculations", "object": "zero-field CFL ground state at v=-1/2 in twisted MoTe2", "relation": "predicts"}
+{"claim_id": "po2018:findings:002", "subject": "mean-field treatment", "object": "valley-ordered Mott state", "relation": "predicts"}
+{"claim_id": "po2018:findings:002", "subject": "symmetry-enforced band contacts", "object": "additional symmetry breaking", "relation": "requires"}
+{"claim_id": "po2018:context:001", "subject": "flat bands", "object": "correlation-driven (Mott) insulators", "relation": "hosts"}
+{"claim_id": "po2018:context:001", "subject": "correlation-driven (Mott) insulators", "object": "filling of 1/4 or 3/4 (\u03bd = \u22122 and +2)", "relation": "tuned_by"}
+{"claim_id": "po2018:context:001", "subject": "Mott insulator", "object": "superconductivity", "relation": "coexists_with"}
+{"claim_id": "po2018:context:003", "subject": "superconductivity", "object": "doping", "relation": "tuned_by"}
+{"claim_id": "po2018:context:004", "subject": "TLG/hBN", "object": "flat bands", "relation": "hosts"}
+{"claim_id": "po2018:context:004", "subject": "TLG/hBN", "object": "correlated Mott insulating states", "relation": "hosts"}
+{"claim_id": "po2018:context:004", "subject": "correlated Mott insulating states", "object": "fractional fillings", "relation": "tuned_by"}
+{"claim_id": "po2018:findings:004", "subject": "IVC order", "object": "Dirac semi-metal", "relation": "hosts"}
+{"claim_id": "po2018:findings:004", "subject": "a true insulator", "object": "further symmetry breaking", "relation": "requires"}
+{"claim_id": "po2018:findings:005", "subject": "phenomenology of the experiments", "object": "doping this specific IVC insulator", "relation": "explained_by"}
+{"claim_id": "po2018:findings:005", "subject": "pairing mechanism", "object": "attractive interaction mediated by Goldstone fluctuations of the IVC phase", "relation": "explained_by"}
+{"claim_id": "po2018:findings:006", "subject": "flat bands", "object": "Dirac crossings at the moir\u00e9 K points", "relation": "hosts"}
+{"claim_id": "po2018:findings:006", "subject": "Dirac crossings at the moir\u00e9 K points (KM and K'M)", "object": "symmetries of the TBG system", "relation": "requires"}
+{"claim_id": "po2018:findings:008", "subject": "Dirac points at charge neutrality", "object": "C2T", "relation": "requires"}
+{"claim_id": "po2018:findings:010", "subject": "real-space analysis of symmetry representations at high-symmetry points", "object": "triangular-lattice tight-binding model with two orbitals per site", "relation": "contradicts"}
+{"claim_id": "po2018:findings:010", "subject": "single-valley nearly flat bands", "object": "honeycomb lattice of orbitals with fidget-spinner-shaped weight concentrated at AA sites", "relation": "requires"}
+{"claim_id": "po2018:findings:014", "subject": "IVC state", "object": "Iz polarized state", "relation": "competes_with"}
+{"claim_id": "po2018:findings:015", "subject": "Dirac semi-metal", "object": "quarter filling", "relation": "tuned_by"}
+{"claim_id": "po2018:findings:015", "subject": "Dirac points of the IVC semimetal", "object": "breaking C3 symmetry", "relation": "requires"}
+{"claim_id": "po2018:findings:016", "subject": "charge gap of the Mott insulator", "object": "phenomenological picture that IVC ordering occurs at a higher temperature scale than the Mott insulation", "relation": "confirms"}
+{"claim_id": "po2018:findings:017", "subject": "single Fermi pocket", "object": "doping", "relation": "tuned_by"}
+{"claim_id": "po2018:findings:017", "subject": "single Fermi pocket", "object": "absence of C3 symmetry", "relation": "requires"}
+{"claim_id": "po2018:findings:017", "subject": "quantum oscillation frequency", "object": "single Fermi pocket", "relation": "explained_by"}
+{"claim_id": "po2018:findings:017", "subject": "two-fold (spin-only) Landau level degeneracy", "object": "single Fermi pocket", "relation": "explained_by"}
+{"claim_id": "po2018:findings:018", "subject": "attractive interaction", "object": "coupling of doped holes to Goldstone fluctuations of the intervalley order", "relation": "explained_by"}
+{"claim_id": "po2018:findings:018", "subject": "spin-singlet superconducting state", "object": "attractive interaction", "relation": "explained_by"}
+{"claim_id": "po2018:findings:021", "subject": "truncated Wannier tight-binding model", "object": "valley-projection procedure", "relation": "requires"}
+{"claim_id": "po2018:findings:021", "subject": "projected effective tight-binding model", "object": "continuum theory bands", "relation": "confirms"}
+{"claim_id": "po2018:context:005", "subject": "ABC trilayer graphene encapsulated in boron nitride (TLG/hBN)", "object": "Mott insulator", "relation": "hosts"}
+{"claim_id": "po2018:context:005", "subject": "four mini bands close to neutrality", "object": "perpendicular electric field", "relation": "tuned_by"}
+{"claim_id": "po2018:context:005", "subject": "Mott insulator", "object": "half-filling one of the nearly flat bands", "relation": "tuned_by"}
+{"claim_id": "po2018:findings:022", "subject": "the ABC trilayer graphene/hBN system", "object": "real-space triangular lattice model with two orbitals per site", "relation": "explained_by"}
+{"claim_id": "po2018:findings:022", "subject": "real-space triangular lattice model with two orbitals per site", "object": "interactions with generally complex, symmetry-restricted hopping phases", "relation": "requires"}
+{"claim_id": "po2019:findings:001", "subject": "nearly flat bands of TBG", "object": "fragile topology", "relation": "hosts"}
+{"claim_id": "po2019:findings:002", "subject": "theoretical calculations", "object": "two nearly flat bands (per valley and per spin)", "relation": "predicts"}
+{"claim_id": "po2019:findings:003", "subject": "TBG flat-band structures", "object": "Wannier obstruction", "relation": "hosts"}
+{"claim_id": "po2019:findings:003", "subject": "Wannier obstruction", "object": "mirror-eigenvalue obstruction", "relation": "coexists_with"}
+{"claim_id": "po2019:findings:004", "subject": "ten-band model", "object": "two exactly flat bands pinned at zero energy", "relation": "hosts"}
+{"claim_id": "po2019:findings:004", "subject": "two exactly flat bands pinned at zero energy", "object": "perturbation \u03b4", "relation": "tuned_by"}
+{"claim_id": "po2019:findings:004", "subject": "ten-band model", "object": "ten TBG bands near charge neutrality", "relation": "hosts"}
+{"claim_id": "po2019:findings:004", "subject": "ten-band model", "object": "continuum theory band structure", "relation": "confirms"}
+{"claim_id": "po2019:findings:004", "subject": "two active bands", "object": "Dirac points pinned at K and K'", "relation": "hosts"}
+{"claim_id": "po2019:findings:005", "subject": "five-band model", "object": "two Dirac points in the nearly flat bands", "relation": "hosts"}
+{"claim_id": "po2019:findings:007", "subject": "complementary (higher-energy) bands", "object": "topologically trivial atomic insulators", "relation": "hosts"}
+{"claim_id": "po2019:findings:007", "subject": "topologically trivial atomic insulators", "object": "adiabatic deformation Hamiltonian", "relation": "explained_by"}
+{"claim_id": "po2019:findings:008", "subject": "ten-band model", "object": "fragile topology", "relation": "hosts"}
+{"claim_id": "po2019:findings:008", "subject": "five-band model", "object": "fragile topology", "relation": "hosts"}
+{"claim_id": "po2019:context:000", "subject": "magic-angle twisted bilayer graphene", "object": "correlated insulator", "relation": "hosts"}
+{"claim_id": "po2019:context:000", "subject": "magic-angle twisted bilayer graphene", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "po2019:context:000", "subject": "correlated insulator", "object": "partial filling \u03bdT=\u00b12", "relation": "tuned_by"}
+{"claim_id": "po2019:context:000", "subject": "correlated insulator", "object": "cooling below a few degree Kelvin", "relation": "tuned_by"}
+{"claim_id": "po2019:context:002", "subject": "the present models", "object": "the authors' earlier four-band model (Ref. 29)", "relation": "extends"}
+{"claim_id": "regan2020:findings:001", "subject": "insulating phases at fractional filling factors \u03bd = 1/3 and 2/3", "object": "generalized Wigner crystallization on an underlying lattice", "relation": "explained_by"}
+{"claim_id": "regan2020:findings:002", "subject": "gap-like feature", "object": "hole concentration", "relation": "tuned_by"}
+{"claim_id": "regan2020:findings:003", "subject": "insulating features at n0, n0/3, and 2n0/3", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "regan2020:findings:006", "subject": "Mott insulator state", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "regan2020:findings:006", "subject": "generalized Wigner crystal states", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "regan2020:findings:008", "subject": "spin lifetime", "object": "doping", "relation": "tuned_by"}
+{"claim_id": "regan2020:context:000", "subject": "moir\u00e9 superlattices as a route to strongly correlated electronic states", "object": "correlated insulating and superconducting states in magic-angle twisted bilayer graphene and ABC trilayer graphene/boron nitride moir\u00e9 superlattices", "relation": "motivated_by"}
+{"claim_id": "regan2020:context:001", "subject": "Insulating states at fractional filling of the lattice sites", "object": "Mott insulator", "relation": "contradicts"}
+{"claim_id": "regan2020:context:001", "subject": "Insulating states at fractional filling of the lattice sites", "object": "Hubbard model with only on-site repulsive interactions", "relation": "contradicts"}
+{"claim_id": "regan2020:context:001", "subject": "extended Hubbard model interpretation", "object": "Insulating states at fractional filling of the lattice sites", "relation": "motivated_by"}
+{"claim_id": "regan2020:context:002", "subject": "optical detection approach used in this work", "object": "large contact resistance from Schottky barriers at metal-TMDC junctions", "relation": "motivated_by"}
+{"claim_id": "regan2020:context:003", "subject": "Mott insulator state in the WSe2/WS2 moir\u00e9 superlattice", "object": "quantum spin liquid", "relation": "hosts"}
+{"claim_id": "regan2020:context:004", "subject": "ultrafast decay dynamics", "object": "holon-doublon recombination process", "relation": "explained_by"}
+{"claim_id": "serlin2020:findings:009", "subject": "activation gap", "object": "fitting the temperature-dependent Rxx and \u03b4Rxy to activated forms", "relation": "measured_by"}
+{"claim_id": "serlin2020:findings:010", "subject": "QAH magnetization", "object": "DC currents", "relation": "tuned_by"}
+{"claim_id": "serlin2020:findings:010", "subject": "high fidelity writing", "object": "20 nA current pulses", "relation": "tuned_by"}
+{"claim_id": "serlin2020:findings:010", "subject": "readout", "object": "< 100 pA of applied AC current", "relation": "requires"}
+{"claim_id": "serlin2020:context:000", "subject": "transition metal doped (Bi,Sb)2Te3", "object": "quantum anomalous Hall effect", "relation": "hosts"}
+{"claim_id": "serlin2020:context:000", "subject": "quantization", "object": "magnetic dopant disorder", "relation": "explained_by"}
+{"claim_id": "serlin2020:context:004", "subject": "MnSi", "object": "current-induced magnetic switching", "relation": "hosts"}
+{"claim_id": "seyler2019:findings:000", "subject": "linewidths", "object": "photoluminescence", "relation": "measured_by"}
+{"claim_id": "seyler2019:findings:001", "subject": "emitter g-factors", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "seyler2019:findings:006", "subject": "narrow PL lines", "object": "PLE spectroscopy", "relation": "measured_by"}
+{"claim_id": "seyler2019:findings:007", "subject": "57\u00b0 and 20\u00b0 heterobilayers", "object": "valley polarization", "relation": "hosts"}
+{"claim_id": "seyler2019:findings:007", "subject": "valley polarization", "object": "\u03c3+ excitation", "relation": "measured_by"}
+{"claim_id": "seyler2019:findings:007", "subject": "2\u00b0 sample", "object": "\u03c3- emission", "relation": "hosts"}
+{"claim_id": "seyler2019:context:003", "subject": "excitons bound to defects or strain-confined potentials", "object": "fine structure splitting", "relation": "hosts"}
+{"claim_id": "seyler2019:context:003", "subject": "fine structure splitting", "object": "anisotropic quantum confinement", "relation": "explained_by"}
+{"claim_id": "seyler2019:context:003", "subject": "absence of circular polarization", "object": "anisotropic quantum confinement", "relation": "explained_by"}
+{"claim_id": "sharpe2019:findings:001", "subject": "remanent AH resistance Ryx", "object": "field sweep direction", "relation": "tuned_by"}
+{"claim_id": "sharpe2019:findings:002", "subject": "coercive field", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "sharpe2019:findings:002", "subject": "residual anomalous Hall resistance at zero field", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "sharpe2019:findings:003", "subject": "anomalous Hall resistance", "object": "filling", "relation": "tuned_by"}
+{"claim_id": "sharpe2019:findings:006", "subject": "differential Hall resistance dVyx/dI", "object": "applied DC current bias", "relation": "tuned_by"}
+{"claim_id": "sharpe2019:context:002", "subject": "near-magic-angle TBG", "object": "high-resistance state at n/ns=3/4", "relation": "hosts"}
+{"claim_id": "sharpe2019:context:002", "subject": "large AH effect", "object": "alignment of TBG with hBN in their device", "relation": "explained_by"}
+{"claim_id": "song2019:findings:000", "subject": "the two bands", "object": "nontrivial band topology", "relation": "hosts"}
+{"claim_id": "song2019:findings:000", "subject": "nontrivial band topology", "object": "magnetic group symmetry C2T", "relation": "explained_by"}
+{"claim_id": "song2019:findings:002", "subject": "the statement", "object": "approximate particle-hole symmetry", "relation": "requires"}
+{"claim_id": "song2019:findings:002", "subject": "explicit calculations", "object": "the statement", "relation": "confirms"}
+{"claim_id": "song2019:findings:003", "subject": "four separate regions of twist angle \u03b8", "object": "gapped phase in which the two middle bands are gapped from other bands", "relation": "hosts"}
+{"claim_id": "song2019:findings:005", "subject": "TB4-1V", "object": "MBM", "relation": "extends"}
+{"claim_id": "song2019:findings:006", "subject": "Ab-initio calculations", "object": "MBM", "relation": "contradicts"}
+{"claim_id": "song2019:findings:006", "subject": "decrease in conductivity at half filling", "object": "Moir\u00e9 K point gap due to K-K' coupling", "relation": "explained_by"}
+{"claim_id": "song2019:findings:006", "subject": "decrease in conductivity at half filling", "object": "graphene buckling", "relation": "explained_by"}
+{"claim_id": "song2019:findings:009", "subject": "2B-1V", "object": "stable Z2 topological index", "relation": "hosts"}
+{"claim_id": "song2019:findings:009", "subject": "stable Z2 topological index", "object": "C2zT", "relation": "requires"}
+{"claim_id": "song2019:findings:011", "subject": "the middle two bands", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "song2019:findings:012", "subject": "2B-1V", "object": "stable Z2 nontrivial topology", "relation": "hosts"}
+{"claim_id": "song2019:findings:012", "subject": "stable Z2 nontrivial topology", "object": "C2zT", "relation": "requires"}
+{"claim_id": "song2019:findings:013", "subject": "Ab-initio calculations", "object": "gap opening", "relation": "confirms"}
+{"claim_id": "song2019:findings:013", "subject": "gap opening", "object": "inter-layer hopping", "relation": "tuned_by"}
+{"claim_id": "song2019:findings:016", "subject": "ab-initio calculations of the Moir\u00e9 K point gap", "object": "MBM prediction of no energy difference between the two K3 representations from different valleys", "relation": "contradicts"}
+{"claim_id": "song2019:findings:016", "subject": "Moir\u00e9 K point gap", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "song2019:findings:017", "subject": "ab-initio models of perfect graphene", "object": "an observable gap at K", "relation": "predicts"}
+{"claim_id": "song2019:findings:017", "subject": "the gap at the K point", "object": "lattice relaxation and/or graphene lattice warping", "relation": "explained_by"}
+{"claim_id": "song2019:context:001", "subject": "single-particle charge gaps at \u00b14Ns", "object": "prediction of the earlier Moir\u00e9 band model (Bistritzer-MacDonald)", "relation": "confirms"}
+{"claim_id": "song2019:context:001", "subject": "experimental \u03b8e", "object": "predicted first magic angle \u03b8m1 ~1.05\u00b0", "relation": "confirms"}
+{"claim_id": "song2022:findings:000", "subject": "localization", "object": "local flat-band f-orbitals centered at the AA-stacking regions", "relation": "explained_by"}
+{"claim_id": "song2022:findings:000", "subject": "delocalization and transport", "object": "extended topological semi-metallic conduction c-bands", "relation": "explained_by"}
+{"claim_id": "song2022:findings:000", "subject": "flat bands of the BM model", "object": "hybridization of f- and c-electrons", "relation": "explained_by"}
+{"claim_id": "song2022:context:001", "subject": "two flat bands of MATBG", "object": "strong topology", "relation": "hosts"}
+{"claim_id": "song2022:context:001", "subject": "strong topology", "object": "C2zT and particle-hole symmetries", "relation": "requires"}
+{"claim_id": "song2022:context:001", "subject": "strong topology", "object": "C2zT-protected fragile topology", "relation": "contradicts"}
+{"claim_id": "song2022:context:001", "subject": "strong topology", "object": "absence of a lattice model for any number of bands", "relation": "predicts"}
+{"claim_id": "song2022:context:001", "subject": "heavy fermion mapping", "object": "absence of a lattice model for any number of bands", "relation": "extends"}
+{"claim_id": "stepanov2020:findings:007", "subject": "quantized Hall state", "object": "B-field", "relation": "tuned_by"}
+{"claim_id": "stepanov2020:findings:008", "subject": "Coulomb energy U", "object": "hBN spacer thickness w", "relation": "tuned_by"}
+{"claim_id": "stepanov2020:findings:008", "subject": "Hubbard interaction", "object": "screening effects", "relation": "explained_by"}
+{"claim_id": "stepanov2020:context:000", "subject": "correlated insulators at integer occupancies of the moir\u00e9 bands", "object": "superconducting dome", "relation": "coexists_with"}
+{"claim_id": "suarezmorell2010:findings:000", "subject": "slightly twisted bilayer graphene", "object": "non-dispersive flat bands", "relation": "hosts"}
+{"claim_id": "suarezmorell2010:findings:002", "subject": "energy separation between the two van Hove singularities", "object": "critical angle", "relation": "tuned_by"}
+{"claim_id": "suarezmorell2010:findings:003", "subject": "the bands", "object": "relative rotation angle", "relation": "tuned_by"}
+{"claim_id": "suarezmorell2010:findings:003", "subject": "Fermi velocity near the K point", "object": "relative rotation angle", "relation": "tuned_by"}
+{"claim_id": "suarezmorell2010:context:000", "subject": "two symmetric low-energy van Hove singularities in the density of states", "object": "STS", "relation": "measured_by"}
+{"claim_id": "suarezmorell2010:context:000", "subject": "position of these singularities", "object": "relative angle between layers", "relation": "tuned_by"}
+{"claim_id": "suarezmorell2010:context:001", "subject": "two pronounced peaks in the DOS", "object": "STM", "relation": "measured_by"}
+{"claim_id": "suarezmorell2010:context:001", "subject": "VHS's", "object": "rotation angle between the layers", "relation": "tuned_by"}
+{"claim_id": "tang2020:findings:000", "subject": "aligned WSe2/WS2 bilayers", "object": "Mott insulator", "relation": "hosts"}
+{"claim_id": "tang2020:findings:000", "subject": "Mott insulator", "object": "half filling of the first hole moir\u00e9 superlattice band", "relation": "tuned_by"}
+{"claim_id": "tang2020:findings:000", "subject": "Mott insulator", "object": "antiferromagnetic Curie-Weiss behavior", "relation": "hosts"}
+{"claim_id": "tang2020:findings:000", "subject": "antiferromagnetic Curie-Weiss behavior", "object": "Hubbard model in the strong interaction regime", "relation": "confirms"}
+{"claim_id": "tang2020:findings:001", "subject": "antiferromagnetic to paramagnetic quantum phase transition", "object": "0.6 filling", "relation": "tuned_by"}
+{"claim_id": "tang2020:findings:002", "subject": "Insulating peaks", "object": "half and full filling of the first moir\u00e9 valence band", "relation": "tuned_by"}
+{"claim_id": "tang2020:findings:002", "subject": "Insulating peaks", "object": "reflection contrast", "relation": "measured_by"}
+{"claim_id": "tang2020:findings:002", "subject": "Insulating peaks", "object": "two-point resistance", "relation": "measured_by"}
+{"claim_id": "tang2020:findings:005", "subject": "magnetic susceptibility \u03c7", "object": "exciton g-factor", "relation": "measured_by"}
+{"claim_id": "tang2020:findings:005", "subject": "magnetic susceptibility \u03c7", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "tang2020:findings:005", "subject": "magnetic susceptibility \u03c7", "object": "antiferromagnetic interactions in the triangular lattice Hubbard model at half filling", "relation": "explained_by"}
+{"claim_id": "tang2020:findings:006", "subject": "superexchange coupling J", "object": "Weiss constant", "relation": "measured_by"}
+{"claim_id": "tang2020:findings:006", "subject": "superexchange coupling J", "object": "predicted U and t values for TMD heterobilayers", "relation": "confirms"}
+{"claim_id": "tang2020:findings:007", "subject": "g-factor", "object": "filling", "relation": "tuned_by"}
+{"claim_id": "tang2020:findings:008", "subject": "Weiss constant \u03b8", "object": "filling", "relation": "tuned_by"}
+{"claim_id": "tang2020:context:000", "subject": "moir\u00e9 superlattices formed by TMD heterobilayers", "object": "triangular lattice Hubbard model", "relation": "hosts"}
+{"claim_id": "tang2020:context:000", "subject": "model parameters (U ~ 40\u201350 meV and t ~ 0\u201310 meV)", "object": "the TMDs", "relation": "tuned_by"}
+{"claim_id": "tang2020:context:000", "subject": "model parameters (U ~ 40\u201350 meV and t ~ 0\u201310 meV)", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "tarnopolsky2019:findings:001", "subject": "magic angles in the CS-CM model", "object": "earlier calculations", "relation": "contradicts"}
+{"claim_id": "tarnopolsky2019:findings:003", "subject": "Perturbation theory up to \u03b1^8", "object": "first magic angle", "relation": "predicts"}
+{"claim_id": "tarnopolsky2019:context:001", "subject": "correlated insulator", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "tarnopolsky2019:context:001", "subject": "unconventional superconductivity", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "tarnopolsky2019:context:001", "subject": "renewed interest in TBG theory", "object": "recent discovery of correlated insulators and seemingly unconventional superconductivity in TBG", "relation": "motivated_by"}
+{"claim_id": "tramblydelaissardiere2010:findings:003", "subject": "Dirac cones", "object": "difference between on-site energies of the two layers", "relation": "tuned_by"}
+{"claim_id": "tramblydelaissardiere2010:context:001", "subject": "Our work", "object": "perturbative theory of Lopez dos Santos et al.", "relation": "confirms"}
+{"claim_id": "tramblydelaissardiere2010:context:001", "subject": "localization phenomenon", "object": "small twist angles", "relation": "tuned_by"}
+{"claim_id": "tran2019:findings:001", "subject": "IX resonances", "object": "circular polarization Pc varying between 0.2 and -0.2", "relation": "hosts"}
+{"claim_id": "tran2019:findings:002", "subject": "the highest-energy IX peak", "object": "time-resolved PL", "relation": "measured_by"}
+{"claim_id": "tran2019:findings:002", "subject": "the two highest-energy peaks", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "tran2019:findings:003", "subject": "continuum model of the interlayer exciton center-of-mass motion in a harmonic moir\u00e9 potential", "object": "four resonances within the potential energy range with alternating optical selection rules, corresponding to s-, p-, d-, and f-wave center-of-mass wave functions confined near the Rhh site", "relation": "predicts"}
+{"claim_id": "tran2019:context:001", "subject": "two IX resonances separated by 25-50 meV", "object": "momentum-indirect transitions", "relation": "explained_by"}
+{"claim_id": "turkel2022:findings:000", "subject": "near-magic angle, mirror symmetric (AtA) domains", "object": "reconstruction of the moir\u00e9 lattice", "relation": "explained_by"}
+{"claim_id": "turkel2022:findings:000", "subject": "twistons", "object": "reconstruction of the moir\u00e9 lattice", "relation": "explained_by"}
+{"claim_id": "turkel2022:findings:002", "subject": "absence of AtB domains", "object": "moir\u00e9 lattice reconstruction favoring the lower-energy AtA configuration", "relation": "explained_by"}
+{"claim_id": "turkel2022:findings:002", "subject": "local AAA stacking surrounded by alternating ABA and BAB domains", "object": "line cut spectroscopy", "relation": "measured_by"}
+{"claim_id": "turkel2022:findings:006", "subject": "VHS separation", "object": "doping away from CNP", "relation": "tuned_by"}
+{"claim_id": "turkel2022:findings:007", "subject": "VHS separation", "object": "monolayer Fermi velocity", "relation": "tuned_by"}
+{"claim_id": "turkel2022:findings:010", "subject": "hole-doped parent state", "object": "enhanced Fermi level DOS", "relation": "hosts"}
+{"claim_id": "turkel2022:findings:013", "subject": "Structural relaxation calculations for \u03b8TM=1.5\u00b0 and \u03b8BM=1.69\u00b0", "object": "segregation into three regions of distinct local twist angle in a universal AtA stacking", "relation": "confirms"}
+{"claim_id": "turkel2022:findings:016", "subject": "disorder potential", "object": "carrier density", "relation": "tuned_by"}
+{"claim_id": "turkel2022:findings:016", "subject": "clean and dirty electronic disorder limits", "object": "gate voltage", "relation": "tuned_by"}
+{"claim_id": "turkel2022:findings:016", "subject": "superconducting phase boundary along the doping axis", "object": "disorder", "relation": "explained_by"}
+{"claim_id": "turkel2022:context:001", "subject": "theoretical predictions", "object": "mirror symmetric stacking", "relation": "requires"}
+{"claim_id": "uri2020:findings:000", "subject": "local twist angle", "object": "scanning nanoSQUID-on-tip", "relation": "measured_by"}
+{"claim_id": "uri2020:findings:001", "subject": "state-of-the-art MATBG transport devices", "object": "multiple correlated insulator states", "relation": "hosts"}
+{"claim_id": "uri2020:findings:001", "subject": "state-of-the-art MATBG transport devices", "object": "high-quality Landau fan diagrams", "relation": "hosts"}
+{"claim_id": "uri2020:findings:001", "subject": "state-of-the-art MATBG transport devices", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "uri2020:findings:003", "subject": "large unscreened electric fields", "object": "twist-angle gradients", "relation": "tuned_by"}
+{"claim_id": "uri2020:findings:003", "subject": "quantum Hall state", "object": "large unscreened electric fields", "relation": "tuned_by"}
+{"claim_id": "uri2020:findings:003", "subject": "quantum Hall state", "object": "edge states in the bulk of the sample", "relation": "explained_by"}
+{"claim_id": "uri2020:findings:006", "subject": "local carrier density n*", "object": "local twist angle", "relation": "tuned_by"}
+{"claim_id": "uri2020:findings:007", "subject": "charge disorder", "object": "twist-angle variation", "relation": "explained_by"}
+{"claim_id": "uri2020:findings:019", "subject": "breaking of C2 symmetry", "object": "twist-angle gradients", "relation": "tuned_by"}
+{"claim_id": "uri2020:findings:022", "subject": "Device B", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "uri2020:findings:022", "subject": "superconductivity", "object": "small magnetic field", "relation": "tuned_by"}
+{"claim_id": "uri2020:findings:022", "subject": "critical current", "object": "carrier density", "relation": "tuned_by"}
+{"claim_id": "uri2020:findings:022", "subject": "Device A", "object": "superconducting regions", "relation": "hosts"}
+{"claim_id": "uri2020:context:000", "subject": "recent band structure calculations", "object": "earlier estimates assuming rigid, uniform interlayer rotation", "relation": "contradicts"}
+{"claim_id": "uri2020:context:001", "subject": "local twist angle", "object": "STM", "relation": "measured_by"}
+{"claim_id": "uri2020:context:001", "subject": "stacking faults", "object": "STM", "relation": "measured_by"}
+{"claim_id": "uri2020:context:001", "subject": "structural defects", "object": "STM", "relation": "measured_by"}
+{"claim_id": "uri2020:context:001", "subject": "STM", "object": "atomic scale resolution", "relation": "requires"}
+{"claim_id": "uri2020:context:001", "subject": "state-of-the-art MATBG samples", "object": "hBN encapsulation", "relation": "requires"}
+{"claim_id": "uri2020:context:003", "subject": "magic-angle twisted bilayer graphene", "object": "QH state of monolayer graphene", "relation": "extends"}
+{"claim_id": "wu2018:findings:000", "subject": "twisted transition metal dichalcogenide heterobilayers", "object": "isolated flat moir\u00e9 bands", "relation": "hosts"}
+{"claim_id": "wu2018:findings:000", "subject": "isolated flat moir\u00e9 bands", "object": "generalized triangular lattice Hubbard models", "relation": "explained_by"}
+{"claim_id": "wu2018:findings:000", "subject": "hopping and interaction strengths", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "wu2018:findings:000", "subject": "hopping and interaction strengths", "object": "dielectric environment", "relation": "tuned_by"}
+{"claim_id": "wu2018:findings:002", "subject": "moir\u00e9 potential period", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "wu2018:findings:003", "subject": "highest valence moir\u00e9 band", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "wu2018:findings:004", "subject": "full range of moir\u00e9 band fillings", "object": "electrical gating", "relation": "tuned_by"}
+{"claim_id": "wu2018:findings:004", "subject": "full range of moir\u00e9 band fillings", "object": "twist angle \u03b8 less than about 4\u00b0", "relation": "requires"}
+{"claim_id": "wu2018:findings:005", "subject": "Mott insulator", "object": "U0 \u226b t1", "relation": "requires"}
+{"claim_id": "wu2018:findings:005", "subject": "Mott insulator", "object": "half filling", "relation": "tuned_by"}
+{"claim_id": "wu2018:findings:005", "subject": "Mott insulator", "object": "Heisenberg model", "relation": "explained_by"}
+{"claim_id": "wu2018:findings:006", "subject": "J2/J1", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "wu2018:findings:006", "subject": "spin liquid state", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "wu2018:findings:008", "subject": "candidate magnetic states", "object": "chiral d-wave superconductivity", "relation": "competes_with"}
+{"claim_id": "wu2018:findings:008", "subject": "renormalization group analysis", "object": "chiral d-wave superconductivity", "relation": "predicts"}
+{"claim_id": "wu2018a:findings:000", "subject": "attractive interactions in both s and d wave pairing channels", "object": "phonons", "relation": "explained_by"}
+{"claim_id": "wu2018a:findings:000", "subject": "experimental superconducting transition temperatures", "object": "the attraction", "relation": "explained_by"}
+{"claim_id": "wu2018a:findings:001", "subject": "s-wave pairing", "object": "on-site Coulomb repulsion", "relation": "tuned_by"}
+{"claim_id": "wu2018a:findings:004", "subject": "Tc in the d-wave channel", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "wu2018a:findings:006", "subject": "intra-valley electron pairing", "object": "absence of time-reversal symmetry in the single-valley Hamiltonian", "relation": "explained_by"}
+{"claim_id": "wu2018a:context:000", "subject": "interaction-induced insulating states", "object": "nearby lobes of superconductivity", "relation": "coexists_with"}
+{"claim_id": "wu2018a:context:000", "subject": "interaction-induced insulating states", "object": "the largest magic angle", "relation": "requires"}
+{"claim_id": "wu2018a:context:000", "subject": "nearby lobes of superconductivity", "object": "the largest magic angle", "relation": "requires"}
+{"claim_id": "wu2018a:context:000", "subject": "low-energy moir\u00e9 bands", "object": "the largest magic angle", "relation": "tuned_by"}
+{"claim_id": "wu2018a:context:000", "subject": "this paper's theory", "object": "the discovery of interaction-induced insulating states accompanied by nearby lobes of superconductivity in twisted bilayer graphene", "relation": "motivated_by"}
+{"claim_id": "wu2018a:context:001", "subject": "magic-angle twisted bilayer graphene", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "wu2018a:context:001", "subject": "the paper's theoretical results", "object": "particle-hole asymmetry", "relation": "contradicts"}
+{"claim_id": "wu2018a:context:002", "subject": "tiny gap of about 0.3 meV", "object": "strongly screened Coulomb repulsion", "relation": "explained_by"}
+{"claim_id": "wu2018a:context:003", "subject": "superconductivity", "object": "pressure", "relation": "tuned_by"}
+{"claim_id": "wu2018a:context:003", "subject": "partially filled upper flat bands", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "wu2018a:context:004", "subject": "correlated insulator", "object": "repulsion", "relation": "explained_by"}
+{"claim_id": "wu2018a:context:004", "subject": "superconductivity", "object": "attraction", "relation": "explained_by"}
+{"claim_id": "wu2019:findings:000", "subject": "low energy valence states of twisted bilayer MoTe2 at +K (\u2212K) valley", "object": "two-band model with a layer-pseudospin magnetic field \u0394(r)", "relation": "explained_by"}
+{"claim_id": "wu2019:findings:002", "subject": "topmost moir\u00e9 valence bands", "object": "Kane-Mele quantum spin-Hall model", "relation": "hosts"}
+{"claim_id": "wu2019:findings:002", "subject": "the two topmost moir\u00e9 bands in the +K valley", "object": "non-trivial Chern numbers C = \u00b11", "relation": "hosts"}
+{"claim_id": "wu2019:findings:002", "subject": "twisted homobilayer", "object": "valley Hall insulator", "relation": "hosts"}
+{"claim_id": "wu2019:findings:002", "subject": "twisted homobilayer", "object": "quantum spin Hall (topological) insulator", "relation": "hosts"}
+{"claim_id": "wu2019:findings:002", "subject": "valley Hall insulator", "object": "quantum spin Hall (topological) insulator", "relation": "coexists_with"}
+{"claim_id": "wu2019:findings:006", "subject": "first topmost moir\u00e9 band", "object": "Berry curvature", "relation": "hosts"}
+{"claim_id": "wu2019:findings:009", "subject": "on-site Coulomb repulsion U0", "object": "hopping parameter t0", "relation": "competes_with"}
+{"claim_id": "wu2019:findings:010", "subject": "first moir\u00e9 band", "object": "ferromagnetic (quantum anomalous Hall) state", "relation": "hosts"}
+{"claim_id": "wu2019:findings:010", "subject": "quantum spin Hall insulator", "object": "antiferromagnetic insulator", "relation": "competes_with"}
+{"claim_id": "wu2019:context:002", "subject": "quantum spin Hall nano-dots and nano-stripes", "object": "strong vertical electric field", "relation": "requires"}
+{"claim_id": "wu2019:context:002", "subject": "our model Hamiltonian", "object": "valence band states", "relation": "requires"}
+{"claim_id": "xia2025:findings:001", "subject": "the optimal superconducting transition temperature", "object": "strong pairing", "relation": "explained_by"}
+{"claim_id": "xia2025:findings:002", "subject": "superconductivity", "object": "two distinct metals below and above half-band filling", "relation": "coexists_with"}
+{"claim_id": "xia2025:findings:002", "subject": "correlated insulator", "object": "sublattice potential difference", "relation": "tuned_by"}
+{"claim_id": "xia2025:context:000", "subject": "graphene moir\u00e9 materials", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "xia2025:context:001", "subject": "twisted bilayer WSe2", "object": "potential superconducting state", "relation": "hosts"}
+{"claim_id": "xia2025:context:001", "subject": "potential superconducting state", "object": "doping a correlated insulator", "relation": "tuned_by"}
+{"claim_id": "xia2025:context:001", "subject": "potential superconducting state", "object": "repeated thermal cycles", "relation": "tuned_by"}
+{"claim_id": "xia2025:findings:006", "subject": "topological layer-hybridized region", "object": "correlated insulator", "relation": "hosts"}
+{"claim_id": "xia2025:findings:009", "subject": "zero-resistance state", "object": "300 mK", "relation": "tuned_by"}
+{"claim_id": "xia2025:findings:009", "subject": "zero-resistance state", "object": "out-of-plane magnetic field of 50 mT", "relation": "tuned_by"}
+{"claim_id": "xia2025:findings:010", "subject": "zero-resistance state", "object": "bias current", "relation": "tuned_by"}
+{"claim_id": "xia2025:findings:010", "subject": "critical current", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "xia2025:findings:010", "subject": "differential resistance", "object": "bias", "relation": "tuned_by"}
+{"claim_id": "xia2025:findings:017", "subject": "the normal state of the superconductor at \u03bd=1", "object": "Pomeranchuk effect resistance peak at temperature T*", "relation": "hosts"}
+{"claim_id": "xia2025:findings:017", "subject": "the normal state", "object": "poor metal on the verge of charge localization", "relation": "explained_by"}
+{"claim_id": "xia2025:findings:018", "subject": "superconductor-insulator transition", "object": "critical electric field Ec", "relation": "tuned_by"}
+{"claim_id": "xia2025:findings:018", "subject": "activation gap", "object": "electric field E", "relation": "tuned_by"}
+{"claim_id": "xia2025:findings:018", "subject": "TBKT", "object": "electric field E", "relation": "tuned_by"}
+{"claim_id": "xia2025:findings:018", "subject": "superconductor-insulator transition", "object": "continuous quantum phase transition", "relation": "explained_by"}
+{"claim_id": "xia2025:findings:021", "subject": "Fermi velocity", "object": "single-particle continuum-model values", "relation": "contradicts"}
+{"claim_id": "xia2025:findings:021", "subject": "effective quasiparticle mass", "object": "single-particle continuum-model values", "relation": "contradicts"}
+{"claim_id": "xie2019:findings:000", "subject": "magic-angle twisted bilayer graphene", "object": "van Hove singularities of the flat bands", "relation": "hosts"}
+{"claim_id": "xie2019:findings:000", "subject": "two sharp dI/dV peaks below the Fermi level", "object": "STM spectroscopy", "relation": "measured_by"}
+{"claim_id": "xie2019:findings:007", "subject": "Self-consistent Hartree-Fock calculations", "object": "pinning of flat bands", "relation": "confirms"}
+{"claim_id": "xie2019:findings:007", "subject": "Self-consistent Hartree-Fock calculations", "object": "enhanced vHs separation near the CNP", "relation": "confirms"}
+{"claim_id": "xie2019:findings:008", "subject": "observed spectra", "object": "weak coupling mean-field picture of interactions", "relation": "contradicts"}
+{"claim_id": "xie2019:findings:009", "subject": "broadening of the two peaks", "object": "partial fillings of either orbitals (flat bands)", "relation": "tuned_by"}
+{"claim_id": "xie2019:findings:009", "subject": "broadening (~20meV)", "object": "U/6t~6", "relation": "tuned_by"}
+{"claim_id": "xie2019:findings:009", "subject": "phenomenological extended Hubbard model (triangular lattice, two orbitals per site) solved by exact diagonalization", "object": "experimental behavior", "relation": "confirms"}
+{"claim_id": "xie2019:findings:011", "subject": "magic-angle device", "object": "dramatic deviation from single-particle spectra at partial fillings", "relation": "hosts"}
+{"claim_id": "xie2019:context:000", "subject": "moir\u00e9 superlattice", "object": "STM", "relation": "measured_by"}
+{"claim_id": "xie2019:context:000", "subject": "AA and AB/BA stacking regions", "object": "STM", "relation": "measured_by"}
+{"claim_id": "xie2019:context:000", "subject": "two peaks in the tunneling spectrum", "object": "STM", "relation": "measured_by"}
+{"claim_id": "xie2019:context:003", "subject": "suppression of the DOS at the Fermi level near the CNP", "object": "insulating behavior at zero doping", "relation": "confirms"}
+{"claim_id": "xie2019:context:004", "subject": "spectral splitting at the Fermi level", "object": "symmetry-broken valley polarized ground states", "relation": "explained_by"}
+{"claim_id": "xie2019:context:004", "subject": "behavior observed in MATBG", "object": "line shape of the filled or unfilled Landau levels", "relation": "contradicts"}
+{"claim_id": "xie2020:findings:002", "subject": "magic-angle flat band quasiparticles", "object": "effective dielectric constants larger than ~20", "relation": "requires"}
+{"claim_id": "xie2020:findings:003", "subject": "gapped states", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "xie2020:findings:003", "subject": "gapped states", "object": "effective fine structure constant \u03b1*", "relation": "requires"}
+{"claim_id": "xie2020:findings:003", "subject": "gapped states", "object": "non-zero Berry curvatures", "relation": "hosts"}
+{"claim_id": "xie2020:findings:003", "subject": "gapless states", "object": "C2T symmetry", "relation": "hosts"}
+{"claim_id": "xie2020:findings:006", "subject": "perturbation theory", "object": "first magic angle", "relation": "predicts"}
+{"claim_id": "xie2020:findings:008", "subject": "description of interaction physics in terms of the single-particle flat bands alone", "object": "\u03f5\u207b\u00b9 \u2272 0.04", "relation": "requires"}
+{"claim_id": "xie2020:findings:008", "subject": "description of interaction physics in terms of the single-particle flat bands alone", "object": "Hartree and exchange self-energies from the frozen negative energy sea", "relation": "requires"}
+{"claim_id": "xie2020:findings:008", "subject": "state energies near mBZ \u03ba and \u03ba\u2032 relative to \u03b3", "object": "Hartree and exchange self-energies from the frozen negative energy sea", "relation": "explained_by"}
+{"claim_id": "xie2020:findings:008", "subject": "quasiparticle band dispersion", "object": "Hartree and exchange self-energies from the frozen negative energy sea", "relation": "explained_by"}
+{"claim_id": "xie2020:findings:015", "subject": "our calculations", "object": "quantum anomalous Hall effect", "relation": "predicts"}
+{"claim_id": "xie2020:findings:015", "subject": "experimental evidence", "object": "quantum anomalous Hall effect", "relation": "confirms"}
+{"claim_id": "xie2020:context:000", "subject": "very flat low-energy bands", "object": "magic twist angles", "relation": "tuned_by"}
+{"claim_id": "xie2020:context:000", "subject": "bilayers with accurately controlled twist angles", "object": "interaction-induced insulating ground states", "relation": "hosts"}
+{"claim_id": "xie2020:context:000", "subject": "interaction-induced insulating ground states", "object": "moir\u00e9 band filling factors n = \u00b1p/4", "relation": "tuned_by"}
+{"claim_id": "xie2020:context:000", "subject": "insulating state", "object": "superconducting dome", "relation": "coexists_with"}
+{"claim_id": "xie2020:context:002", "subject": "theoretical approach", "object": "experimental discovery of insulating states in magic angle TBG", "relation": "motivated_by"}
+{"claim_id": "xie2020:context:002", "subject": "insulating states in magic angle TBG", "object": "broken symmetries that lift the four-fold spin/valley degeneracy of the band Hamiltonian", "relation": "explained_by"}
+{"claim_id": "xie2020:context:003", "subject": "generalized Hubbard models", "object": "at least eight bands per flavor", "relation": "requires"}
+{"claim_id": "xu2020:findings:000", "subject": "WSe2/WS2 moir\u00e9 heterostructure", "object": "correlated insulator", "relation": "hosts"}
+{"claim_id": "xu2020:findings:000", "subject": "correlated insulator", "object": "fractional fillings", "relation": "tuned_by"}
+{"claim_id": "xu2020:findings:000", "subject": "correlated insulator", "object": "new optical sensing technique based on the dielectric-environment sensitivity of exciton excited states in single-layer WSe2", "relation": "measured_by"}
+{"claim_id": "xu2020:findings:002", "subject": "2s exciton binding energy in the WSe2 sensor", "object": "WS2 monolayer control sample becomes insulating", "relation": "tuned_by"}
+{"claim_id": "xu2020:findings:004", "subject": "critical temperatures Tc of 70 K for \u03bd=-2 and 150 K for \u03bd=-1", "object": "temperature-dependence measurements", "relation": "measured_by"}
+{"claim_id": "xu2020:findings:004", "subject": "temperature-dependence measurements", "object": "earlier electrical transport measurements", "relation": "confirms"}
+{"claim_id": "xu2020:findings:007", "subject": "generalized Wigner crystals", "object": "charge density waves", "relation": "competes_with"}
+{"claim_id": "xu2020:findings:008", "subject": "\u03bd=3/2 state", "object": "simple CDW analogue of \u03bd=1/2", "relation": "contradicts"}
+{"claim_id": "xu2020:findings:008", "subject": "\u03bd=3/2 state", "object": "van Hove singularity in the density of states of the superlattice", "relation": "coexists_with"}
+{"claim_id": "yankowitz2019:findings:001", "subject": "critical temperature", "object": "electron-type carriers", "relation": "tuned_by"}
+{"claim_id": "yankowitz2019:findings:001", "subject": "critical temperature", "object": "hole-type carriers", "relation": "tuned_by"}
+{"claim_id": "yankowitz2019:findings:002", "subject": "correlated insulator at \u2212ns/2", "object": "displacement field", "relation": "tuned_by"}
+{"claim_id": "yankowitz2019:findings:003", "subject": "effective junction area S\u22480.5\u20131 \u00b5m\u00b2", "object": "Fraunhofer-like quantum interference of the critical current", "relation": "measured_by"}
+{"claim_id": "yankowitz2019:findings:003", "subject": "effective junction area S\u22480.5\u20131 \u00b5m\u00b2, constituting as much as \u223c40% of the device area", "object": "percolating superconducting network", "relation": "explained_by"}
+{"claim_id": "yankowitz2019:findings:006", "subject": "device D2", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "yankowitz2019:findings:006", "subject": "Tc of the superconductor", "object": "pressure", "relation": "tuned_by"}
+{"claim_id": "yankowitz2019:findings:006", "subject": "insulating gaps", "object": "pressure", "relation": "tuned_by"}
+{"claim_id": "yankowitz2019:findings:008", "subject": "device D2", "object": "insulating state", "relation": "hosts"}
+{"claim_id": "yankowitz2019:findings:008", "subject": "device D2", "object": "superconducting pocket", "relation": "hosts"}
+{"claim_id": "yankowitz2019:findings:008", "subject": "device D2", "object": "metallic state", "relation": "hosts"}
+{"claim_id": "yankowitz2019:findings:008", "subject": "insulating state", "object": "superconducting pocket", "relation": "coexists_with"}
+{"claim_id": "yankowitz2019:findings:008", "subject": "superconducting pocket", "object": "metallic state", "relation": "coexists_with"}
+{"claim_id": "yankowitz2019:findings:008", "subject": "device D2", "object": "Cao et al.", "relation": "contradicts"}
+{"claim_id": "yankowitz2019:findings:011", "subject": "Superconductivity in tBLG (D1, D2)", "object": "\u00b1ns/2", "relation": "tuned_by"}
+{"claim_id": "yankowitz2019:findings:011", "subject": "superconductivity", "object": "two-fold degenerate quantum oscillations", "relation": "coexists_with"}
+{"claim_id": "yankowitz2019:context:001", "subject": "low resistance pockets", "object": "correlated insulating state at \u2212ns/2", "relation": "coexists_with"}
+{"claim_id": "yoo2019:findings:001", "subject": "reconstruction strength", "object": "twist angle", "relation": "tuned_by"}
+{"claim_id": "yoo2019:findings:003", "subject": "FEM simulation of TBG structural reconstruction", "object": "experimental SAED intensity decay", "relation": "confirms"}
+{"claim_id": "yoo2019:findings:003", "subject": "reconstruction character", "object": "characteristic angle \u03b8c", "relation": "tuned_by"}
+{"claim_id": "yoo2019:findings:012", "subject": "observed Hofstadter features", "object": "displacement field", "relation": "tuned_by"}
+{"claim_id": "yoo2019:findings:012", "subject": "observed Hofstadter features", "object": "transition of electronic transport from 2D to 1D network mode", "relation": "explained_by"}
+{"claim_id": "zeng2023:findings:000", "subject": "Chern number", "object": "Streda-formula dispersion in magnetic field", "relation": "measured_by"}
+{"claim_id": "zeng2023:findings:001", "subject": "\u03bd=1", "object": "Chern insulator", "relation": "hosts"}
+{"claim_id": "zeng2023:findings:001", "subject": "\u03bd=2/3", "object": "fractional Chern insulator", "relation": "hosts"}
+{"claim_id": "zeng2023:findings:004", "subject": "\u03bd=1", "object": "interlayer potential difference", "relation": "tuned_by"}
+{"claim_id": "zeng2023:findings:004", "subject": "\u03bd=2/3", "object": "interlayer potential difference", "relation": "tuned_by"}
+{"claim_id": "zeng2023:findings:004", "subject": "non-dispersive \u03bd=1 state", "object": "topologically trivial Mott insulator", "relation": "explained_by"}
+{"claim_id": "zeng2023:findings:006", "subject": "\u03bd=1 chemical potential step", "object": "electric field/interlayer potential difference", "relation": "tuned_by"}
+{"claim_id": "zeng2023:findings:006", "subject": "ferromagnetic phase (spontaneous MCD)", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "zeng2023:findings:006", "subject": "ferromagnetic phase (spontaneous MCD)", "object": "continuous topological phase transition from Chern insulator to Mott insulator", "relation": "explained_by"}
+{"claim_id": "zeng2023:findings:007", "subject": "fractional Chern insulator", "object": "chemical potential step", "relation": "hosts"}
+{"claim_id": "zeng2023:findings:007", "subject": "fractional Chern insulator", "object": "spontaneous MCD", "relation": "hosts"}
+{"claim_id": "zeng2023:findings:007", "subject": "spontaneous MCD", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "zeng2023:context:001", "subject": "magic-angle twisted bilayer graphene", "object": "fractional Chern insulator", "relation": "hosts"}
+{"claim_id": "zeng2023:context:001", "subject": "fractional Chern insulator", "object": "magnetic field", "relation": "tuned_by"}
+{"claim_id": "zeng2023:context:001", "subject": "Berry curvature of the original topological bands", "object": "magnetic field", "relation": "tuned_by"}
+{"claim_id": "zeng2023:context:003", "subject": "twisted MoTe2", "object": "fractional Chern insulator", "relation": "hosts"}
+{"claim_id": "zeng2023:context:003", "subject": "fractional Chern insulator", "object": "optical spectroscopy", "relation": "measured_by"}
+{"claim_id": "zeng2023:context:003", "subject": "tWSe2", "object": "integer CIs", "relation": "hosts"}
+{"claim_id": "zeng2023:context:003", "subject": "integer CIs", "object": "local compressibility measurements", "relation": "measured_by"}
+{"claim_id": "zhang2019:findings:001", "subject": "BG/BG", "object": "|C|=2", "relation": "hosts"}
+{"claim_id": "zhang2019:findings:001", "subject": "TG/TG", "object": "|C|=3", "relation": "hosts"}
+{"claim_id": "zhang2019:findings:004", "subject": "valley Ising (Iz) polarized state", "object": "inter-valley-coherent (Ix) state", "relation": "competes_with"}
+{"claim_id": "zhang2019:findings:004", "subject": "Hartree-Fock calculation of the Coulomb exchange energy", "object": "valley Ising (Iz) polarized state", "relation": "predicts"}
+{"claim_id": "zhang2019:context:000", "subject": "the search for other flat-band moir\u00e9 systems", "object": "correlated insulating and superconducting states in twisted bilayer graphene encapsulated by hexagonal boron nitride near 'magic' twist angles", "relation": "motivated_by"}
+{"claim_id": "zhang2019:context:001", "subject": "trilayer graphene on h-BN", "object": "correlated insulator", "relation": "hosts"}
+{"claim_id": "zhang2019:context:001", "subject": "moir\u00e9 super-lattices of bilayer graphene", "object": "fractional Chern insulator", "relation": "hosts"}
+{"claim_id": "zhang2019:context:001", "subject": "fractional Chern insulator", "object": "magnetic field", "relation": "tuned_by"}
+{"claim_id": "zhang2019:context:003", "subject": "width of the valence and conduction bands", "object": "perpendicular electric field", "relation": "tuned_by"}
+{"claim_id": "zondiner2020:findings:000", "subject": "magic-angle twisted bilayer graphene", "object": "sequence of sharp phase transitions", "relation": "hosts"}
+{"claim_id": "zondiner2020:findings:000", "subject": "sequence of sharp phase transitions", "object": "integer fillings of the moir\u00e9 lattice", "relation": "tuned_by"}
+{"claim_id": "zondiner2020:findings:001", "subject": "\u221an-like dependence of \u03bc re-emerging at every integer filling", "object": "cascade of resets", "relation": "explained_by"}
+{"claim_id": "zondiner2020:findings:003", "subject": "sawtooth features", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "zondiner2020:findings:007", "subject": "high compressibility", "object": "gapped high resistance state", "relation": "contradicts"}
+{"claim_id": "zondiner2020:context:000", "subject": "twisted bilayer graphene near the magic angle", "object": "ferromagnetism", "relation": "hosts"}
+{"claim_id": "zondiner2020:context:002", "subject": "alternating ground state spin polarizations as integer fillings are crossed", "object": "previous transport observations", "relation": "confirms"}
+{"claim_id": "andrei2020:context:000", "subject": "pair of van Hove singularity peaks flanking the Dirac point", "object": "STS", "relation": "measured_by"}
+{"claim_id": "andrei2020:context:002", "subject": "Fermi velocity", "object": "moir\u00e9 superlattice", "relation": "tuned_by"}
+{"claim_id": "andrei2020:context:002", "subject": "Fermi velocity", "object": "Landau level spectroscopy", "relation": "measured_by"}
+{"claim_id": "andrei2020:context:004", "subject": "tear-and-stack magic-angle twisted bilayer graphene", "object": "interaction-induced insulating states at integer moir\u00e9 band fillings", "relation": "hosts"}
+{"claim_id": "andrei2020:context:004", "subject": "tear-and-stack magic-angle twisted bilayer graphene", "object": "superconducting dome", "relation": "hosts"}
+{"claim_id": "andrei2020:context:004", "subject": "interaction-induced insulating states at integer moir\u00e9 band fillings", "object": "superconducting dome", "relation": "coexists_with"}
+{"claim_id": "andrei2020:context:005", "subject": "superconducting dome", "object": "local twist-angle inhomogeneity", "relation": "coexists_with"}
+{"claim_id": "andrei2020:context:005", "subject": "local twist-angle inhomogeneity", "object": "scanning SQUID", "relation": "measured_by"}
+{"claim_id": "andrei2020:context:007", "subject": "Tc/TF ~ 0.1", "object": "weak coupling theory of superconductivity", "relation": "contradicts"}
+{"claim_id": "andrei2020:context:008", "subject": "partially filled flat-band", "object": "pseudogap", "relation": "hosts"}
+{"claim_id": "andrei2020:context:008", "subject": "pseudogap", "object": "STM/STS", "relation": "measured_by"}
+{"claim_id": "andrei2020:context:009", "subject": "linear temperature dependence", "object": "Resistivity measurements", "relation": "measured_by"}
+{"claim_id": "andrei2020:context:009", "subject": "MATBG doped within the flat band", "object": "strange-metal phase", "relation": "hosts"}
+{"claim_id": "andrei2020:context:009", "subject": "strange-metal phase", "object": "superconducting dome", "relation": "coexists_with"}
+{"claim_id": "andrei2020:context:009", "subject": "scattering rates extracted from these measurements at magic angle twists", "object": "Planckian limit", "relation": "confirms"}
+{"claim_id": "andrei2020:context:010", "subject": "partially filled flat bands of MATBG", "object": "nematic charge order", "relation": "hosts"}
+{"claim_id": "andrei2020:context:010", "subject": "global nematically ordered state with alternating charge stripes", "object": "STS based local charge spectroscopy", "relation": "measured_by"}
+{"claim_id": "andrei2020:context:010", "subject": "nematic charge order", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "andrei2020:context:010", "subject": "nematic charge order", "object": "magnetic fields", "relation": "tuned_by"}
+{"claim_id": "andrei2020:context:011", "subject": "magic-angle twisted bilayer graphene", "object": "nematic order", "relation": "hosts"}
+{"claim_id": "andrei2020:context:011", "subject": "nematic order", "object": "magneto-transport measurements", "relation": "measured_by"}
+{"claim_id": "andrei2020:context:013", "subject": "gap at the charge-neutrality point", "object": "transport measurements", "relation": "measured_by"}
+{"claim_id": "andrei2020:context:013", "subject": "insulating state", "object": "transport measurements", "relation": "measured_by"}
+{"claim_id": "andrei2020:context:013", "subject": "insulating state", "object": "integer fillings", "relation": "tuned_by"}
+{"claim_id": "andrei2020:context:013", "subject": "superconducting dome", "object": "integer fillings", "relation": "tuned_by"}
+{"claim_id": "andrei2020:context:013", "subject": "insulating state", "object": "superconducting dome", "relation": "coexists_with"}
+{"claim_id": "andrei2020:context:014", "subject": "phase diagram of MATBG", "object": "proximity of the gates used to vary carrier density", "relation": "tuned_by"}
+{"claim_id": "andrei2020:context:014", "subject": "superconductivity", "object": "insulating state", "relation": "competes_with"}
+{"claim_id": "andrei2020:context:017", "subject": "weak-field magnetic oscillations", "object": "gate voltage", "relation": "tuned_by"}
+{"claim_id": "andrei2020:context:017", "subject": "weak-field magnetic oscillations", "object": "transport measurements", "relation": "measured_by"}
+{"claim_id": "andrei2020:context:017", "subject": "metallic states of MATBG", "object": "broken flavor symmetries", "relation": "hosts"}
+{"claim_id": "andrei2020:context:018", "subject": "superconductivity", "object": "electrical gates", "relation": "tuned_by"}
+{"claim_id": "kennes2021:context:001", "subject": "magic-angle twisted bilayer graphene", "object": "unconventional superconductivity", "relation": "hosts"}
+{"claim_id": "kennes2021:context:003", "subject": "families of nearly dispersionless bands at the band edges", "object": "destructive interference", "relation": "explained_by"}
+{"claim_id": "kennes2021:context:003", "subject": "the first two bands", "object": "single-orbital Hubbard model", "relation": "hosts"}
+{"claim_id": "kennes2021:context:003", "subject": "the second family", "object": "strongly asymmetric px-py Hubbard model", "relation": "hosts"}
+{"claim_id": "kennes2021:context:005", "subject": "TMD homobilayers", "object": "superconducting phases", "relation": "hosts"}
+{"claim_id": "kennes2021:context:005", "subject": "superconducting phases", "object": "insulating state", "relation": "coexists_with"}
+{"claim_id": "kennes2021:context:007", "subject": "Hofstadter butterfly patterns", "object": "Moir\u00e9 potential", "relation": "explained_by"}
+{"claim_id": "kennes2021:context:007", "subject": "Hofstadter butterfly patterns", "object": "magneto-transport", "relation": "measured_by"}
+{"claim_id": "kennes2021:context:008", "subject": "the insulating gap at half-filling", "object": "STM", "relation": "measured_by"}
+{"claim_id": "kennes2021:context:009", "subject": "four-layer rhombohedral graphene produced by twisting two bilayers", "object": "insulating phase at charge neutrality", "relation": "hosts"}
+{"claim_id": "kennes2021:context:009", "subject": "insulating phase at charge neutrality", "object": "STM", "relation": "measured_by"}
+{"claim_id": "kennes2021:context:010", "subject": "niobium diselenide (NbSe2)", "object": "superconducting behavior", "relation": "hosts"}
+{"claim_id": "kennes2021:context:011", "subject": "RuCl3", "object": "stripe order", "relation": "hosts"}
+{"claim_id": "kennes2021:context:012", "subject": "TaSe2", "object": "correlation-driven insulating state", "relation": "hosts"}
+{"claim_id": "kennes2021:context:012", "subject": "TaSe2", "object": "star of David charge density wave configuration", "relation": "hosts"}
+{"claim_id": "kennes2021:context:013", "subject": "1T' WTe2 monolayers", "object": "two-dimensional topological insulator", "relation": "hosts"}
+{"claim_id": "kennes2021:context:013", "subject": "two-dimensional topological insulator", "object": "spin-orbit driven topological band inversion", "relation": "explained_by"}
+{"claim_id": "cao2021a:findings:000", "subject": "MATTG", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "cao2021a:findings:000", "subject": "superconductivity", "object": "in-plane magnetic fields", "relation": "tuned_by"}
+{"claim_id": "cao2021a:findings:000", "subject": "superconductivity", "object": "Pauli limit for conventional spin-singlet superconductors", "relation": "contradicts"}
+{"claim_id": "cao2021a:findings:002", "subject": "MATTG", "object": "reentrant superconductivity", "relation": "hosts"}
+{"claim_id": "cao2021a:findings:002", "subject": "reentrant superconductivity", "object": "magnetic field", "relation": "tuned_by"}
+{"claim_id": "cao2021a:findings:002", "subject": "reentrant superconductivity", "object": "carrier density", "relation": "tuned_by"}
+{"claim_id": "cao2021a:findings:002", "subject": "reentrant superconductivity", "object": "displacement field", "relation": "tuned_by"}
+{"claim_id": "cao2021a:findings:012", "subject": "MATTG superconductivity", "object": "large Pauli limit violation (two-fold to three-fold)", "relation": "hosts"}
+{"claim_id": "kim2022:findings:000", "subject": "MATTG", "object": "single predominantly A-tw-A configuration", "relation": "hosts"}
+{"claim_id": "kim2022:findings:006", "subject": "correlated insulator", "object": "additional Dirac cones", "relation": "coexists_with"}
+{"claim_id": "kim2022:findings:008", "subject": "hole-side peak", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "kim2022:findings:008", "subject": "zero-bias conductance", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "kim2022:findings:008", "subject": "electron-side peak", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "kim2022:findings:008", "subject": "pseudogap", "object": "superconductivity", "relation": "coexists_with"}
+{"claim_id": "kim2022:findings:011", "subject": "V-shaped spectra", "object": "nodal pairing order parameter", "relation": "explained_by"}
+{"claim_id": "kim2022:findings:011", "subject": "nodal pairing order parameter", "object": "gapless excitations", "relation": "predicts"}
+{"claim_id": "kim2022:findings:011", "subject": "U-shaped spectra", "object": "isotropic s-wave order parameter", "relation": "contradicts"}
+{"claim_id": "kim2022:findings:011", "subject": "U-shaped spectra", "object": "mixture of s-wave and nodal order parameter", "relation": "explained_by"}
+{"claim_id": "kim2022:findings:011", "subject": "U-shaped spectra", "object": "d+id-like order parameter", "relation": "explained_by"}
+{"claim_id": "kim2022:findings:014", "subject": "coherence peaks", "object": "temperature", "relation": "tuned_by"}
+{"claim_id": "kim2022:findings:014", "subject": "coherence peaks", "object": "magnetic field", "relation": "tuned_by"}
+{"claim_id": "kim2022:findings:014", "subject": "tunneling conductance profiles", "object": "s-wave order parameter", "relation": "contradicts"}
+{"claim_id": "kim2022:findings:014", "subject": "tunneling conductance profiles", "object": "gapped-BEC to gapless-BCS transition", "relation": "explained_by"}
+{"claim_id": "kim2022:findings:014", "subject": "twisted bilayer graphene", "object": "spectroscopic signatures of unconventional superconductivity in MATTG", "relation": "confirms"}
+{"claim_id": "kim2022:context:000", "subject": "MATTG", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "kim2022:context:000", "subject": "critical temperature", "object": "filling", "relation": "tuned_by"}
+{"claim_id": "kim2022:context:001", "subject": "observation of consistent A-tw-A mirror-symmetric stacking", "object": "previous ab-initio theory calculations", "relation": "confirms"}
+{"claim_id": "kim2022:context:001", "subject": "observation of consistent A-tw-A mirror-symmetric stacking", "object": "prior transport measurements", "relation": "confirms"}
+{"claim_id": "kim2022:context:003", "subject": "dip-hump features", "object": "bosonic modes mediating superconductivity", "relation": "explained_by"}
+{"claim_id": "kim2022:context:004", "subject": "twisted bilayer graphene", "object": "unconventional superconductivity", "relation": "hosts"}
+{"claim_id": "kim2022:context:004", "subject": "twisted bilayer graphene", "object": "nodal pairing", "relation": "hosts"}
+{"claim_id": "kim2022:context:004", "subject": "unconventional superconductivity in twisted bilayer graphene", "object": "spectroscopic measurements", "relation": "measured_by"}
+{"claim_id": "park2022:findings:000", "subject": "MAT4G", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "park2022:findings:000", "subject": "MAT5G", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "park2022:findings:001", "subject": "MAT4G", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "park2022:findings:001", "subject": "MAT5G", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "park2022:findings:001", "subject": "MATTG", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "park2022:findings:001", "subject": "magic-angle twisted bilayer graphene", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "park2022:findings:006", "subject": "magic-angle twisted bilayer graphene", "object": "anisotropic response with two-fold symmetry in its in-plane critical field", "relation": "hosts"}
+{"claim_id": "park2022:findings:006", "subject": "anisotropic response with two-fold symmetry in its in-plane critical field", "object": "polar maps of Rxx versus in-plane field direction", "relation": "measured_by"}
+{"claim_id": "park2022:findings:007", "subject": "orbital g-factor for odd N", "object": "infinitely large critical field", "relation": "predicts"}
+{"claim_id": "park2022:findings:007", "subject": "Pauli limit violation of \u223c3 in MATTG", "object": "infinitely large critical field", "relation": "contradicts"}
+{"claim_id": "park2022:findings:007", "subject": "Pauli limit violation of \u223c2 in MAT5G", "object": "infinitely large critical field", "relation": "contradicts"}
+{"claim_id": "park2022:context:002", "subject": "MATBG's superconducting state", "object": "spontaneous nematic ordering", "relation": "hosts"}
+{"claim_id": "wang2020:findings:001", "subject": "Mott-like insulator", "object": "displacement field", "relation": "tuned_by"}
+{"claim_id": "zhang2022:findings:000", "subject": "twisted trilayer graphene", "object": "flavor polarization", "relation": "hosts"}
+{"claim_id": "zhang2022:findings:000", "subject": "twisted trilayer graphene", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "zhang2022:findings:000", "subject": "TQG", "object": "flavor polarization", "relation": "hosts"}
+{"claim_id": "zhang2022:findings:000", "subject": "TQG", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "zhang2022:findings:000", "subject": "TPG", "object": "flavor polarization", "relation": "hosts"}
+{"claim_id": "zhang2022:findings:000", "subject": "TPG", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "zhang2022:findings:000", "subject": "flavor polarization", "object": "filling", "relation": "tuned_by"}
+{"claim_id": "zhang2022:findings:002", "subject": "TQG", "object": "insulating state", "relation": "hosts"}
+{"claim_id": "zhang2022:findings:002", "subject": "TQG insulating state", "object": "D-induced hybridization", "relation": "explained_by"}
+{"claim_id": "zhang2022:findings:008", "subject": "van Hove singularity", "object": "the superconducting pockets", "relation": "coexists_with"}
+{"claim_id": "zhang2022:findings:009", "subject": "superconductivity", "object": "displacement field", "relation": "tuned_by"}
+{"claim_id": "zhang2022:findings:009", "subject": "van Hove singularity", "object": "displacement field", "relation": "tuned_by"}
+{"claim_id": "zhang2022:findings:013", "subject": "\u03bd = +2 correlated insulator in TTG", "object": "displacement field", "relation": "tuned_by"}
+{"claim_id": "zhang2022:findings:013", "subject": "\u03bd = +2 correlated insulator in TTG", "object": "out-of-plane magnetic field", "relation": "tuned_by"}
+{"claim_id": "zhang2022:findings:014", "subject": "charge-neutrality gap in TQG", "object": "D/\u03b50", "relation": "tuned_by"}
+{"claim_id": "zhang2022:context:000", "subject": "twisted bilayer graphene (TBG)", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "zhang2022:context:000", "subject": "twisted trilayer graphene", "object": "superconductivity", "relation": "hosts"}
+{"claim_id": "zhang2022:context:000", "subject": "twisted trilayer graphene", "object": "Pauli limit violation", "relation": "hosts"}
+{"claim_id": "zhang2022:context:000", "subject": "twisted trilayer graphene", "object": "Bose-Einstein condensate type superconductivity", "relation": "hosts"}
+{"claim_id": "zhang2022:context:002", "subject": "superconductivity", "object": "van Hove singularity", "relation": "requires"}

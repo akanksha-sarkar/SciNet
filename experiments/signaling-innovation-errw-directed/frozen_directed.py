@@ -132,6 +132,10 @@ def pool(res, get) -> dict:
 
 
 def main():
+    if not CUTOFFS:
+        print(f"no usable cutoff for domain {dg.base.DOMAIN!r}")
+        dg.save_json("frozen.json", {"cutoffs": [], "note": "no usable cutoff"})
+        return
     keys, year, edges = wf.papers()
     res = [run_cutoff(t, keys, year, edges) for t in CUTOFFS]
     s_auc = np.mean([r["predictors"]["strength"]["auc"] for r in res])

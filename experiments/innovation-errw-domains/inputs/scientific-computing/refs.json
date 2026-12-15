@@ -1,0 +1,402 @@
+[
+ {
+  "key": "alpert1993",
+  "year": "1993",
+  "pmid": "0"
+ },
+ {
+  "key": "ambrosio2004",
+  "year": "2004",
+  "pmid": "1"
+ },
+ {
+  "key": "arnoldi1951",
+  "year": "1951",
+  "pmid": "2"
+ },
+ {
+  "key": "ascher1995",
+  "year": "1995",
+  "pmid": "3"
+ },
+ {
+  "key": "barles1991",
+  "year": "1991",
+  "pmid": "4"
+ },
+ {
+  "key": "barnes1986",
+  "year": "1986",
+  "pmid": "5"
+ },
+ {
+  "key": "benamou2000",
+  "year": "2000",
+  "pmid": "6"
+ },
+ {
+  "key": "berger1984",
+  "year": "1984",
+  "pmid": "7"
+ },
+ {
+  "key": "beylkin1991",
+  "year": "1991",
+  "pmid": "8"
+ },
+ {
+  "key": "brandt1977",
+  "year": "1977",
+  "pmid": "9"
+ },
+ {
+  "key": "brenier1991",
+  "year": "1991",
+  "pmid": "10"
+ },
+ {
+  "key": "butcher1964",
+  "year": "1964",
+  "pmid": "11"
+ },
+ {
+  "key": "caffarelli2007",
+  "year": "2007",
+  "pmid": "12"
+ },
+ {
+  "key": "cheng1999",
+  "year": "1999",
+  "pmid": "13"
+ },
+ {
+  "key": "chorin1968",
+  "year": "1968",
+  "pmid": "14"
+ },
+ {
+  "key": "cockburn1989",
+  "year": "1989",
+  "pmid": "15"
+ },
+ {
+  "key": "colella1984",
+  "year": "1984",
+  "pmid": "16"
+ },
+ {
+  "key": "cooley1965",
+  "year": "1965",
+  "pmid": "17"
+ },
+ {
+  "key": "coppersmith1990",
+  "year": "1990",
+  "pmid": "18"
+ },
+ {
+  "key": "courant1928",
+  "year": "1928",
+  "pmid": "19"
+ },
+ {
+  "key": "crandall1983",
+  "year": "1983",
+  "pmid": "20"
+ },
+ {
+  "key": "crandall1984",
+  "year": "1984",
+  "pmid": "21"
+ },
+ {
+  "key": "crank1947",
+  "year": "1947",
+  "pmid": "22"
+ },
+ {
+  "key": "dahlquist1963",
+  "year": "1963",
+  "pmid": "23"
+ },
+ {
+  "key": "daubechies1988",
+  "year": "1988",
+  "pmid": "24"
+ },
+ {
+  "key": "du2012",
+  "year": "2012",
+  "pmid": "25"
+ },
+ {
+  "key": "duane1987",
+  "year": "1987",
+  "pmid": "26"
+ },
+ {
+  "key": "evans1991",
+  "year": "1991",
+  "pmid": "27"
+ },
+ {
+  "key": "evensen1994",
+  "year": "1994",
+  "pmid": "28"
+ },
+ {
+  "key": "frigo2005",
+  "year": "2005",
+  "pmid": "29"
+ },
+ {
+  "key": "gelfand1990",
+  "year": "1990",
+  "pmid": "30"
+ },
+ {
+  "key": "geman1984",
+  "year": "1984",
+  "pmid": "31"
+ },
+ {
+  "key": "george1973",
+  "year": "1973",
+  "pmid": "32"
+ },
+ {
+  "key": "gillespie1977",
+  "year": "1977",
+  "pmid": "33"
+ },
+ {
+  "key": "golub1965",
+  "year": "1965",
+  "pmid": "34"
+ },
+ {
+  "key": "greengard1991",
+  "year": "1991",
+  "pmid": "35"
+ },
+ {
+  "key": "halko2011",
+  "year": "2011",
+  "pmid": "36"
+ },
+ {
+  "key": "harten1983",
+  "year": "1983",
+  "pmid": "37"
+ },
+ {
+  "key": "harten1983b",
+  "year": "1983",
+  "pmid": "38"
+ },
+ {
+  "key": "harten1987",
+  "year": "1987",
+  "pmid": "39"
+ },
+ {
+  "key": "harten1994",
+  "year": "1994",
+  "pmid": "40"
+ },
+ {
+  "key": "hastings1970",
+  "year": "1970",
+  "pmid": "41"
+ },
+ {
+  "key": "jiang1996",
+  "year": "1996",
+  "pmid": "42"
+ },
+ {
+  "key": "jiang2000",
+  "year": "2000",
+  "pmid": "43"
+ },
+ {
+  "key": "julier2004",
+  "year": "2004",
+  "pmid": "44"
+ },
+ {
+  "key": "kalman1960",
+  "year": "1960",
+  "pmid": "45"
+ },
+ {
+  "key": "kantorovich1942",
+  "year": "2006",
+  "pmid": "46"
+ },
+ {
+  "key": "lanczos1950",
+  "year": "1950",
+  "pmid": "47"
+ },
+ {
+  "key": "lax1954",
+  "year": "1954",
+  "pmid": "48"
+ },
+ {
+  "key": "lax1956",
+  "year": "1956",
+  "pmid": "49"
+ },
+ {
+  "key": "liu1994",
+  "year": "1994",
+  "pmid": "50"
+ },
+ {
+  "key": "mallat1989",
+  "year": "1989",
+  "pmid": "51"
+ },
+ {
+  "key": "mccann1997",
+  "year": "1997",
+  "pmid": "52"
+ },
+ {
+  "key": "meijerink1977",
+  "year": "1977",
+  "pmid": "53"
+ },
+ {
+  "key": "metropolis1953",
+  "year": "1953",
+  "pmid": "54"
+ },
+ {
+  "key": "nash1958",
+  "year": "1958",
+  "pmid": "55"
+ },
+ {
+  "key": "osher1991",
+  "year": "1991",
+  "pmid": "56"
+ },
+ {
+  "key": "otto2000",
+  "year": "2000",
+  "pmid": "57"
+ },
+ {
+  "key": "otto2001",
+  "year": "2001",
+  "pmid": "58"
+ },
+ {
+  "key": "paige1975",
+  "year": "1975",
+  "pmid": "59"
+ },
+ {
+  "key": "roe1981",
+  "year": "1981",
+  "pmid": "60"
+ },
+ {
+  "key": "rokhlin1985",
+  "year": "1985",
+  "pmid": "61"
+ },
+ {
+  "key": "ruelle1971",
+  "year": "1971",
+  "pmid": "62"
+ },
+ {
+  "key": "ruge1987",
+  "year": "1987",
+  "pmid": "63"
+ },
+ {
+  "key": "saad1986",
+  "year": "1986",
+  "pmid": "64"
+ },
+ {
+  "key": "sethian1996",
+  "year": "1996",
+  "pmid": "65"
+ },
+ {
+  "key": "sethian2001",
+  "year": "2001",
+  "pmid": "66"
+ },
+ {
+  "key": "shu1988",
+  "year": "1988",
+  "pmid": "67"
+ },
+ {
+  "key": "silvestre2007",
+  "year": "2006",
+  "pmid": "68"
+ },
+ {
+  "key": "smale1967",
+  "year": "1967",
+  "pmid": "69"
+ },
+ {
+  "key": "strang1968",
+  "year": "1968",
+  "pmid": "70"
+ },
+ {
+  "key": "sweldens1998",
+  "year": "1998",
+  "pmid": "71"
+ },
+ {
+  "key": "takens1981",
+  "year": "1981",
+  "pmid": "72"
+ },
+ {
+  "key": "tsitsiklis1995",
+  "year": "1995",
+  "pmid": "73"
+ },
+ {
+  "key": "vandervorst1992",
+  "year": "1992",
+  "pmid": "74"
+ },
+ {
+  "key": "vanleer1979",
+  "year": "1979",
+  "pmid": "75"
+ },
+ {
+  "key": "verlet1967",
+  "year": "1967",
+  "pmid": "76"
+ },
+ {
+  "key": "wolf1985",
+  "year": "1985",
+  "pmid": "77"
+ },
+ {
+  "key": "yoshida1990",
+  "year": "1990",
+  "pmid": "78"
+ },
+ {
+  "key": "zhao2005",
+  "year": "2004",
+  "pmid": "79"
+ }
+]

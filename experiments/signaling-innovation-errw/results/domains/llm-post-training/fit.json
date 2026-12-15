@@ -1,0 +1,58 @@
+{
+ "cooccurrence/distinct/full": {
+  "T": 2931,
+  "beta_target": 0.9521915628537614,
+  "dw": null,
+  "beta_max": 0.9053643305121714,
+  "beta_max_dw": 0.1
+ },
+ "cooccurrence/distinct/early": {
+  "T": 2931,
+  "beta_target": 0.9745741235283212,
+  "dw": null,
+  "beta_max": 0.9483154697794098,
+  "beta_max_dw": 0.1
+ },
+ "cooccurrence/mentions/full": {
+  "T": 5586,
+  "beta_target": 0.9130176857849236,
+  "dw": null,
+  "beta_max": 0.8713530074267379,
+  "beta_max_dw": 2.154435
+ },
+ "cooccurrence/mentions/early": {
+  "T": 5586,
+  "beta_target": 0.9689173479541519,
+  "dw": null,
+  "beta_max": 0.9446980963120372,
+  "beta_max_dw": 2.154435
+ },
+ "kg/distinct/full": {
+  "T": 2931,
+  "beta_target": 0.9521915628537614,
+  "dw": null,
+  "beta_max": 0.8549258689065653,
+  "beta_max_dw": 0.021544
+ },
+ "kg/distinct/early": {
+  "T": 2931,
+  "beta_target": 0.9745741235283212,
+  "dw": null,
+  "beta_max": 0.878707257446763,
+  "beta_max_dw": 0.021544
+ },
+ "kg/mentions/full": {
+  "T": 5586,
+  "beta_target": 0.9130176857849236,
+  "dw": null,
+  "beta_max": 0.8364644748022916,
+  "beta_max_dw": 0.021544
+ },
+ "kg/mentions/early": {
+  "T": 5586,
+  "beta_target": 0.9689173479541519,
+  "dw": null,
+  "beta_max": 0.8909146610949066,
+  "beta_max_dw": 0.021544
+ }
+}

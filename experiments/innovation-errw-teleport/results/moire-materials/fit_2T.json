@@ -1,0 +1,138 @@
+{
+ "target": {
+  "early": 0.9809706765089098,
+  "full": 0.9730452993020801
+ },
+ "dw_star": {
+  "cooccurrence/p=0": {
+   "dw": null,
+   "below_grid": false,
+   "beta_dw0": 0.8873906248178939,
+   "beta_min": 0.014482729920871233,
+   "beta_max": 0.8906534027017028
+  },
+  "cooccurrence/p=0.001": {
+   "dw": null,
+   "below_grid": false,
+   "beta_dw0": 0.9072113320838018,
+   "beta_min": 0.1147216233875308,
+   "beta_max": 0.9072113320838018
+  },
+  "cooccurrence/p=0.003": {
+   "dw": null,
+   "below_grid": false,
+   "beta_dw0": 0.8947165616743419,
+   "beta_min": 0.24282151992843923,
+   "beta_max": 0.8947165616743419
+  },
+  "cooccurrence/p=0.01": {
+   "dw": null,
+   "below_grid": false,
+   "beta_dw0": 0.8776124672712665,
+   "beta_min": 0.5316226506538324,
+   "beta_max": 0.9007634991696607
+  },
+  "cooccurrence/p=0.03": {
+   "dw": null,
+   "below_grid": false,
+   "beta_dw0": 0.9014700545693626,
+   "beta_min": 0.7198661311134548,
+   "beta_max": 0.9019548490570586
+  },
+  "cooccurrence/p=0.1": {
+   "dw": null,
+   "below_grid": false,
+   "beta_dw0": 0.9168945135014952,
+   "beta_min": 0.8711797686983227,
+   "beta_max": 0.9403583980777777
+  },
+  "cooccurrence/p=0.3": {
+   "dw": null,
+   "below_grid": false,
+   "beta_dw0": 0.9345696240420029,
+   "beta_min": 0.9207402469737613,
+   "beta_max": 0.9363607573941918
+  },
+  "cooccurrence/p=0.5": {
+   "dw": null,
+   "below_grid": false,
+   "beta_dw0": 0.932259262337335,
+   "beta_min": 0.9268544054128514,
+   "beta_max": 0.9429382177669431
+  },
+  "cooccurrence/p=1": {
+   "dw": null,
+   "below_grid": false,
+   "beta_dw0": 0.9377144694802461,
+   "beta_min": 0.9361766878645166,
+   "beta_max": 0.9399279291791597
+  },
+  "claim/p=0": {
+   "dw": null,
+   "below_grid": false,
+   "beta_dw0": 0.8260272180458729,
+   "beta_min": 0.001830842077283401,
+   "beta_max": 0.8260272180458729
+  },
+  "claim/p=0.001": {
+   "dw": null,
+   "below_grid": false,
+   "beta_dw0": 0.766436397018759,
+   "beta_min": 0.11516520781387568,
+   "beta_max": 0.7692665315082492
+  },
+  "claim/p=0.003": {
+   "dw": null,
+   "below_grid": false,
+   "beta_dw0": 0.7248881212208994,
+   "beta_min": 0.26094197483570813,
+   "beta_max": 0.7585544540777714
+  },
+  "claim/p=0.01": {
+   "dw": null,
+   "below_grid": false,
+   "beta_dw0": 0.6187934054979736,
+   "beta_min": 0.45220009999604155,
+   "beta_max": 0.6599643833976138
+  },
+  "claim/p=0.03": {
+   "dw": null,
+   "below_grid": false,
+   "beta_dw0": 0.7050857848317199,
+   "beta_min": 0.6674031231652322,
+   "beta_max": 0.7585029556941837
+  },
+  "claim/p=0.1": {
+   "dw": null,
+   "below_grid": false,
+   "beta_dw0": 0.8494856008997369,
+   "beta_min": 0.8309164189554678,
+   "beta_max": 0.9078426266416335
+  },
+  "claim/p=0.3": {
+   "dw": null,
+   "below_grid": false,
+   "beta_dw0": 0.918669341280933,
+   "beta_min": 0.9111683861537898,
+   "beta_max": 0.9460135703370198
+  },
+  "claim/p=0.5": {
+   "dw": null,
+   "below_grid": false,
+   "beta_dw0": 0.9285617452767388,
+   "beta_min": 0.9227324695862592,
+   "beta_max": 0.9409972752341615
+  },
+  "claim/p=1": {
+   "dw": null,
+   "below_grid": false,
+   "beta_dw0": 0.9371239421059794,
+   "beta_min": 0.9354553314925027,
+   "beta_max": 0.9403672005620334
+  }
+ },
+ "p_star_dw0": {
+  "cooccurrence": null,
+  "claim": null
+ }
+}

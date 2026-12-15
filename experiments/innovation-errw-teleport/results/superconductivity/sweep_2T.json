@@ -1,0 +1,3704 @@
+{
+ "T": 611,
+ "walk_tokens": 1222,
+ "early_t": 137,
+ "factor": 2.0,
+ "walk_windows": {
+  "early": [
+   20,
+   274
+  ],
+  "full": [
+   20,
+   1222
+  ]
+ },
+ "graphs": {
+  "cooccurrence": {
+   "N": 582,
+   "lcc": 282,
+   "isolated": 0,
+   "start": "uniform over LCC"
+  },
+  "claim": {
+   "N": 582,
+   "lcc": 21,
+   "isolated": 0,
+   "start": "XGBoost"
+  }
+ },
+ "rows": [
+  {
+   "substrate": "cooccurrence",
+   "p": 0.0,
+   "dw": 0.0,
+   "early": {
+    "beta": 0.7297806184423952,
+    "beta_sd": 0.1443903251611903
+   },
+   "full": {
+    "beta": 0.6618715167546774,
+    "beta_sd": 0.0865525810002578
+   },
+   "early_unscaled": 0.7408765314904087,
+   "found": 195.85,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.0,
+   "dw": 0.01,
+   "early": {
+    "beta": 0.7209719712864168,
+    "beta_sd": 0.13340821652603002
+   },
+   "full": {
+    "beta": 0.6646829592103501,
+    "beta_sd": 0.09314993499179042
+   },
+   "early_unscaled": 0.7198426902881003,
+   "found": 196.8,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.0,
+   "dw": 0.031623,
+   "early": {
+    "beta": 0.7146583921523258,
+    "beta_sd": 0.13129565374303567
+   },
+   "full": {
+    "beta": 0.6652920693185524,
+    "beta_sd": 0.09174563739314
+   },
+   "early_unscaled": 0.7358225876400263,
+   "found": 190.01666666666668,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.0,
+   "dw": 0.1,
+   "early": {
+    "beta": 0.6837381174527648,
+    "beta_sd": 0.13783312448833074
+   },
+   "full": {
+    "beta": 0.6433229562473212,
+    "beta_sd": 0.07590484596083401
+   },
+   "early_unscaled": 0.7142824547509056,
+   "found": 195.13333333333333,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.0,
+   "dw": 0.316228,
+   "early": {
+    "beta": 0.7018950586040882,
+    "beta_sd": 0.1497931670010891
+   },
+   "full": {
+    "beta": 0.6488277213689847,
+    "beta_sd": 0.0931821151738171
+   },
+   "early_unscaled": 0.7200273364043248,
+   "found": 179.13333333333333,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.0,
+   "dw": 1.0,
+   "early": {
+    "beta": 0.6992142084313756,
+    "beta_sd": 0.18856498946640204
+   },
+   "full": {
+    "beta": 0.648502876891682,
+    "beta_sd": 0.1102532443595428
+   },
+   "early_unscaled": 0.7153807041548428,
+   "found": 167.73333333333332,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.0,
+   "dw": 3.162278,
+   "early": {
+    "beta": 0.5566730857859533,
+    "beta_sd": 0.24258387809959886
+   },
+   "full": {
+    "beta": 0.5270026005890076,
+    "beta_sd": 0.18564291936491115
+   },
+   "early_unscaled": 0.6007090276191868,
+   "found": 98.81666666666666,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.0,
+   "dw": 10.0,
+   "early": {
+    "beta": 0.430868722645584,
+    "beta_sd": 0.24869910486684318
+   },
+   "full": {
+    "beta": 0.4054325108616434,
+    "beta_sd": 0.19183132736931952
+   },
+   "early_unscaled": 0.4655663064056348,
+   "found": 39.266666666666666,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.0,
+   "dw": 31.622777,
+   "early": {
+    "beta": 0.24021880090049041,
+    "beta_sd": 0.20452680988060865
+   },
+   "full": {
+    "beta": 0.2376483040384779,
+    "beta_sd": 0.16040829087656985
+   },
+   "early_unscaled": 0.26379418681529615,
+   "found": 10.8,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.0,
+   "dw": 100.0,
+   "early": {
+    "beta": 0.05962991497617936,
+    "beta_sd": 0.07963973346037363
+   },
+   "full": {
+    "beta": 0.07747618241561904,
+    "beta_sd": 0.07742716578741528
+   },
+   "early_unscaled": 0.05791753825341254,
+   "found": 3.3833333333333333,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.0,
+   "dw": 316.227766,
+   "early": {
+    "beta": 0.033364412922472365,
+    "beta_sd": 0.05957901924982693
+   },
+   "full": {
+    "beta": 0.040646616366204584,
+    "beta_sd": 0.05591130903836859
+   },
+   "early_unscaled": 0.022016757065954223,
+   "found": 2.566666666666667,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.0,
+   "dw": 1000.0,
+   "early": {
+    "beta": 0.011814782381513768,
+    "beta_sd": 0.04132566233411243
+   },
+   "full": {
+    "beta": 0.012768167759438986,
+    "beta_sd": 0.04073216645887202
+   },
+   "early_unscaled": 0.0017333562604568398,
+   "found": 2.1166666666666667,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.001,
+   "dw": 0.0,
+   "early": {
+    "beta": 0.7151931284089412,
+    "beta_sd": 0.14257978419324968
+   },
+   "full": {
+    "beta": 0.656704190662333,
+    "beta_sd": 0.08737290870819206
+   },
+   "early_unscaled": 0.7209385642870003,
+   "found": 189.03333333333333,
+   "found_outside_lcc": 12.766666666666667,
+   "teleport_share": 0.0010374010374010376
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.001,
+   "dw": 0.01,
+   "early": {
+    "beta": 0.686350861736457,
+    "beta_sd": 0.1577902856025694
+   },
+   "full": {
+    "beta": 0.6458880513642005,
+    "beta_sd": 0.11817326130877812
+   },
+   "early_unscaled": 0.6944273139842416,
+   "found": 183.26666666666668,
+   "found_outside_lcc": 10.8,
+   "teleport_share": 0.00101010101010101
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.001,
+   "dw": 0.031623,
+   "early": {
+    "beta": 0.6903554151931657,
+    "beta_sd": 0.1459991235157544
+   },
+   "full": {
+    "beta": 0.6588100680000741,
+    "beta_sd": 0.11367255889348929
+   },
+   "early_unscaled": 0.7320903132250216,
+   "found": 190.61666666666667,
+   "found_outside_lcc": 8.65,
+   "teleport_share": 0.001092001092001092
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.001,
+   "dw": 0.1,
+   "early": {
+    "beta": 0.701898604179392,
+    "beta_sd": 0.18592708488970694
+   },
+   "full": {
+    "beta": 0.641530093881964,
+    "beta_sd": 0.1428363610650219
+   },
+   "early_unscaled": 0.7063335882498113,
+   "found": 177.48333333333332,
+   "found_outside_lcc": 14.833333333333334,
+   "teleport_share": 0.0010647010647010647
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.001,
+   "dw": 0.316228,
+   "early": {
+    "beta": 0.7120742222051141,
+    "beta_sd": 0.1555850738246402
+   },
+   "full": {
+    "beta": 0.6491684341625854,
+    "beta_sd": 0.11167227728014574
+   },
+   "early_unscaled": 0.7150876443470795,
+   "found": 180.38333333333333,
+   "found_outside_lcc": 15.9,
+   "teleport_share": 0.0011602511602511604
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.001,
+   "dw": 1.0,
+   "early": {
+    "beta": 0.6270555509705192,
+    "beta_sd": 0.1716581630318701
+   },
+   "full": {
+    "beta": 0.6067195073681316,
+    "beta_sd": 0.1410087152143863
+   },
+   "early_unscaled": 0.6608768775311672,
+   "found": 147.81666666666666,
+   "found_outside_lcc": 9.383333333333333,
+   "teleport_share": 0.0009691509691509692
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.001,
+   "dw": 3.162278,
+   "early": {
+    "beta": 0.5902541185880474,
+    "beta_sd": 0.24756256880623487
+   },
+   "full": {
+    "beta": 0.558591523614439,
+    "beta_sd": 0.1508052688194945
+   },
+   "early_unscaled": 0.6106899432243422,
+   "found": 106.45,
+   "found_outside_lcc": 12.933333333333334,
+   "teleport_share": 0.0010783510783510784
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.001,
+   "dw": 10.0,
+   "early": {
+    "beta": 0.5250702608890384,
+    "beta_sd": 0.2816058922386326
+   },
+   "full": {
+    "beta": 0.5138871829526643,
+    "beta_sd": 0.19415033231503762
+   },
+   "early_unscaled": 0.491440228173993,
+   "found": 52.4,
+   "found_outside_lcc": 9.1,
+   "teleport_share": 0.0009555009555009556
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.001,
+   "dw": 31.622777,
+   "early": {
+    "beta": 0.30350115228325103,
+    "beta_sd": 0.2452422992565886
+   },
+   "full": {
+    "beta": 0.34568358573266933,
+    "beta_sd": 0.1758844787149014
+   },
+   "early_unscaled": 0.290632430406781,
+   "found": 17.783333333333335,
+   "found_outside_lcc": 4.75,
+   "teleport_share": 0.0011193011193011196
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.001,
+   "dw": 100.0,
+   "early": {
+    "beta": 0.14664360292403722,
+    "beta_sd": 0.15865853097214988
+   },
+   "full": {
+    "beta": 0.24575378816453908,
+    "beta_sd": 0.16624501250124124
+   },
+   "early_unscaled": 0.08967155029181165,
+   "found": 7.666666666666667,
+   "found_outside_lcc": 2.4,
+   "teleport_share": 0.0011056511056511057
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.001,
+   "dw": 316.227766,
+   "early": {
+    "beta": 0.12197744112778978,
+    "beta_sd": 0.15707431689202841
+   },
+   "full": {
+    "beta": 0.2068748396039947,
+    "beta_sd": 0.14490181448988312
+   },
+   "early_unscaled": 0.06852645317891727,
+   "found": 4.783333333333333,
+   "found_outside_lcc": 1.35,
+   "teleport_share": 0.0008872508872508873
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.001,
+   "dw": 1000.0,
+   "early": {
+    "beta": 0.08359008121302992,
+    "beta_sd": 0.12093003076984597
+   },
+   "full": {
+    "beta": 0.17532128614677453,
+    "beta_sd": 0.11418615981799732
+   },
+   "early_unscaled": 0.036569354617429356,
+   "found": 4.583333333333333,
+   "found_outside_lcc": 1.25,
+   "teleport_share": 0.0009691509691509692
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.003,
+   "dw": 0.0,
+   "early": {
+    "beta": 0.7001801949386054,
+    "beta_sd": 0.15307097468906594
+   },
+   "full": {
+    "beta": 0.6571979789581665,
+    "beta_sd": 0.1061982123685342
+   },
+   "early_unscaled": 0.7195382273625275,
+   "found": 192.08333333333334,
+   "found_outside_lcc": 29.666666666666668,
+   "teleport_share": 0.0030303030303030303
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.003,
+   "dw": 0.01,
+   "early": {
+    "beta": 0.7140713593685196,
+    "beta_sd": 0.18032438768449105
+   },
+   "full": {
+    "beta": 0.6383482759288552,
+    "beta_sd": 0.13145163096074924
+   },
+   "early_unscaled": 0.7469264129796132,
+   "found": 188.06666666666666,
+   "found_outside_lcc": 35.11666666666667,
+   "teleport_share": 0.0034261534261534263
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.003,
+   "dw": 0.031623,
+   "early": {
+    "beta": 0.6873575248444174,
+    "beta_sd": 0.15450418217757259
+   },
+   "full": {
+    "beta": 0.6631622811986877,
+    "beta_sd": 0.10313118936155721
+   },
+   "early_unscaled": 0.6949476063423545,
+   "found": 196.8,
+   "found_outside_lcc": 35.083333333333336,
+   "teleport_share": 0.0027846027846027844
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.003,
+   "dw": 0.1,
+   "early": {
+    "beta": 0.7073726873120988,
+    "beta_sd": 0.1654053386021577
+   },
+   "full": {
+    "beta": 0.6225747979449997,
+    "beta_sd": 0.09782951918165961
+   },
+   "early_unscaled": 0.7382100696338202,
+   "found": 181.55,
+   "found_outside_lcc": 29.816666666666666,
+   "teleport_share": 0.0030030030030030034
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.003,
+   "dw": 0.316228,
+   "early": {
+    "beta": 0.6659282457945898,
+    "beta_sd": 0.21012558060797296
+   },
+   "full": {
+    "beta": 0.636755479305842,
+    "beta_sd": 0.140935777108102
+   },
+   "early_unscaled": 0.672949533243039,
+   "found": 169.88333333333333,
+   "found_outside_lcc": 30.55,
+   "teleport_share": 0.0028528528528528533
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.003,
+   "dw": 1.0,
+   "early": {
+    "beta": 0.656849277037707,
+    "beta_sd": 0.20797603880105647
+   },
+   "full": {
+    "beta": 0.624040360507687,
+    "beta_sd": 0.11631886948511695
+   },
+   "early_unscaled": 0.6960385719424677,
+   "found": 169.36666666666667,
+   "found_outside_lcc": 26.9,
+   "teleport_share": 0.003057603057603058
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.003,
+   "dw": 3.162278,
+   "early": {
+    "beta": 0.6358017083617323,
+    "beta_sd": 0.20198276037258936
+   },
+   "full": {
+    "beta": 0.6087084467690447,
+    "beta_sd": 0.16656110580910555
+   },
+   "early_unscaled": 0.6377355206926106,
+   "found": 132.66666666666666,
+   "found_outside_lcc": 33.53333333333333,
+   "teleport_share": 0.002989352989352989
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.003,
+   "dw": 10.0,
+   "early": {
+    "beta": 0.6057733436348014,
+    "beta_sd": 0.2920940920363613
+   },
+   "full": {
+    "beta": 0.6005084663242622,
+    "beta_sd": 0.17685572620267406
+   },
+   "early_unscaled": 0.5409266002978992,
+   "found": 74.48333333333333,
+   "found_outside_lcc": 26.2,
+   "teleport_share": 0.0031258531258531257
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.003,
+   "dw": 31.622777,
+   "early": {
+    "beta": 0.37667610901291243,
+    "beta_sd": 0.23672117189830466
+   },
+   "full": {
+    "beta": 0.4979802354621213,
+    "beta_sd": 0.20687678311989996
+   },
+   "early_unscaled": 0.3253955751452922,
+   "found": 31.683333333333334,
+   "found_outside_lcc": 14.533333333333333,
+   "teleport_share": 0.0031668031668031665
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.003,
+   "dw": 100.0,
+   "early": {
+    "beta": 0.24430047411107195,
+    "beta_sd": 0.19219016343861767
+   },
+   "full": {
+    "beta": 0.35776008469644716,
+    "beta_sd": 0.15625583699559875
+   },
+   "early_unscaled": 0.1536824516310771,
+   "found": 13.766666666666667,
+   "found_outside_lcc": 5.116666666666666,
+   "teleport_share": 0.0029484029484029483
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.003,
+   "dw": 316.227766,
+   "early": {
+    "beta": 0.20442941620510463,
+    "beta_sd": 0.18268880067201562
+   },
+   "full": {
+    "beta": 0.3524262264423189,
+    "beta_sd": 0.12625365463842353
+   },
+   "early_unscaled": 0.11157065067753502,
+   "found": 9.883333333333333,
+   "found_outside_lcc": 3.566666666666667,
+   "teleport_share": 0.0027709527709527714
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.003,
+   "dw": 1000.0,
+   "early": {
+    "beta": 0.21465271588056167,
+    "beta_sd": 0.19650374748687274
+   },
+   "full": {
+    "beta": 0.3694590559126056,
+    "beta_sd": 0.1409793781657128
+   },
+   "early_unscaled": 0.09888765367282085,
+   "found": 10.216666666666667,
+   "found_outside_lcc": 4.333333333333333,
+   "teleport_share": 0.003207753207753208
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.01,
+   "dw": 0.0,
+   "early": {
+    "beta": 0.7346323442481303,
+    "beta_sd": 0.17817938323173346
+   },
+   "full": {
+    "beta": 0.7154633172787309,
+    "beta_sd": 0.10686414463161761
+   },
+   "early_unscaled": 0.7254043848521161,
+   "found": 250.23333333333332,
+   "found_outside_lcc": 81.36666666666666,
+   "teleport_share": 0.00999180999180999
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.01,
+   "dw": 0.01,
+   "early": {
+    "beta": 0.712624990888783,
+    "beta_sd": 0.17675907570358912
+   },
+   "full": {
+    "beta": 0.6988161974490041,
+    "beta_sd": 0.10011646442886994
+   },
+   "early_unscaled": 0.7329828284357403,
+   "found": 251.66666666666666,
+   "found_outside_lcc": 80.66666666666667,
+   "teleport_share": 0.00971880971880972
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.01,
+   "dw": 0.031623,
+   "early": {
+    "beta": 0.7125555381076214,
+    "beta_sd": 0.1763714228245629
+   },
+   "full": {
+    "beta": 0.6981269980501363,
+    "beta_sd": 0.08182092176364318
+   },
+   "early_unscaled": 0.7358440849918989,
+   "found": 252.13333333333333,
+   "found_outside_lcc": 86.83333333333333,
+   "teleport_share": 0.010483210483210484
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.01,
+   "dw": 0.1,
+   "early": {
+    "beta": 0.7224242047458402,
+    "beta_sd": 0.1344277304491648
+   },
+   "full": {
+    "beta": 0.6971433579512847,
+    "beta_sd": 0.08239772271325502
+   },
+   "early_unscaled": 0.7523476502183605,
+   "found": 253.26666666666668,
+   "found_outside_lcc": 81.75,
+   "teleport_share": 0.010756210756210758
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.01,
+   "dw": 0.316228,
+   "early": {
+    "beta": 0.6987056807216987,
+    "beta_sd": 0.20987831659644157
+   },
+   "full": {
+    "beta": 0.6831699120716236,
+    "beta_sd": 0.08239584669936902
+   },
+   "early_unscaled": 0.7225645374449355,
+   "found": 236.0,
+   "found_outside_lcc": 81.53333333333333,
+   "teleport_share": 0.009636909636909637
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.01,
+   "dw": 1.0,
+   "early": {
+    "beta": 0.7249196976683762,
+    "beta_sd": 0.177089222481809
+   },
+   "full": {
+    "beta": 0.694105304839137,
+    "beta_sd": 0.10126860399562858
+   },
+   "early_unscaled": 0.7401899297347195,
+   "found": 227.61666666666667,
+   "found_outside_lcc": 82.65,
+   "teleport_share": 0.010169260169260168
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.01,
+   "dw": 3.162278,
+   "early": {
+    "beta": 0.6671933997926661,
+    "beta_sd": 0.19144164845142694
+   },
+   "full": {
+    "beta": 0.6971034315155944,
+    "beta_sd": 0.12554892229058395
+   },
+   "early_unscaled": 0.6396494371512077,
+   "found": 187.68333333333334,
+   "found_outside_lcc": 67.93333333333334,
+   "teleport_share": 0.009773409773409774
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.01,
+   "dw": 10.0,
+   "early": {
+    "beta": 0.6337816024410695,
+    "beta_sd": 0.2739237670261933
+   },
+   "full": {
+    "beta": 0.6807743980969884,
+    "beta_sd": 0.15924572373387713
+   },
+   "early_unscaled": 0.5863228519355212,
+   "found": 125.78333333333333,
+   "found_outside_lcc": 57.61666666666667,
+   "teleport_share": 0.009145509145509146
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.01,
+   "dw": 31.622777,
+   "early": {
+    "beta": 0.4837169219026014,
+    "beta_sd": 0.251690724374221
+   },
+   "full": {
+    "beta": 0.6245344657105412,
+    "beta_sd": 0.14052646674999292
+   },
+   "early_unscaled": 0.40789347889379657,
+   "found": 57.68333333333333,
+   "found_outside_lcc": 30.7,
+   "teleport_share": 0.00930930930930931
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.01,
+   "dw": 100.0,
+   "early": {
+    "beta": 0.45096675169792105,
+    "beta_sd": 0.2485841602457178
+   },
+   "full": {
+    "beta": 0.5987952752462793,
+    "beta_sd": 0.14813737110122166
+   },
+   "early_unscaled": 0.3671616408774079,
+   "found": 36.38333333333333,
+   "found_outside_lcc": 18.933333333333334,
+   "teleport_share": 0.010278460278460277
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.01,
+   "dw": 316.227766,
+   "early": {
+    "beta": 0.4792155841287315,
+    "beta_sd": 0.26741914863063343
+   },
+   "full": {
+    "beta": 0.5699355578858394,
+    "beta_sd": 0.1376073279239039
+   },
+   "early_unscaled": 0.36503081420839506,
+   "found": 27.616666666666667,
+   "found_outside_lcc": 13.4,
+   "teleport_share": 0.009773409773409774
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.01,
+   "dw": 1000.0,
+   "early": {
+    "beta": 0.42496583370556423,
+    "beta_sd": 0.23137429521423852
+   },
+   "full": {
+    "beta": 0.5729811374106802,
+    "beta_sd": 0.12063188424506469
+   },
+   "early_unscaled": 0.3164244613834229,
+   "found": 26.333333333333332,
+   "found_outside_lcc": 12.716666666666667,
+   "teleport_share": 0.009868959868959868
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.03,
+   "dw": 0.0,
+   "early": {
+    "beta": 0.7675808858967489,
+    "beta_sd": 0.11932541591591114
+   },
+   "full": {
+    "beta": 0.7702129376410115,
+    "beta_sd": 0.07720936379383275
+   },
+   "early_unscaled": 0.7736918225442323,
+   "found": 335.23333333333335,
+   "found_outside_lcc": 144.25,
+   "teleport_share": 0.029688779688779685
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.03,
+   "dw": 0.01,
+   "early": {
+    "beta": 0.8000833109837986,
+    "beta_sd": 0.12632804837212394
+   },
+   "full": {
+    "beta": 0.796200120823375,
+    "beta_sd": 0.07252282435665686
+   },
+   "early_unscaled": 0.7828013134796766,
+   "found": 342.05,
+   "found_outside_lcc": 151.66666666666666,
+   "teleport_share": 0.030712530712530713
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.03,
+   "dw": 0.031623,
+   "early": {
+    "beta": 0.798888685526294,
+    "beta_sd": 0.1063767666965318
+   },
+   "full": {
+    "beta": 0.7812112582224275,
+    "beta_sd": 0.0677309392244199
+   },
+   "early_unscaled": 0.7883922610538444,
+   "found": 341.8,
+   "found_outside_lcc": 150.55,
+   "teleport_share": 0.030562380562380555
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.03,
+   "dw": 0.1,
+   "early": {
+    "beta": 0.8002215423758643,
+    "beta_sd": 0.15456397951988196
+   },
+   "full": {
+    "beta": 0.8045508725539253,
+    "beta_sd": 0.07000568918168107
+   },
+   "early_unscaled": 0.760089718971177,
+   "found": 347.1666666666667,
+   "found_outside_lcc": 150.26666666666668,
+   "teleport_share": 0.031668031668031664
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.03,
+   "dw": 0.316228,
+   "early": {
+    "beta": 0.7703202515195702,
+    "beta_sd": 0.14418944314223545
+   },
+   "full": {
+    "beta": 0.784768127340232,
+    "beta_sd": 0.08285602117117727
+   },
+   "early_unscaled": 0.7524721381026217,
+   "found": 327.9,
+   "found_outside_lcc": 149.35,
+   "teleport_share": 0.030193830193830196
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.03,
+   "dw": 1.0,
+   "early": {
+    "beta": 0.7713374286046963,
+    "beta_sd": 0.1352811019493902
+   },
+   "full": {
+    "beta": 0.7890008259787251,
+    "beta_sd": 0.06517218024241686
+   },
+   "early_unscaled": 0.7516514466284588,
+   "found": 321.68333333333334,
+   "found_outside_lcc": 145.98333333333332,
+   "teleport_share": 0.030521430521430522
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.03,
+   "dw": 3.162278,
+   "early": {
+    "beta": 0.7969959251857545,
+    "beta_sd": 0.17096716703702428
+   },
+   "full": {
+    "beta": 0.7910392082679001,
+    "beta_sd": 0.09993418717241127
+   },
+   "early_unscaled": 0.7743317862939642,
+   "found": 280.93333333333334,
+   "found_outside_lcc": 126.15,
+   "teleport_share": 0.030289380289380285
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.03,
+   "dw": 10.0,
+   "early": {
+    "beta": 0.8031008020824022,
+    "beta_sd": 0.24137046330400436
+   },
+   "full": {
+    "beta": 0.8232797982578054,
+    "beta_sd": 0.14820175136759484
+   },
+   "early_unscaled": 0.7146750628519716,
+   "found": 207.76666666666668,
+   "found_outside_lcc": 104.73333333333333,
+   "teleport_share": 0.03060333060333061
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.03,
+   "dw": 31.622777,
+   "early": {
+    "beta": 0.7016712500200262,
+    "beta_sd": 0.2512667801013856
+   },
+   "full": {
+    "beta": 0.7927919670519034,
+    "beta_sd": 0.15060985942863483
+   },
+   "early_unscaled": 0.600534269163002,
+   "found": 122.21666666666667,
+   "found_outside_lcc": 63.46666666666667,
+   "teleport_share": 0.030507780507780503
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.03,
+   "dw": 100.0,
+   "early": {
+    "beta": 0.7080171534510044,
+    "beta_sd": 0.24701736293469467
+   },
+   "full": {
+    "beta": 0.782351304472714,
+    "beta_sd": 0.14381643647114548
+   },
+   "early_unscaled": 0.5801121026237734,
+   "found": 82.18333333333334,
+   "found_outside_lcc": 40.95,
+   "teleport_share": 0.029292929292929298
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.03,
+   "dw": 316.227766,
+   "early": {
+    "beta": 0.7117398736186318,
+    "beta_sd": 0.234469179513328
+   },
+   "full": {
+    "beta": 0.791949243900319,
+    "beta_sd": 0.14252755401098754
+   },
+   "early_unscaled": 0.567430256518334,
+   "found": 69.18333333333334,
+   "found_outside_lcc": 35.333333333333336,
+   "teleport_share": 0.028392028392028392
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.03,
+   "dw": 1000.0,
+   "early": {
+    "beta": 0.631089342653134,
+    "beta_sd": 0.21999925625591013
+   },
+   "full": {
+    "beta": 0.7530562625679141,
+    "beta_sd": 0.14067853384915108
+   },
+   "early_unscaled": 0.49104569622632316,
+   "found": 67.4,
+   "found_outside_lcc": 34.35,
+   "teleport_share": 0.029115479115479116
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.1,
+   "dw": 0.0,
+   "early": {
+    "beta": 0.9143462288050946,
+    "beta_sd": 0.09679196429174387
+   },
+   "full": {
+    "beta": 0.840711632607396,
+    "beta_sd": 0.06992536890804026
+   },
+   "early_unscaled": 0.9097829108348463,
+   "found": 436.75,
+   "found_outside_lcc": 216.73333333333332,
+   "teleport_share": 0.10005460005460005
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.1,
+   "dw": 0.01,
+   "early": {
+    "beta": 0.8928838407866068,
+    "beta_sd": 0.07602709150716234
+   },
+   "full": {
+    "beta": 0.8329257520704016,
+    "beta_sd": 0.04986760452429969
+   },
+   "early_unscaled": 0.8839698324313747,
+   "found": 436.3,
+   "found_outside_lcc": 221.18333333333334,
+   "teleport_share": 0.0990854490854491
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.1,
+   "dw": 0.031623,
+   "early": {
+    "beta": 0.8838457815707473,
+    "beta_sd": 0.0747357065240576
+   },
+   "full": {
+    "beta": 0.8292692643095918,
+    "beta_sd": 0.03874775987326956
+   },
+   "early_unscaled": 0.8871237023218009,
+   "found": 439.23333333333335,
+   "found_outside_lcc": 220.08333333333334,
+   "teleport_share": 0.10015015015015014
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.1,
+   "dw": 0.1,
+   "early": {
+    "beta": 0.8967680820630363,
+    "beta_sd": 0.10247130609970191
+   },
+   "full": {
+    "beta": 0.8384577293685871,
+    "beta_sd": 0.06207064946671772
+   },
+   "early_unscaled": 0.8881489723457189,
+   "found": 434.85,
+   "found_outside_lcc": 213.7,
+   "teleport_share": 0.0991809991809992
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.1,
+   "dw": 0.316228,
+   "early": {
+    "beta": 0.8899928841842144,
+    "beta_sd": 0.0895490362009894
+   },
+   "full": {
+    "beta": 0.8326243127541503,
+    "beta_sd": 0.04682543285257742
+   },
+   "early_unscaled": 0.8814680795140057,
+   "found": 432.1166666666667,
+   "found_outside_lcc": 216.56666666666666,
+   "teleport_share": 0.10167895167895168
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.1,
+   "dw": 1.0,
+   "early": {
+    "beta": 0.8898077959148845,
+    "beta_sd": 0.09953750594574305
+   },
+   "full": {
+    "beta": 0.8377958406416628,
+    "beta_sd": 0.06032101247279895
+   },
+   "early_unscaled": 0.8807949271574536,
+   "found": 420.45,
+   "found_outside_lcc": 210.66666666666666,
+   "teleport_share": 0.10085995085995085
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.1,
+   "dw": 3.162278,
+   "early": {
+    "beta": 0.8975815369404643,
+    "beta_sd": 0.11101051182660064
+   },
+   "full": {
+    "beta": 0.8392260361030561,
+    "beta_sd": 0.0764451337033286
+   },
+   "early_unscaled": 0.8922152354629135,
+   "found": 380.6666666666667,
+   "found_outside_lcc": 192.08333333333334,
+   "teleport_share": 0.10174720174720173
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.1,
+   "dw": 10.0,
+   "early": {
+    "beta": 0.8811956031855309,
+    "beta_sd": 0.14851052883916296
+   },
+   "full": {
+    "beta": 0.8392302724795595,
+    "beta_sd": 0.09703339280453291
+   },
+   "early_unscaled": 0.9031658272759484,
+   "found": 311.1,
+   "found_outside_lcc": 158.78333333333333,
+   "teleport_share": 0.09941304941304942
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.1,
+   "dw": 31.622777,
+   "early": {
+    "beta": 0.8663802616869271,
+    "beta_sd": 0.18889993221535373
+   },
+   "full": {
+    "beta": 0.8523285316757868,
+    "beta_sd": 0.12361106832050614
+   },
+   "early_unscaled": 0.7998160827815886,
+   "found": 237.51666666666668,
+   "found_outside_lcc": 121.83333333333333,
+   "teleport_share": 0.1
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.1,
+   "dw": 100.0,
+   "early": {
+    "beta": 0.8611220712453489,
+    "beta_sd": 0.20703073139049138
+   },
+   "full": {
+    "beta": 0.86115467126445,
+    "beta_sd": 0.1306857389280029
+   },
+   "early_unscaled": 0.8176645406197854,
+   "found": 201.76666666666668,
+   "found_outside_lcc": 103.33333333333333,
+   "teleport_share": 0.09957684957684958
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.1,
+   "dw": 316.227766,
+   "early": {
+    "beta": 0.9023426954172229,
+    "beta_sd": 0.23131702017200875
+   },
+   "full": {
+    "beta": 0.8887174628958228,
+    "beta_sd": 0.1369142297906946
+   },
+   "early_unscaled": 0.8246670895298777,
+   "found": 184.98333333333332,
+   "found_outside_lcc": 94.43333333333334,
+   "teleport_share": 0.09840294840294844
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.1,
+   "dw": 1000.0,
+   "early": {
+    "beta": 0.8628423196102725,
+    "beta_sd": 0.19512050257751562
+   },
+   "full": {
+    "beta": 0.8820450809381101,
+    "beta_sd": 0.1324739438986075
+   },
+   "early_unscaled": 0.7573085980183512,
+   "found": 181.78333333333333,
+   "found_outside_lcc": 94.03333333333333,
+   "teleport_share": 0.09922194922194921
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.3,
+   "dw": 0.0,
+   "early": {
+    "beta": 0.9198883757833781,
+    "beta_sd": 0.03624720686665913
+   },
+   "full": {
+    "beta": 0.8298587269744314,
+    "beta_sd": 0.021027338099401566
+   },
+   "early_unscaled": 0.9471377017863485,
+   "found": 489.6666666666667,
+   "found_outside_lcc": 251.85,
+   "teleport_share": 0.3005187005187005
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.3,
+   "dw": 0.01,
+   "early": {
+    "beta": 0.9167085171427471,
+    "beta_sd": 0.02933252339663447
+   },
+   "full": {
+    "beta": 0.82777282754567,
+    "beta_sd": 0.01974225573964394
+   },
+   "early_unscaled": 0.9457734947464832,
+   "found": 491.75,
+   "found_outside_lcc": 252.0,
+   "teleport_share": 0.304108654108654
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.3,
+   "dw": 0.031623,
+   "early": {
+    "beta": 0.9268717235418218,
+    "beta_sd": 0.03885643923255412
+   },
+   "full": {
+    "beta": 0.8301007207181522,
+    "beta_sd": 0.021995939104831313
+   },
+   "early_unscaled": 0.9542762372890586,
+   "found": 488.51666666666665,
+   "found_outside_lcc": 251.0,
+   "teleport_share": 0.2990444990444991
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.3,
+   "dw": 0.1,
+   "early": {
+    "beta": 0.9183723125931376,
+    "beta_sd": 0.036711562998658714
+   },
+   "full": {
+    "beta": 0.8274516326196666,
+    "beta_sd": 0.021545329418875728
+   },
+   "early_unscaled": 0.9503359082745333,
+   "found": 488.9166666666667,
+   "found_outside_lcc": 250.48333333333332,
+   "teleport_share": 0.3027573027573027
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.3,
+   "dw": 0.316228,
+   "early": {
+    "beta": 0.9254992352106045,
+    "beta_sd": 0.033738615796087154
+   },
+   "full": {
+    "beta": 0.8295528911154698,
+    "beta_sd": 0.02264519649857391
+   },
+   "early_unscaled": 0.9556968160414717,
+   "found": 487.43333333333334,
+   "found_outside_lcc": 249.28333333333333,
+   "teleport_share": 0.29871689871689866
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.3,
+   "dw": 1.0,
+   "early": {
+    "beta": 0.9271232738548408,
+    "beta_sd": 0.042272079422653236
+   },
+   "full": {
+    "beta": 0.8324852323273937,
+    "beta_sd": 0.029284256280872164
+   },
+   "early_unscaled": 0.958551098689409,
+   "found": 479.93333333333334,
+   "found_outside_lcc": 245.96666666666667,
+   "teleport_share": 0.29997269997269993
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.3,
+   "dw": 3.162278,
+   "early": {
+    "beta": 0.9139852751407246,
+    "beta_sd": 0.05528553764663748
+   },
+   "full": {
+    "beta": 0.8285790620755356,
+    "beta_sd": 0.03155103859278929
+   },
+   "early_unscaled": 0.9386359000862907,
+   "found": 458.8333333333333,
+   "found_outside_lcc": 235.48333333333332,
+   "teleport_share": 0.30596505596505597
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.3,
+   "dw": 10.0,
+   "early": {
+    "beta": 0.9179679688075169,
+    "beta_sd": 0.06194930697283997
+   },
+   "full": {
+    "beta": 0.8360124682683577,
+    "beta_sd": 0.03804640333637112
+   },
+   "early_unscaled": 0.9438658549507487,
+   "found": 419.81666666666666,
+   "found_outside_lcc": 216.25,
+   "teleport_share": 0.3021840021840022
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.3,
+   "dw": 31.622777,
+   "early": {
+    "beta": 0.9108927995021652,
+    "beta_sd": 0.0884517387317474
+   },
+   "full": {
+    "beta": 0.8464996091443142,
+    "beta_sd": 0.05132452319158269
+   },
+   "early_unscaled": 0.9207286018222366,
+   "found": 387.45,
+   "found_outside_lcc": 198.98333333333332,
+   "teleport_share": 0.2996996996996997
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.3,
+   "dw": 100.0,
+   "early": {
+    "beta": 0.9267419221749228,
+    "beta_sd": 0.10601299540805718
+   },
+   "full": {
+    "beta": 0.8688696835670263,
+    "beta_sd": 0.06061065497076534
+   },
+   "early_unscaled": 0.9324857819835904,
+   "found": 366.85,
+   "found_outside_lcc": 189.68333333333334,
+   "teleport_share": 0.3028938028938029
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.3,
+   "dw": 316.227766,
+   "early": {
+    "beta": 0.9227473745722217,
+    "beta_sd": 0.12051822418823371
+   },
+   "full": {
+    "beta": 0.8714194162203336,
+    "beta_sd": 0.06351592506329648
+   },
+   "early_unscaled": 0.9246996995863598,
+   "found": 360.5833333333333,
+   "found_outside_lcc": 185.8,
+   "teleport_share": 0.2994539994539994
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.3,
+   "dw": 1000.0,
+   "early": {
+    "beta": 0.9242038415930555,
+    "beta_sd": 0.10391600477909814
+   },
+   "full": {
+    "beta": 0.869200696159251,
+    "beta_sd": 0.05525130301690058
+   },
+   "early_unscaled": 0.931345263461054,
+   "found": 353.9166666666667,
+   "found_outside_lcc": 182.25,
+   "teleport_share": 0.3000819000819001
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.5,
+   "dw": 0.0,
+   "early": {
+    "beta": 0.9268130204342121,
+    "beta_sd": 0.02217237830427504
+   },
+   "full": {
+    "beta": 0.8248008158887609,
+    "beta_sd": 0.01249550702683718
+   },
+   "early_unscaled": 0.9583216144892744,
+   "found": 502.5,
+   "found_outside_lcc": 259.18333333333334,
+   "teleport_share": 0.49784329784329784
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.5,
+   "dw": 0.01,
+   "early": {
+    "beta": 0.9295005337547539,
+    "beta_sd": 0.022982582346862068
+   },
+   "full": {
+    "beta": 0.827735872760502,
+    "beta_sd": 0.013362145133331923
+   },
+   "early_unscaled": 0.958163237654672,
+   "found": 503.9,
+   "found_outside_lcc": 259.75,
+   "teleport_share": 0.4990990990990991
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.5,
+   "dw": 0.031623,
+   "early": {
+    "beta": 0.9279957963964611,
+    "beta_sd": 0.02662228843477798
+   },
+   "full": {
+    "beta": 0.8279534794585539,
+    "beta_sd": 0.01600868966195637
+   },
+   "early_unscaled": 0.9602547909457941,
+   "found": 503.9166666666667,
+   "found_outside_lcc": 260.35,
+   "teleport_share": 0.5003003003003004
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.5,
+   "dw": 0.1,
+   "early": {
+    "beta": 0.9257618507622966,
+    "beta_sd": 0.022772067723359615
+   },
+   "full": {
+    "beta": 0.8252764239521421,
+    "beta_sd": 0.013342897557086918
+   },
+   "early_unscaled": 0.9599016626052668,
+   "found": 501.3333333333333,
+   "found_outside_lcc": 257.93333333333334,
+   "teleport_share": 0.49877149877149873
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.5,
+   "dw": 0.316228,
+   "early": {
+    "beta": 0.9283881176664112,
+    "beta_sd": 0.023558193907608178
+   },
+   "full": {
+    "beta": 0.8236800807797335,
+    "beta_sd": 0.01377301869931663
+   },
+   "early_unscaled": 0.9561297855804728,
+   "found": 502.0833333333333,
+   "found_outside_lcc": 258.76666666666665,
+   "teleport_share": 0.5026481026481028
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.5,
+   "dw": 1.0,
+   "early": {
+    "beta": 0.9284076814992119,
+    "beta_sd": 0.03025940330725659
+   },
+   "full": {
+    "beta": 0.8265595761814845,
+    "beta_sd": 0.018022754102537262
+   },
+   "early_unscaled": 0.9569348814072101,
+   "found": 498.8333333333333,
+   "found_outside_lcc": 258.25,
+   "teleport_share": 0.5013513513513513
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.5,
+   "dw": 3.162278,
+   "early": {
+    "beta": 0.9240285076952547,
+    "beta_sd": 0.030111357485496097
+   },
+   "full": {
+    "beta": 0.8258527091593106,
+    "beta_sd": 0.019766992746438204
+   },
+   "early_unscaled": 0.9504774608363198,
+   "found": 485.53333333333336,
+   "found_outside_lcc": 250.45,
+   "teleport_share": 0.49934479934479936
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.5,
+   "dw": 10.0,
+   "early": {
+    "beta": 0.9240879973673487,
+    "beta_sd": 0.04513267146823895
+   },
+   "full": {
+    "beta": 0.8278304858386686,
+    "beta_sd": 0.026059859895452134
+   },
+   "early_unscaled": 0.9511774461027985,
+   "found": 468.9166666666667,
+   "found_outside_lcc": 242.46666666666667,
+   "teleport_share": 0.5028392028392028
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.5,
+   "dw": 31.622777,
+   "early": {
+    "beta": 0.9202030485293633,
+    "beta_sd": 0.05518468495862653
+   },
+   "full": {
+    "beta": 0.8330204188180707,
+    "beta_sd": 0.03205991484470642
+   },
+   "early_unscaled": 0.9428232469460147,
+   "found": 454.5,
+   "found_outside_lcc": 232.8,
+   "teleport_share": 0.5008463008463008
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.5,
+   "dw": 100.0,
+   "early": {
+    "beta": 0.9184521814523439,
+    "beta_sd": 0.06376824136719204
+   },
+   "full": {
+    "beta": 0.8377032730850592,
+    "beta_sd": 0.03883318708263828
+   },
+   "early_unscaled": 0.9376605123014369,
+   "found": 444.48333333333335,
+   "found_outside_lcc": 231.05,
+   "teleport_share": 0.4988670488670489
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.5,
+   "dw": 316.227766,
+   "early": {
+    "beta": 0.9333165669529463,
+    "beta_sd": 0.06052095036816523
+   },
+   "full": {
+    "beta": 0.8441977831398619,
+    "beta_sd": 0.032219494875786896
+   },
+   "early_unscaled": 0.9481770371238595,
+   "found": 439.68333333333334,
+   "found_outside_lcc": 226.2,
+   "teleport_share": 0.5003685503685503
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 0.5,
+   "dw": 1000.0,
+   "early": {
+    "beta": 0.9146722633978689,
+    "beta_sd": 0.049559574484717574
+   },
+   "full": {
+    "beta": 0.8351075813605877,
+    "beta_sd": 0.03241074478223611
+   },
+   "early_unscaled": 0.9384120832783739,
+   "found": 437.78333333333336,
+   "found_outside_lcc": 224.41666666666666,
+   "teleport_share": 0.49886704886704886
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 1.0,
+   "dw": 0.0,
+   "early": {
+    "beta": 0.9303249057366666,
+    "beta_sd": 0.01534065170447784
+   },
+   "full": {
+    "beta": 0.8236828821324071,
+    "beta_sd": 0.009673632958794169
+   },
+   "early_unscaled": 0.9664025561208638,
+   "found": 509.7,
+   "found_outside_lcc": 262.7,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 1.0,
+   "dw": 0.01,
+   "early": {
+    "beta": 0.928319792330144,
+    "beta_sd": 0.016615361909556366
+   },
+   "full": {
+    "beta": 0.8235567586423433,
+    "beta_sd": 0.009865992140924634
+   },
+   "early_unscaled": 0.9602420270790858,
+   "found": 511.3333333333333,
+   "found_outside_lcc": 264.1166666666667,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 1.0,
+   "dw": 0.031623,
+   "early": {
+    "beta": 0.927331407297019,
+    "beta_sd": 0.013774734831437948
+   },
+   "full": {
+    "beta": 0.8225375398584162,
+    "beta_sd": 0.008132664577931837
+   },
+   "early_unscaled": 0.9632742745490631,
+   "found": 510.1166666666667,
+   "found_outside_lcc": 262.0,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 1.0,
+   "dw": 0.1,
+   "early": {
+    "beta": 0.9293120849827241,
+    "beta_sd": 0.01668232473140729
+   },
+   "full": {
+    "beta": 0.8226080149486672,
+    "beta_sd": 0.00797182728109658
+   },
+   "early_unscaled": 0.9641956828275019,
+   "found": 511.21666666666664,
+   "found_outside_lcc": 263.96666666666664,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 1.0,
+   "dw": 0.316228,
+   "early": {
+    "beta": 0.9261395392694987,
+    "beta_sd": 0.017474588386404484
+   },
+   "full": {
+    "beta": 0.8212275435233107,
+    "beta_sd": 0.0106296643458177
+   },
+   "early_unscaled": 0.9612341552482117,
+   "found": 510.01666666666665,
+   "found_outside_lcc": 263.26666666666665,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 1.0,
+   "dw": 1.0,
+   "early": {
+    "beta": 0.9279249510247004,
+    "beta_sd": 0.013357745441425735
+   },
+   "full": {
+    "beta": 0.8230041621110389,
+    "beta_sd": 0.009628749865966787
+   },
+   "early_unscaled": 0.9642545371576354,
+   "found": 510.51666666666665,
+   "found_outside_lcc": 262.55,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 1.0,
+   "dw": 3.162278,
+   "early": {
+    "beta": 0.9272089873177923,
+    "beta_sd": 0.01618839750384564
+   },
+   "full": {
+    "beta": 0.8225892667220742,
+    "beta_sd": 0.008329231935816278
+   },
+   "early_unscaled": 0.9634381163339926,
+   "found": 510.6166666666667,
+   "found_outside_lcc": 263.03333333333336,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 1.0,
+   "dw": 10.0,
+   "early": {
+    "beta": 0.928941099013628,
+    "beta_sd": 0.01406195649119779
+   },
+   "full": {
+    "beta": 0.8220731291697646,
+    "beta_sd": 0.0075623995102563025
+   },
+   "early_unscaled": 0.9621153359970217,
+   "found": 510.18333333333334,
+   "found_outside_lcc": 262.65,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 1.0,
+   "dw": 31.622777,
+   "early": {
+    "beta": 0.9283253557933407,
+    "beta_sd": 0.014860635427416695
+   },
+   "full": {
+    "beta": 0.8207967356304463,
+    "beta_sd": 0.00755221852392005
+   },
+   "early_unscaled": 0.964025208590939,
+   "found": 510.21666666666664,
+   "found_outside_lcc": 264.05,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 1.0,
+   "dw": 100.0,
+   "early": {
+    "beta": 0.9239822623209267,
+    "beta_sd": 0.01578139449600531
+   },
+   "full": {
+    "beta": 0.8209040607672377,
+    "beta_sd": 0.008003967948980742
+   },
+   "early_unscaled": 0.9592105594150783,
+   "found": 511.5,
+   "found_outside_lcc": 263.43333333333334,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 1.0,
+   "dw": 316.227766,
+   "early": {
+    "beta": 0.9305395608373365,
+    "beta_sd": 0.01582724233091313
+   },
+   "full": {
+    "beta": 0.8233455521902795,
+    "beta_sd": 0.009001809434918826
+   },
+   "early_unscaled": 0.9634338115983073,
+   "found": 511.8,
+   "found_outside_lcc": 263.3,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "cooccurrence",
+   "p": 1.0,
+   "dw": 1000.0,
+   "early": {
+    "beta": 0.9252371350524532,
+    "beta_sd": 0.016337776753927658
+   },
+   "full": {
+    "beta": 0.8205544301835147,
+    "beta_sd": 0.008175470376801323
+   },
+   "early_unscaled": 0.965057406403048,
+   "found": 508.81666666666666,
+   "found_outside_lcc": 262.6166666666667,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "claim",
+   "p": 0.0,
+   "dw": 0.0,
+   "early": {
+    "beta": 0.3647097199150241,
+    "beta_sd": 0.060402378287679394
+   },
+   "full": {
+    "beta": 0.22345582230809113,
+    "beta_sd": 0.037324822564525
+   },
+   "early_unscaled": 0.46668470225875014,
+   "found": 21.0,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "claim",
+   "p": 0.0,
+   "dw": 0.01,
+   "early": {
+    "beta": 0.3607717634542225,
+    "beta_sd": 0.08445049996643511
+   },
+   "full": {
+    "beta": 0.21987689617508313,
+    "beta_sd": 0.0468564863316542
+   },
+   "early_unscaled": 0.47664716896500253,
+   "found": 21.0,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "claim",
+   "p": 0.0,
+   "dw": 0.031623,
+   "early": {
+    "beta": 0.36570614828176123,
+    "beta_sd": 0.06732145290384318
+   },
+   "full": {
+    "beta": 0.2276074221236661,
+    "beta_sd": 0.03760793311864874
+   },
+   "early_unscaled": 0.46415688842083824,
+   "found": 21.0,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "claim",
+   "p": 0.0,
+   "dw": 0.1,
+   "early": {
+    "beta": 0.35912748782083315,
+    "beta_sd": 0.07979841901257363
+   },
+   "full": {
+    "beta": 0.23012741560812985,
+    "beta_sd": 0.04707337126982908
+   },
+   "early_unscaled": 0.456133154907019,
+   "found": 20.95,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "claim",
+   "p": 0.0,
+   "dw": 0.316228,
+   "early": {
+    "beta": 0.36905414756844945,
+    "beta_sd": 0.11494576004476459
+   },
+   "full": {
+    "beta": 0.2632424927180538,
+    "beta_sd": 0.06996332993248777
+   },
+   "early_unscaled": 0.4442834313156694,
+   "found": 20.533333333333335,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "claim",
+   "p": 0.0,
+   "dw": 1.0,
+   "early": {
+    "beta": 0.2684560571429351,
+    "beta_sd": 0.11825895864109388
+   },
+   "full": {
+    "beta": 0.21502338014357944,
+    "beta_sd": 0.06688450031127763
+   },
+   "early_unscaled": 0.3589578253447795,
+   "found": 16.566666666666666,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "claim",
+   "p": 0.0,
+   "dw": 3.162278,
+   "early": {
+    "beta": 0.23187906437750347,
+    "beta_sd": 0.12745002977013817
+   },
+   "full": {
+    "beta": 0.2022951661242226,
+    "beta_sd": 0.10088643532766647
+   },
+   "early_unscaled": 0.24559613685122808,
+   "found": 10.566666666666666,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "claim",
+   "p": 0.0,
+   "dw": 10.0,
+   "early": {
+    "beta": 0.11708208914427444,
+    "beta_sd": 0.12207858382950294
+   },
+   "full": {
+    "beta": 0.12499511025432011,
+    "beta_sd": 0.10372063076409926
+   },
+   "early_unscaled": 0.09466122755266963,
+   "found": 4.783333333333333,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "claim",
+   "p": 0.0,
+   "dw": 31.622777,
+   "early": {
+    "beta": 0.05633516274347417,
+    "beta_sd": 0.07309979133441953
+   },
+   "full": {
+    "beta": 0.05244710855290065,
+    "beta_sd": 0.06124790023532818
+   },
+   "early_unscaled": 0.05439527358871441,
+   "found": 3.0166666666666666,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "claim",
+   "p": 0.0,
+   "dw": 100.0,
+   "early": {
+    "beta": 0.0185849183993908,
+    "beta_sd": 0.05183322514010136
+   },
+   "full": {
+    "beta": 0.019474940682858943,
+    "beta_sd": 0.04158268312107574
+   },
+   "early_unscaled": 0.017605358526658264,
+   "found": 2.283333333333333,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "claim",
+   "p": 0.0,
+   "dw": 316.227766,
+   "early": {
+    "beta": 0.007076924846308431,
+    "beta_sd": 0.03272948068590069
+   },
+   "full": {
+    "beta": 0.004771993074070643,
+    "beta_sd": 0.022249825971242483
+   },
+   "early_unscaled": 0.005698112434509585,
+   "found": 2.1166666666666667,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "claim",
+   "p": 0.0,
+   "dw": 1000.0,
+   "early": {
+    "beta": 3.2170514215713003e-17,
+    "beta_sd": 6.162975822039155e-33
+   },
+   "full": {
+    "beta": 0.0018786864778275341,
+    "beta_sd": 0.011750791128779456
+   },
+   "early_unscaled": 0.0,
+   "found": 2.0166666666666666,
+   "found_outside_lcc": 0.0,
+   "teleport_share": 0.0
+  },
+  {
+   "substrate": "claim",
+   "p": 0.001,
+   "dw": 0.0,
+   "early": {
+    "beta": 0.3537683218143964,
+    "beta_sd": 0.09557925936386938
+   },
+   "full": {
+    "beta": 0.22443079549171668,
+    "beta_sd": 0.060181740656925595
+   },
+   "early_unscaled": 0.4857016199202669,
+   "found": 22.833333333333332,
+   "found_outside_lcc": 2.65,
+   "teleport_share": 0.0008326508326508327
+  },
+  {
+   "substrate": "claim",
+   "p": 0.001,
+   "dw": 0.01,
+   "early": {
+    "beta": 0.3634601176055649,
+    "beta_sd": 0.08553275923659659
+   },
+   "full": {
+    "beta": 0.23727817869563278,
+    "beta_sd": 0.056158425235359244
+   },
+   "early_unscaled": 0.4649437874774135,
+   "found": 23.3,
+   "found_outside_lcc": 2.8833333333333333,
+   "teleport_share": 0.0008736008736008737
+  },
+  {
+   "substrate": "claim",
+   "p": 0.001,
+   "dw": 0.031623,
+   "early": {
+    "beta": 0.35147352208958405,
+    "beta_sd": 0.09352078169348556
+   },
+   "full": {
+    "beta": 0.2280284178231291,
+    "beta_sd": 0.05677124836256921
+   },
+   "early_unscaled": 0.4695822551145204,
+   "found": 22.783333333333335,
+   "found_outside_lcc": 3.4833333333333334,
+   "teleport_share": 0.0010374010374010374
+  },
+  {
+   "substrate": "claim",
+   "p": 0.001,
+   "dw": 0.1,
+   "early": {
+    "beta": 0.35230486941159866,
+    "beta_sd": 0.09984462964746987
+   },
+   "full": {
+    "beta": 0.2447093611284893,
+    "beta_sd": 0.06636221851696354
+   },
+   "early_unscaled": 0.456621844942682,
+   "found": 22.383333333333333,
+   "found_outside_lcc": 2.9833333333333334,
+   "teleport_share": 0.0008736008736008737
+  },
+  {
+   "substrate": "claim",
+   "p": 0.001,
+   "dw": 0.316228,
+   "early": {
+    "beta": 0.33736428981908695,
+    "beta_sd": 0.09568330844752415
+   },
+   "full": {
+    "beta": 0.254392454818474,
+    "beta_sd": 0.06029050744020834
+   },
+   "early_unscaled": 0.39470331420539023,
+   "found": 21.766666666666666,
+   "found_outside_lcc": 2.35,
+   "teleport_share": 0.0008053508053508054
+  },
+  {
+   "substrate": "claim",
+   "p": 0.001,
+   "dw": 1.0,
+   "early": {
+    "beta": 0.2991624144216413,
+    "beta_sd": 0.13778457610618625
+   },
+   "full": {
+    "beta": 0.24721981929523193,
+    "beta_sd": 0.08905245749881073
+   },
+   "early_unscaled": 0.3578322763182046,
+   "found": 17.983333333333334,
+   "found_outside_lcc": 3.0166666666666666,
+   "teleport_share": 0.0009828009828009828
+  },
+  {
+   "substrate": "claim",
+   "p": 0.001,
+   "dw": 3.162278,
+   "early": {
+    "beta": 0.22130561153198247,
+    "beta_sd": 0.14592309699092856
+   },
+   "full": {
+    "beta": 0.22053684627979242,
+    "beta_sd": 0.09658643208470957
+   },
+   "early_unscaled": 0.2453987839611086,
+   "found": 12.616666666666667,
+   "found_outside_lcc": 3.3333333333333335,
+   "teleport_share": 0.001187551187551188
+  },
+  {
+   "substrate": "claim",
+   "p": 0.001,
+   "dw": 10.0,
+   "early": {
+    "beta": 0.16933084500158205,
+    "beta_sd": 0.1255344688953085
+   },
+   "full": {
+    "beta": 0.18403793317818037,
+    "beta_sd": 0.10515579581545657
+   },
+   "early_unscaled": 0.1525737966907859,
+   "found": 7.583333333333333,
+   "found_outside_lcc": 2.316666666666667,
+   "teleport_share": 0.0009282009282009282
+  },
+  {
+   "substrate": "claim",
+   "p": 0.001,
+   "dw": 31.622777,
+   "early": {
+    "beta": 0.11579405984001698,
+    "beta_sd": 0.14367372692117988
+   },
+   "full": {
+    "beta": 0.1825174923749233,
+    "beta_sd": 0.12551311255412814
+   },
+   "early_unscaled": 0.08083731431613769,
+   "found": 5.3,
+   "found_outside_lcc": 2.283333333333333,
+   "teleport_share": 0.0009418509418509419
+  },
+  {
+   "substrate": "claim",
+   "p": 0.001,
+   "dw": 100.0,
+   "early": {
+    "beta": 0.06917012064326379,
+    "beta_sd": 0.1013037473274905
+   },
+   "full": {
+    "beta": 0.1731984463798065,
+    "beta_sd": 0.12478306340588878
+   },
+   "early_unscaled": 0.041702483654994404,
+   "found": 4.983333333333333,
+   "found_outside_lcc": 2.6,
+   "teleport_share": 0.0010783510783510786
+  },
+  {
+   "substrate": "claim",
+   "p": 0.001,
+   "dw": 316.227766,
+   "early": {
+    "beta": 0.10271310364108623,
+    "beta_sd": 0.15339529797835116
+   },
+   "full": {
+    "beta": 0.1854385660868585,
+    "beta_sd": 0.13571542427218622
+   },
+   "early_unscaled": 0.06398962633564632,
+   "found": 4.9,
+   "found_outside_lcc": 2.7333333333333334,
+   "teleport_share": 0.001173901173901174
+  },
+  {
+   "substrate": "claim",
+   "p": 0.001,
+   "dw": 1000.0,
+   "early": {
+    "beta": 0.056683416106122556,
+    "beta_sd": 0.10472752667853645
+   },
+   "full": {
+    "beta": 0.15707024446098058,
+    "beta_sd": 0.12725266665564383
+   },
+   "early_unscaled": 0.016321132593697586,
+   "found": 4.216666666666667,
+   "found_outside_lcc": 2.1,
+   "teleport_share": 0.0009009009009009009
+  },
+  {
+   "substrate": "claim",
+   "p": 0.003,
+   "dw": 0.0,
+   "early": {
+    "beta": 0.36349985459265344,
+    "beta_sd": 0.11956220180963008
+   },
+   "full": {
+    "beta": 0.28213862904219633,
+    "beta_sd": 0.07251998135333221
+   },
+   "early_unscaled": 0.4773353432638383,
+   "found": 28.4,
+   "found_outside_lcc": 10.05,
+   "teleport_share": 0.003125853125853126
+  },
+  {
+   "substrate": "claim",
+   "p": 0.003,
+   "dw": 0.01,
+   "early": {
+    "beta": 0.34504260786335145,
+    "beta_sd": 0.12465454760317402
+   },
+   "full": {
+    "beta": 0.2658815747576595,
+    "beta_sd": 0.07131305493102921
+   },
+   "early_unscaled": 0.451072696855333,
+   "found": 27.95,
+   "found_outside_lcc": 9.7,
+   "teleport_share": 0.003098553098553099
+  },
+  {
+   "substrate": "claim",
+   "p": 0.003,
+   "dw": 0.031623,
+   "early": {
+    "beta": 0.3270111671551863,
+    "beta_sd": 0.10350656105753975
+   },
+   "full": {
+    "beta": 0.25757190929270546,
+    "beta_sd": 0.06525864749636803
+   },
+   "early_unscaled": 0.4428241815461458,
+   "found": 27.466666666666665,
+   "found_outside_lcc": 8.766666666666667,
+   "teleport_share": 0.0028938028938028946
+  },
+  {
+   "substrate": "claim",
+   "p": 0.003,
+   "dw": 0.1,
+   "early": {
+    "beta": 0.34364498865582976,
+    "beta_sd": 0.131553845691625
+   },
+   "full": {
+    "beta": 0.26850051950812376,
+    "beta_sd": 0.08028157261353415
+   },
+   "early_unscaled": 0.44463016194492344,
+   "found": 25.733333333333334,
+   "found_outside_lcc": 8.0,
+   "teleport_share": 0.0027300027300027297
+  },
+  {
+   "substrate": "claim",
+   "p": 0.003,
+   "dw": 0.316228,
+   "early": {
+    "beta": 0.3314771118609214,
+    "beta_sd": 0.10424253222356074
+   },
+   "full": {
+    "beta": 0.2813659252287905,
+    "beta_sd": 0.06427011651011985
+   },
+   "early_unscaled": 0.42256850265781537,
+   "found": 25.816666666666666,
+   "found_outside_lcc": 8.483333333333333,
+   "teleport_share": 0.002866502866502867
+  },
+  {
+   "substrate": "claim",
+   "p": 0.003,
+   "dw": 1.0,
+   "early": {
+    "beta": 0.29722895218064443,
+    "beta_sd": 0.1441555574342145
+   },
+   "full": {
+    "beta": 0.25645132209500926,
+    "beta_sd": 0.08581387644142804
+   },
+   "early_unscaled": 0.35608939047433397,
+   "found": 20.433333333333334,
+   "found_outside_lcc": 7.716666666666667,
+   "teleport_share": 0.0027573027573027575
+  },
+  {
+   "substrate": "claim",
+   "p": 0.003,
+   "dw": 3.162278,
+   "early": {
+    "beta": 0.2285073551154297,
+    "beta_sd": 0.13825023951291796
+   },
+   "full": {
+    "beta": 0.25472587482926007,
+    "beta_sd": 0.1010467026027399
+   },
+   "early_unscaled": 0.2798304898473439,
+   "found": 16.283333333333335,
+   "found_outside_lcc": 7.616666666666666,
+   "teleport_share": 0.0029074529074529076
+  },
+  {
+   "substrate": "claim",
+   "p": 0.003,
+   "dw": 10.0,
+   "early": {
+    "beta": 0.21174304157629614,
+    "beta_sd": 0.16911184132960996
+   },
+   "full": {
+    "beta": 0.2808877828702224,
+    "beta_sd": 0.1295036896818255
+   },
+   "early_unscaled": 0.15293733335939885,
+   "found": 11.616666666666667,
+   "found_outside_lcc": 6.85,
+   "teleport_share": 0.002730002730002731
+  },
+  {
+   "substrate": "claim",
+   "p": 0.003,
+   "dw": 31.622777,
+   "early": {
+    "beta": 0.20211026419408068,
+    "beta_sd": 0.18874903259382755
+   },
+   "full": {
+    "beta": 0.3300262302755974,
+    "beta_sd": 0.12714142512978602
+   },
+   "early_unscaled": 0.14432003737168234,
+   "found": 10.45,
+   "found_outside_lcc": 7.583333333333333,
+   "teleport_share": 0.003166803166803167
+  },
+  {
+   "substrate": "claim",
+   "p": 0.003,
+   "dw": 100.0,
+   "early": {
+    "beta": 0.21241501468286966,
+    "beta_sd": 0.17327436195094661
+   },
+   "full": {
+    "beta": 0.33379897962937266,
+    "beta_sd": 0.12826180513101612
+   },
+   "early_unscaled": 0.14524137063256085,
+   "found": 9.583333333333334,
+   "found_outside_lcc": 7.016666666666667,
+   "teleport_share": 0.003003003003003003
+  },
+  {
+   "substrate": "claim",
+   "p": 0.003,
+   "dw": 316.227766,
+   "early": {
+    "beta": 0.18669899714697158,
+    "beta_sd": 0.1708462451353
+   },
+   "full": {
+    "beta": 0.3596840082485208,
+    "beta_sd": 0.1576178565430079
+   },
+   "early_unscaled": 0.09351328420212539,
+   "found": 9.85,
+   "found_outside_lcc": 7.316666666666666,
+   "teleport_share": 0.0032077532077532073
+  },
+  {
+   "substrate": "claim",
+   "p": 0.003,
+   "dw": 1000.0,
+   "early": {
+    "beta": 0.2570645953414459,
+    "beta_sd": 0.21139511975215053
+   },
+   "full": {
+    "beta": 0.3460954128138133,
+    "beta_sd": 0.14616617272329432
+   },
+   "early_unscaled": 0.18655854815836215,
+   "found": 8.8,
+   "found_outside_lcc": 6.566666666666666,
+   "teleport_share": 0.0028255528255528256
+  },
+  {
+   "substrate": "claim",
+   "p": 0.01,
+   "dw": 0.0,
+   "early": {
+    "beta": 0.3373706154394766,
+    "beta_sd": 0.11930006875639483
+   },
+   "full": {
+    "beta": 0.37978636095867185,
+    "beta_sd": 0.08039487189509097
+   },
+   "early_unscaled": 0.4160313356988374,
+   "found": 46.766666666666666,
+   "found_outside_lcc": 31.683333333333334,
+   "teleport_share": 0.010469560469560466
+  },
+  {
+   "substrate": "claim",
+   "p": 0.01,
+   "dw": 0.01,
+   "early": {
+    "beta": 0.35345365893200237,
+    "beta_sd": 0.10975148905450237
+   },
+   "full": {
+    "beta": 0.37403509300572046,
+    "beta_sd": 0.0770069230665379
+   },
+   "early_unscaled": 0.4583263932238004,
+   "found": 45.766666666666666,
+   "found_outside_lcc": 29.083333333333332,
+   "teleport_share": 0.009595959595959597
+  },
+  {
+   "substrate": "claim",
+   "p": 0.01,
+   "dw": 0.031623,
+   "early": {
+    "beta": 0.3778173239311598,
+    "beta_sd": 0.12208332882175248
+   },
+   "full": {
+    "beta": 0.39021381145564693,
+    "beta_sd": 0.07973798807884062
+   },
+   "early_unscaled": 0.45077349944182754,
+   "found": 45.233333333333334,
+   "found_outside_lcc": 29.933333333333334,
+   "teleport_share": 0.00990990990990991
+  },
+  {
+   "substrate": "claim",
+   "p": 0.01,
+   "dw": 0.1,
+   "early": {
+    "beta": 0.3452403095078187,
+    "beta_sd": 0.14529101957060925
+   },
+   "full": {
+    "beta": 0.3719700087690953,
+    "beta_sd": 0.08994769613558869
+   },
+   "early_unscaled": 0.4120407380289028,
+   "found": 43.36666666666667,
+   "found_outside_lcc": 29.233333333333334,
+   "teleport_share": 0.009732459732459732
+  },
+  {
+   "substrate": "claim",
+   "p": 0.01,
+   "dw": 0.316228,
+   "early": {
+    "beta": 0.3435921433950308,
+    "beta_sd": 0.13387484136505132
+   },
+   "full": {
+    "beta": 0.3947687991847465,
+    "beta_sd": 0.09306294878839445
+   },
+   "early_unscaled": 0.41985933390352403,
+   "found": 43.983333333333334,
+   "found_outside_lcc": 29.383333333333333,
+   "teleport_share": 0.009868959868959868
+  },
+  {
+   "substrate": "claim",
+   "p": 0.01,
+   "dw": 1.0,
+   "early": {
+    "beta": 0.3502381771870018,
+    "beta_sd": 0.14764847087581315
+   },
+   "full": {
+    "beta": 0.41300931996664425,
+    "beta_sd": 0.08698830345309208
+   },
+   "early_unscaled": 0.38021875913156256,
+   "found": 39.61666666666667,
+   "found_outside_lcc": 28.566666666666666,
+   "teleport_share": 0.010305760305760305
+  },
+  {
+   "substrate": "claim",
+   "p": 0.01,
+   "dw": 3.162278,
+   "early": {
+    "beta": 0.3294998508682619,
+    "beta_sd": 0.15101485648175214
+   },
+   "full": {
+    "beta": 0.4409661122945989,
+    "beta_sd": 0.1037295954450095
+   },
+   "early_unscaled": 0.31680746740606497,
+   "found": 33.68333333333333,
+   "found_outside_lcc": 26.25,
+   "teleport_share": 0.009923559923559923
+  },
+  {
+   "substrate": "claim",
+   "p": 0.01,
+   "dw": 10.0,
+   "early": {
+    "beta": 0.3528421552537449,
+    "beta_sd": 0.17260778281129954
+   },
+   "full": {
+    "beta": 0.48378959240226316,
+    "beta_sd": 0.10786669372113684
+   },
+   "early_unscaled": 0.3057102838552127,
+   "found": 28.383333333333333,
+   "found_outside_lcc": 23.583333333333332,
+   "teleport_share": 0.009787059787059788
+  },
+  {
+   "substrate": "claim",
+   "p": 0.01,
+   "dw": 31.622777,
+   "early": {
+    "beta": 0.42514048974594504,
+    "beta_sd": 0.19613310018249167
+   },
+   "full": {
+    "beta": 0.5600888378127722,
+    "beta_sd": 0.1271359035054761
+   },
+   "early_unscaled": 0.29724185546421555,
+   "found": 28.133333333333333,
+   "found_outside_lcc": 24.716666666666665,
+   "teleport_share": 0.010455910455910456
+  },
+  {
+   "substrate": "claim",
+   "p": 0.01,
+   "dw": 100.0,
+   "early": {
+    "beta": 0.40874166519797617,
+    "beta_sd": 0.23436066554379256
+   },
+   "full": {
+    "beta": 0.5784933225936844,
+    "beta_sd": 0.1221413210805934
+   },
+   "early_unscaled": 0.2737832262466649,
+   "found": 25.85,
+   "found_outside_lcc": 22.783333333333335,
+   "teleport_share": 0.009855309855309856
+  },
+  {
+   "substrate": "claim",
+   "p": 0.01,
+   "dw": 316.227766,
+   "early": {
+    "beta": 0.41364845372422615,
+    "beta_sd": 0.23518506583472015
+   },
+   "full": {
+    "beta": 0.5806545589279349,
+    "beta_sd": 0.14333392040386284
+   },
+   "early_unscaled": 0.25690705755850607,
+   "found": 24.516666666666666,
+   "found_outside_lcc": 21.9,
+   "teleport_share": 0.00958230958230958
+  },
+  {
+   "substrate": "claim",
+   "p": 0.01,
+   "dw": 1000.0,
+   "early": {
+    "beta": 0.40869325463081574,
+    "beta_sd": 0.2254254883361871
+   },
+   "full": {
+    "beta": 0.5911849163964024,
+    "beta_sd": 0.11605158534102326
+   },
+   "early_unscaled": 0.2988522133522577,
+   "found": 25.583333333333332,
+   "found_outside_lcc": 22.7,
+   "teleport_share": 0.009937209937209935
+  },
+  {
+   "substrate": "claim",
+   "p": 0.03,
+   "dw": 0.0,
+   "early": {
+    "beta": 0.482025338623297,
+    "beta_sd": 0.14723554066100744
+   },
+   "full": {
+    "beta": 0.5865137316469725,
+    "beta_sd": 0.09427981542452804
+   },
+   "early_unscaled": 0.5015948640340663,
+   "found": 97.35,
+   "found_outside_lcc": 83.21666666666667,
+   "teleport_share": 0.030562380562380566
+  },
+  {
+   "substrate": "claim",
+   "p": 0.03,
+   "dw": 0.01,
+   "early": {
+    "beta": 0.4771047876835343,
+    "beta_sd": 0.12238718750385232
+   },
+   "full": {
+    "beta": 0.5779818394530047,
+    "beta_sd": 0.06879255012528708
+   },
+   "early_unscaled": 0.46754968866387764,
+   "found": 94.35,
+   "found_outside_lcc": 80.66666666666667,
+   "teleport_share": 0.02899262899262899
+  },
+  {
+   "substrate": "claim",
+   "p": 0.03,
+   "dw": 0.031623,
+   "early": {
+    "beta": 0.4807085479738933,
+    "beta_sd": 0.14301028835948604
+   },
+   "full": {
+    "beta": 0.5993798638351687,
+    "beta_sd": 0.10128168108582251
+   },
+   "early_unscaled": 0.47140208033678416,
+   "found": 97.7,
+   "found_outside_lcc": 83.13333333333334,
+   "teleport_share": 0.030930930930930932
+  },
+  {
+   "substrate": "claim",
+   "p": 0.03,
+   "dw": 0.1,
+   "early": {
+    "beta": 0.5048712679228549,
+    "beta_sd": 0.17116672990559895
+   },
+   "full": {
+    "beta": 0.6093934748339954,
+    "beta_sd": 0.10335410096167685
+   },
+   "early_unscaled": 0.47915948984168116,
+   "found": 96.23333333333333,
+   "found_outside_lcc": 82.41666666666667,
+   "teleport_share": 0.030412230412230408
+  },
+  {
+   "substrate": "claim",
+   "p": 0.03,
+   "dw": 0.316228,
+   "early": {
+    "beta": 0.49357893694667976,
+    "beta_sd": 0.15301462769690788
+   },
+   "full": {
+    "beta": 0.5942639487070284,
+    "beta_sd": 0.0865818328585664
+   },
+   "early_unscaled": 0.4415506473826466,
+   "found": 90.8,
+   "found_outside_lcc": 78.46666666666667,
+   "teleport_share": 0.029675129675129676
+  },
+  {
+   "substrate": "claim",
+   "p": 0.03,
+   "dw": 1.0,
+   "early": {
+    "beta": 0.5051899269366062,
+    "beta_sd": 0.1384030437310472
+   },
+   "full": {
+    "beta": 0.6173951000176151,
+    "beta_sd": 0.06730427059754099
+   },
+   "early_unscaled": 0.43997287283769204,
+   "found": 85.56666666666666,
+   "found_outside_lcc": 75.13333333333334,
+   "teleport_share": 0.0291973791973792
+  },
+  {
+   "substrate": "claim",
+   "p": 0.03,
+   "dw": 3.162278,
+   "early": {
+    "beta": 0.5308635713688379,
+    "beta_sd": 0.1587240977754811
+   },
+   "full": {
+    "beta": 0.664683493375539,
+    "beta_sd": 0.11247754908028904
+   },
+   "early_unscaled": 0.4567697739405429,
+   "found": 80.21666666666667,
+   "found_outside_lcc": 72.56666666666666,
+   "teleport_share": 0.03041223041223041
+  },
+  {
+   "substrate": "claim",
+   "p": 0.03,
+   "dw": 10.0,
+   "early": {
+    "beta": 0.6608755960398747,
+    "beta_sd": 0.19943586396383464
+   },
+   "full": {
+    "beta": 0.7426048170608742,
+    "beta_sd": 0.12709839265816245
+   },
+   "early_unscaled": 0.5410375253899017,
+   "found": 72.18333333333334,
+   "found_outside_lcc": 66.76666666666667,
+   "teleport_share": 0.02959322959322959
+  },
+  {
+   "substrate": "claim",
+   "p": 0.03,
+   "dw": 31.622777,
+   "early": {
+    "beta": 0.6622827477797613,
+    "beta_sd": 0.2108984802444934
+   },
+   "full": {
+    "beta": 0.7751223706456593,
+    "beta_sd": 0.11272471247704816
+   },
+   "early_unscaled": 0.5202132012858032,
+   "found": 72.31666666666666,
+   "found_outside_lcc": 67.16666666666667,
+   "teleport_share": 0.031176631176631175
+  },
+  {
+   "substrate": "claim",
+   "p": 0.03,
+   "dw": 100.0,
+   "early": {
+    "beta": 0.6427909554091418,
+    "beta_sd": 0.20123556445517599
+   },
+   "full": {
+    "beta": 0.7586461699765042,
+    "beta_sd": 0.11717779506089203
+   },
+   "early_unscaled": 0.5067428297393373,
+   "found": 70.21666666666667,
+   "found_outside_lcc": 66.76666666666667,
+   "teleport_share": 0.030330330330330328
+  },
+  {
+   "substrate": "claim",
+   "p": 0.03,
+   "dw": 316.227766,
+   "early": {
+    "beta": 0.6469580617447069,
+    "beta_sd": 0.1912753920456385
+   },
+   "full": {
+    "beta": 0.7657774377124121,
+    "beta_sd": 0.1300092473584206
+   },
+   "early_unscaled": 0.5244718266077721,
+   "found": 69.6,
+   "found_outside_lcc": 65.63333333333334,
+   "teleport_share": 0.03031668031668032
+  },
+  {
+   "substrate": "claim",
+   "p": 0.03,
+   "dw": 1000.0,
+   "early": {
+    "beta": 0.668821847233021,
+    "beta_sd": 0.19000052956109478
+   },
+   "full": {
+    "beta": 0.7846106034875681,
+    "beta_sd": 0.13152229331305929
+   },
+   "early_unscaled": 0.5310053823266128,
+   "found": 70.76666666666667,
+   "found_outside_lcc": 66.46666666666667,
+   "teleport_share": 0.03041223041223041
+  },
+  {
+   "substrate": "claim",
+   "p": 0.1,
+   "dw": 0.0,
+   "early": {
+    "beta": 0.7813639074885359,
+    "beta_sd": 0.12471995476810009
+   },
+   "full": {
+    "beta": 0.8129669961536155,
+    "beta_sd": 0.07774981535033312
+   },
+   "early_unscaled": 0.7328411347619816,
+   "found": 224.3,
+   "found_outside_lcc": 211.08333333333334,
+   "teleport_share": 0.10151515151515152
+  },
+  {
+   "substrate": "claim",
+   "p": 0.1,
+   "dw": 0.01,
+   "early": {
+    "beta": 0.7662494511069979,
+    "beta_sd": 0.1265008732216697
+   },
+   "full": {
+    "beta": 0.8179199283808896,
+    "beta_sd": 0.06965144540268456
+   },
+   "early_unscaled": 0.6848646153653456,
+   "found": 223.43333333333334,
+   "found_outside_lcc": 208.48333333333332,
+   "teleport_share": 0.1007098007098007
+  },
+  {
+   "substrate": "claim",
+   "p": 0.1,
+   "dw": 0.031623,
+   "early": {
+    "beta": 0.7690067192394693,
+    "beta_sd": 0.12810331301310457
+   },
+   "full": {
+    "beta": 0.802041702628835,
+    "beta_sd": 0.0665682067310002
+   },
+   "early_unscaled": 0.6970531021676335,
+   "found": 227.13333333333333,
+   "found_outside_lcc": 213.78333333333333,
+   "teleport_share": 0.10222495222495222
+  },
+  {
+   "substrate": "claim",
+   "p": 0.1,
+   "dw": 0.1,
+   "early": {
+    "beta": 0.760112783598424,
+    "beta_sd": 0.12869532381964524
+   },
+   "full": {
+    "beta": 0.8066593664754412,
+    "beta_sd": 0.06909124910772874
+   },
+   "early_unscaled": 0.6722660623677092,
+   "found": 221.6,
+   "found_outside_lcc": 207.98333333333332,
+   "teleport_share": 0.10110565110565112
+  },
+  {
+   "substrate": "claim",
+   "p": 0.1,
+   "dw": 0.316228,
+   "early": {
+    "beta": 0.7586489355991333,
+    "beta_sd": 0.14433367438808806
+   },
+   "full": {
+    "beta": 0.813929607408354,
+    "beta_sd": 0.08282309096179163
+   },
+   "early_unscaled": 0.6586359143431646,
+   "found": 214.61666666666667,
+   "found_outside_lcc": 202.01666666666668,
+   "teleport_share": 0.09691509691509692
+  },
+  {
+   "substrate": "claim",
+   "p": 0.1,
+   "dw": 1.0,
+   "early": {
+    "beta": 0.75989976927793,
+    "beta_sd": 0.16357131600419814
+   },
+   "full": {
+    "beta": 0.8238386972969405,
+    "beta_sd": 0.10097239714603454
+   },
+   "early_unscaled": 0.6811958108967017,
+   "found": 213.43333333333334,
+   "found_outside_lcc": 201.88333333333333,
+   "teleport_share": 0.10036855036855037
+  },
+  {
+   "substrate": "claim",
+   "p": 0.1,
+   "dw": 3.162278,
+   "early": {
+    "beta": 0.8290903282348502,
+    "beta_sd": 0.16117500562075876
+   },
+   "full": {
+    "beta": 0.8460141609289997,
+    "beta_sd": 0.09853451298814316
+   },
+   "early_unscaled": 0.7281711513826075,
+   "found": 201.03333333333333,
+   "found_outside_lcc": 191.16666666666666,
+   "teleport_share": 0.09984984984984988
+  },
+  {
+   "substrate": "claim",
+   "p": 0.1,
+   "dw": 10.0,
+   "early": {
+    "beta": 0.8270410384357635,
+    "beta_sd": 0.17330254530733732
+   },
+   "full": {
+    "beta": 0.8644425703120509,
+    "beta_sd": 0.10906116345745985
+   },
+   "early_unscaled": 0.7321038991326677,
+   "found": 194.76666666666668,
+   "found_outside_lcc": 186.01666666666668,
+   "teleport_share": 0.10096915096915098
+  },
+  {
+   "substrate": "claim",
+   "p": 0.1,
+   "dw": 31.622777,
+   "early": {
+    "beta": 0.8745511012443821,
+    "beta_sd": 0.1701830733488879
+   },
+   "full": {
+    "beta": 0.8847352350977196,
+    "beta_sd": 0.09655122314980838
+   },
+   "early_unscaled": 0.8046265606707209,
+   "found": 194.35,
+   "found_outside_lcc": 185.98333333333332,
+   "teleport_share": 0.10233415233415234
+  },
+  {
+   "substrate": "claim",
+   "p": 0.1,
+   "dw": 100.0,
+   "early": {
+    "beta": 0.8860497281343717,
+    "beta_sd": 0.20678704867783718
+   },
+   "full": {
+    "beta": 0.8951891801948816,
+    "beta_sd": 0.12964689417288372
+   },
+   "early_unscaled": 0.7927819286373893,
+   "found": 189.73333333333332,
+   "found_outside_lcc": 182.51666666666668,
+   "teleport_share": 0.1002047502047502
+  },
+  {
+   "substrate": "claim",
+   "p": 0.1,
+   "dw": 316.227766,
+   "early": {
+    "beta": 0.838408814904689,
+    "beta_sd": 0.19204013211065837
+   },
+   "full": {
+    "beta": 0.8648614211773406,
+    "beta_sd": 0.11808645440352496
+   },
+   "early_unscaled": 0.7906429766737362,
+   "found": 190.33333333333334,
+   "found_outside_lcc": 183.63333333333333,
+   "teleport_share": 0.10068250068250068
+  },
+  {
+   "substrate": "claim",
+   "p": 0.1,
+   "dw": 1000.0,
+   "early": {
+    "beta": 0.8704312391793302,
+    "beta_sd": 0.19285401036382072
+   },
+   "full": {
+    "beta": 0.8780283622342645,
+    "beta_sd": 0.12146554651459471
+   },
+   "early_unscaled": 0.7850915750357561,
+   "found": 187.41666666666666,
+   "found_outside_lcc": 180.1,
+   "teleport_share": 0.09924924924924923
+  },
+  {
+   "substrate": "claim",
+   "p": 0.3,
+   "dw": 0.0,
+   "early": {
+    "beta": 0.9123003370014312,
+    "beta_sd": 0.09238987453541325
+   },
+   "full": {
+    "beta": 0.8685781468438007,
+    "beta_sd": 0.04834764516009958
+   },
+   "early_unscaled": 0.9116313738263782,
+   "found": 397.6166666666667,
+   "found_outside_lcc": 381.76666666666665,
+   "teleport_share": 0.3006552006552007
+  },
+  {
+   "substrate": "claim",
+   "p": 0.3,
+   "dw": 0.01,
+   "early": {
+    "beta": 0.8952724667158343,
+    "beta_sd": 0.08366708120060701
+   },
+   "full": {
+    "beta": 0.8537773672743848,
+    "beta_sd": 0.05002751440228424
+   },
+   "early_unscaled": 0.8823554680834258,
+   "found": 398.85,
+   "found_outside_lcc": 382.5,
+   "teleport_share": 0.3003003003003003
+  },
+  {
+   "substrate": "claim",
+   "p": 0.3,
+   "dw": 0.031623,
+   "early": {
+    "beta": 0.911568268181328,
+    "beta_sd": 0.0671495529587421
+   },
+   "full": {
+    "beta": 0.8643764954580869,
+    "beta_sd": 0.04331335843354395
+   },
+   "early_unscaled": 0.8940316766379636,
+   "found": 397.9166666666667,
+   "found_outside_lcc": 382.06666666666666,
+   "teleport_share": 0.3010374010374011
+  },
+  {
+   "substrate": "claim",
+   "p": 0.3,
+   "dw": 0.1,
+   "early": {
+    "beta": 0.9150366634873077,
+    "beta_sd": 0.08273993284386685
+   },
+   "full": {
+    "beta": 0.8612771538688041,
+    "beta_sd": 0.049623607264837395
+   },
+   "early_unscaled": 0.8818778280659718,
+   "found": 395.03333333333336,
+   "found_outside_lcc": 379.0833333333333,
+   "teleport_share": 0.29991809991809987
+  },
+  {
+   "substrate": "claim",
+   "p": 0.3,
+   "dw": 0.316228,
+   "early": {
+    "beta": 0.9256188237534241,
+    "beta_sd": 0.10828340727331505
+   },
+   "full": {
+    "beta": 0.871424000250073,
+    "beta_sd": 0.06296906366596648
+   },
+   "early_unscaled": 0.901978790345656,
+   "found": 388.48333333333335,
+   "found_outside_lcc": 373.1666666666667,
+   "teleport_share": 0.2970652470652471
+  },
+  {
+   "substrate": "claim",
+   "p": 0.3,
+   "dw": 1.0,
+   "early": {
+    "beta": 0.9237065938059801,
+    "beta_sd": 0.0912696786895937
+   },
+   "full": {
+    "beta": 0.8705722921633966,
+    "beta_sd": 0.050822670003839755
+   },
+   "early_unscaled": 0.8848442976220425,
+   "found": 386.81666666666666,
+   "found_outside_lcc": 372.1333333333333,
+   "teleport_share": 0.2985121485121486
+  },
+  {
+   "substrate": "claim",
+   "p": 0.3,
+   "dw": 3.162278,
+   "early": {
+    "beta": 0.9255275239182603,
+    "beta_sd": 0.09409861077582822
+   },
+   "full": {
+    "beta": 0.8774900845296266,
+    "beta_sd": 0.05308413619735863
+   },
+   "early_unscaled": 0.9169636044015567,
+   "found": 379.81666666666666,
+   "found_outside_lcc": 365.8333333333333,
+   "teleport_share": 0.29903084903084914
+  },
+  {
+   "substrate": "claim",
+   "p": 0.3,
+   "dw": 10.0,
+   "early": {
+    "beta": 0.9131229518625986,
+    "beta_sd": 0.08384433708154092
+   },
+   "full": {
+    "beta": 0.8666381725253327,
+    "beta_sd": 0.0544196537139828
+   },
+   "early_unscaled": 0.8907249755205958,
+   "found": 374.85,
+   "found_outside_lcc": 361.65,
+   "teleport_share": 0.29957684957684955
+  },
+  {
+   "substrate": "claim",
+   "p": 0.3,
+   "dw": 31.622777,
+   "early": {
+    "beta": 0.9051852042145666,
+    "beta_sd": 0.10357631724796383
+   },
+   "full": {
+    "beta": 0.8702301825027094,
+    "beta_sd": 0.06257729974466823
+   },
+   "early_unscaled": 0.9112077354503414,
+   "found": 373.5,
+   "found_outside_lcc": 360.68333333333334,
+   "teleport_share": 0.29907179907179915
+  },
+  {
+   "substrate": "claim",
+   "p": 0.3,
+   "dw": 100.0,
+   "early": {
+    "beta": 0.9461609050354366,
+    "beta_sd": 0.11010193997513976
+   },
+   "full": {
+    "beta": 0.8872608841081814,
+    "beta_sd": 0.05812876550768021
+   },
+   "early_unscaled": 0.9321438254715825,
+   "found": 374.46666666666664,
+   "found_outside_lcc": 361.4,
+   "teleport_share": 0.3014605514605515
+  },
+  {
+   "substrate": "claim",
+   "p": 0.3,
+   "dw": 316.227766,
+   "early": {
+    "beta": 0.9444228587206301,
+    "beta_sd": 0.11146599058173089
+   },
+   "full": {
+    "beta": 0.8907684793218977,
+    "beta_sd": 0.06586140696246348
+   },
+   "early_unscaled": 0.9272603010367152,
+   "found": 371.18333333333334,
+   "found_outside_lcc": 357.45,
+   "teleport_share": 0.2980753480753481
+  },
+  {
+   "substrate": "claim",
+   "p": 0.3,
+   "dw": 1000.0,
+   "early": {
+    "beta": 0.9157268950260984,
+    "beta_sd": 0.09944316973725491
+   },
+   "full": {
+    "beta": 0.8699020905389961,
+    "beta_sd": 0.05310474709270567
+   },
+   "early_unscaled": 0.9263998710305348,
+   "found": 369.53333333333336,
+   "found_outside_lcc": 356.8833333333333,
+   "teleport_share": 0.29791154791154795
+  },
+  {
+   "substrate": "claim",
+   "p": 0.5,
+   "dw": 0.0,
+   "early": {
+    "beta": 0.9187462729727381,
+    "beta_sd": 0.05607884029043977
+   },
+   "full": {
+    "beta": 0.8429878635534115,
+    "beta_sd": 0.030879286419106255
+   },
+   "early_unscaled": 0.9320228979883715,
+   "found": 463.46666666666664,
+   "found_outside_lcc": 446.55,
+   "teleport_share": 0.4984438984438985
+  },
+  {
+   "substrate": "claim",
+   "p": 0.5,
+   "dw": 0.01,
+   "early": {
+    "beta": 0.9418717224516832,
+    "beta_sd": 0.06464254192703574
+   },
+   "full": {
+    "beta": 0.8568471762572076,
+    "beta_sd": 0.04076613542261545
+   },
+   "early_unscaled": 0.9631348052684149,
+   "found": 464.76666666666665,
+   "found_outside_lcc": 447.53333333333336,
+   "teleport_share": 0.49878514878514874
+  },
+  {
+   "substrate": "claim",
+   "p": 0.5,
+   "dw": 0.031623,
+   "early": {
+    "beta": 0.9287383031024626,
+    "beta_sd": 0.05764862919922295
+   },
+   "full": {
+    "beta": 0.8482350797140827,
+    "beta_sd": 0.031666408111214496
+   },
+   "early_unscaled": 0.9412360391733254,
+   "found": 465.48333333333335,
+   "found_outside_lcc": 448.05,
+   "teleport_share": 0.5030030030030029
+  },
+  {
+   "substrate": "claim",
+   "p": 0.5,
+   "dw": 0.1,
+   "early": {
+    "beta": 0.9357168975514178,
+    "beta_sd": 0.06216063681536491
+   },
+   "full": {
+    "beta": 0.8485506531839485,
+    "beta_sd": 0.03660357223023955
+   },
+   "early_unscaled": 0.9520422509435007,
+   "found": 463.1166666666667,
+   "found_outside_lcc": 446.43333333333334,
+   "teleport_share": 0.5014469014469015
+  },
+  {
+   "substrate": "claim",
+   "p": 0.5,
+   "dw": 0.316228,
+   "early": {
+    "beta": 0.9356061689157659,
+    "beta_sd": 0.05482957733779658
+   },
+   "full": {
+    "beta": 0.8512986890945811,
+    "beta_sd": 0.030493211938014454
+   },
+   "early_unscaled": 0.944887185810683,
+   "found": 464.93333333333334,
+   "found_outside_lcc": 448.06666666666666,
+   "teleport_share": 0.5018564018564019
+  },
+  {
+   "substrate": "claim",
+   "p": 0.5,
+   "dw": 1.0,
+   "early": {
+    "beta": 0.9156925480952087,
+    "beta_sd": 0.05306672714432311
+   },
+   "full": {
+    "beta": 0.8417177423061223,
+    "beta_sd": 0.033198908869128026
+   },
+   "early_unscaled": 0.9330620535612688,
+   "found": 459.3,
+   "found_outside_lcc": 442.6666666666667,
+   "teleport_share": 0.5021021021021022
+  },
+  {
+   "substrate": "claim",
+   "p": 0.5,
+   "dw": 3.162278,
+   "early": {
+    "beta": 0.9183465874035251,
+    "beta_sd": 0.059377220845471985
+   },
+   "full": {
+    "beta": 0.8443760612290848,
+    "beta_sd": 0.03459721065219789
+   },
+   "early_unscaled": 0.9439913225649155,
+   "found": 458.3666666666667,
+   "found_outside_lcc": 441.6333333333333,
+   "teleport_share": 0.5000546000546
+  },
+  {
+   "substrate": "claim",
+   "p": 0.5,
+   "dw": 10.0,
+   "early": {
+    "beta": 0.930734941982678,
+    "beta_sd": 0.06428803179018323
+   },
+   "full": {
+    "beta": 0.8488624972023914,
+    "beta_sd": 0.03769773522892928
+   },
+   "early_unscaled": 0.9421843977176331,
+   "found": 455.3666666666667,
+   "found_outside_lcc": 439.5,
+   "teleport_share": 0.4968877968877969
+  },
+  {
+   "substrate": "claim",
+   "p": 0.5,
+   "dw": 31.622777,
+   "early": {
+    "beta": 0.9366074308023261,
+    "beta_sd": 0.053715098649429686
+   },
+   "full": {
+    "beta": 0.8528007263088717,
+    "beta_sd": 0.030507560715096547
+   },
+   "early_unscaled": 0.9454549307388553,
+   "found": 454.1666666666667,
+   "found_outside_lcc": 438.05,
+   "teleport_share": 0.5009555009555009
+  },
+  {
+   "substrate": "claim",
+   "p": 0.5,
+   "dw": 100.0,
+   "early": {
+    "beta": 0.9258361274132143,
+    "beta_sd": 0.06136518130518611
+   },
+   "full": {
+    "beta": 0.8492483087628334,
+    "beta_sd": 0.036011248342250335
+   },
+   "early_unscaled": 0.937046297335149,
+   "found": 454.1166666666667,
+   "found_outside_lcc": 438.1166666666667,
+   "teleport_share": 0.5010783510783512
+  },
+  {
+   "substrate": "claim",
+   "p": 0.5,
+   "dw": 316.227766,
+   "early": {
+    "beta": 0.9434662414267471,
+    "beta_sd": 0.06873471894211856
+   },
+   "full": {
+    "beta": 0.8535389620494693,
+    "beta_sd": 0.03846068268516717
+   },
+   "early_unscaled": 0.976998371879426,
+   "found": 452.75,
+   "found_outside_lcc": 437.5,
+   "teleport_share": 0.5019519519519521
+  },
+  {
+   "substrate": "claim",
+   "p": 0.5,
+   "dw": 1000.0,
+   "early": {
+    "beta": 0.922268190150254,
+    "beta_sd": 0.058540703071150835
+   },
+   "full": {
+    "beta": 0.8441708235280264,
+    "beta_sd": 0.035336717228912386
+   },
+   "early_unscaled": 0.9359138707215509,
+   "found": 455.8833333333333,
+   "found_outside_lcc": 439.9,
+   "teleport_share": 0.5042315042315042
+  },
+  {
+   "substrate": "claim",
+   "p": 1.0,
+   "dw": 0.0,
+   "early": {
+    "beta": 0.9252134147474665,
+    "beta_sd": 0.0164216076310932
+   },
+   "full": {
+    "beta": 0.8217911735976433,
+    "beta_sd": 0.0077544028084335975
+   },
+   "early_unscaled": 0.9597849822537717,
+   "found": 511.1166666666667,
+   "found_outside_lcc": 492.6,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "claim",
+   "p": 1.0,
+   "dw": 0.01,
+   "early": {
+    "beta": 0.9255420884384585,
+    "beta_sd": 0.013709324319008905
+   },
+   "full": {
+    "beta": 0.8228032465683535,
+    "beta_sd": 0.007319360632539753
+   },
+   "early_unscaled": 0.9599517024269214,
+   "found": 512.8833333333333,
+   "found_outside_lcc": 494.35,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "claim",
+   "p": 1.0,
+   "dw": 0.031623,
+   "early": {
+    "beta": 0.9221223522403478,
+    "beta_sd": 0.0128908757654508
+   },
+   "full": {
+    "beta": 0.8201759250476705,
+    "beta_sd": 0.007408279959392805
+   },
+   "early_unscaled": 0.9589533214079845,
+   "found": 511.0,
+   "found_outside_lcc": 492.0833333333333,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "claim",
+   "p": 1.0,
+   "dw": 0.1,
+   "early": {
+    "beta": 0.9313549734201346,
+    "beta_sd": 0.01672689584719137
+   },
+   "full": {
+    "beta": 0.8235789725341514,
+    "beta_sd": 0.00874097948319387
+   },
+   "early_unscaled": 0.964526747044543,
+   "found": 511.3666666666667,
+   "found_outside_lcc": 492.75,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "claim",
+   "p": 1.0,
+   "dw": 0.316228,
+   "early": {
+    "beta": 0.9259442092412487,
+    "beta_sd": 0.016290358558923645
+   },
+   "full": {
+    "beta": 0.8217869177994089,
+    "beta_sd": 0.009185275464319501
+   },
+   "early_unscaled": 0.9615744869243403,
+   "found": 511.68333333333334,
+   "found_outside_lcc": 493.15,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "claim",
+   "p": 1.0,
+   "dw": 1.0,
+   "early": {
+    "beta": 0.9271912115387692,
+    "beta_sd": 0.016685436244498985
+   },
+   "full": {
+    "beta": 0.820949796925873,
+    "beta_sd": 0.009467015546307933
+   },
+   "early_unscaled": 0.9624944033349689,
+   "found": 510.95,
+   "found_outside_lcc": 492.43333333333334,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "claim",
+   "p": 1.0,
+   "dw": 3.162278,
+   "early": {
+    "beta": 0.9278088733264646,
+    "beta_sd": 0.01769224120501179
+   },
+   "full": {
+    "beta": 0.822270416981315,
+    "beta_sd": 0.008063309887468612
+   },
+   "early_unscaled": 0.9636319691457519,
+   "found": 511.6333333333333,
+   "found_outside_lcc": 492.76666666666665,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "claim",
+   "p": 1.0,
+   "dw": 10.0,
+   "early": {
+    "beta": 0.9269967255288026,
+    "beta_sd": 0.013942133181824683
+   },
+   "full": {
+    "beta": 0.8221282191205211,
+    "beta_sd": 0.007702675656139853
+   },
+   "early_unscaled": 0.9598214345437556,
+   "found": 509.81666666666666,
+   "found_outside_lcc": 491.3833333333333,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "claim",
+   "p": 1.0,
+   "dw": 31.622777,
+   "early": {
+    "beta": 0.9268344341080507,
+    "beta_sd": 0.015660030094883596
+   },
+   "full": {
+    "beta": 0.8242304189289215,
+    "beta_sd": 0.009383534863965742
+   },
+   "early_unscaled": 0.962452953939628,
+   "found": 512.55,
+   "found_outside_lcc": 494.1666666666667,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "claim",
+   "p": 1.0,
+   "dw": 100.0,
+   "early": {
+    "beta": 0.9284907427143324,
+    "beta_sd": 0.016624659607247474
+   },
+   "full": {
+    "beta": 0.8221309355084233,
+    "beta_sd": 0.009994039121454116
+   },
+   "early_unscaled": 0.9641157297561199,
+   "found": 509.3,
+   "found_outside_lcc": 491.1666666666667,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "claim",
+   "p": 1.0,
+   "dw": 316.227766,
+   "early": {
+    "beta": 0.9302324611853401,
+    "beta_sd": 0.014624478390158856
+   },
+   "full": {
+    "beta": 0.8232951372307957,
+    "beta_sd": 0.00752110773298001
+   },
+   "early_unscaled": 0.9649131723248453,
+   "found": 510.73333333333335,
+   "found_outside_lcc": 492.3333333333333,
+   "teleport_share": 1.0
+  },
+  {
+   "substrate": "claim",
+   "p": 1.0,
+   "dw": 1000.0,
+   "early": {
+    "beta": 0.9281052558701911,
+    "beta_sd": 0.018397480747917326
+   },
+   "full": {
+    "beta": 0.8236024539821755,
+    "beta_sd": 0.008634805020045147
+   },
+   "early_unscaled": 0.9625666690564929,
+   "found": 511.55,
+   "found_outside_lcc": 492.8333333333333,
+   "teleport_share": 1.0
+  }
+ ]
+}

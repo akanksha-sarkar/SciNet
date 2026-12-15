@@ -176,17 +176,117 @@ the best frozen-test target (−0.039 AUC vs strength), but it doesn't reach str
 
 ### First-visit order across all ERRW variants
 
-`experiments/signaling-innovation-errw-order5k/` runs every variant above (base, weighted,
-directed; δw = 0 and each fitted δw*) for 5,000 steps. Within the concepts each walk
-visits, it compares the order of first visits with the order those concepts first appear
-in the literature.
+`experiments/signaling-innovation-errw-first-visit/` runs every variant above (base,
+weighted, directed; δw = 0 and each fitted δw*) with walks as long as the literature
+(T = 4,471 tokens for signaling). Within the concepts each walk visits, it compares the
+order of first visits with the order those concepts first appear in the literature.
 
 ```sh
-cd experiments/signaling-innovation-errw-order5k
-python3 order5k.py && python3 plots.py
+cd experiments/signaling-innovation-errw-first-visit
+python3 first_visit.py && python3 plots.py
 ```
 
-Headline: per-walk Spearman ρ is 0.09–0.26 for every variant (best: weighted walk from
-the earliest paper's concept, 0.26). Simply ranking the same concepts by node strength
-gives 0.29–0.58, so every walk is 0.13–0.49 behind. Reinforcement never improves the
+Headline: per-walk Spearman ρ is 0.10–0.25 for every variant (best: weighted walk from
+the earliest paper's concept, 0.25). Simply ranking the same concepts by node strength
+gives 0.30–0.58, so every walk is 0.14–0.43 behind. Reinforcement never improves the
 order.
+
+### ERRW experiments on all knowledge-graph domains
+
+`experiments/innovation-errw-domains/` reruns the base, weighted, directed and first-visit
+order experiments on the 10 other domains in `data/`. Each script takes
+`SCINET_DOMAIN=<domain>`. When it is unset, the scripts run on signaling with unchanged
+outputs.
+
+```sh
+cd experiments/innovation-errw-domains
+python3 prepare.py && bash run_all.sh && python3 summarize.py && python3 plots.py
+```
+
+Headline:
+- **Heaps' law.** Most other domains almost never reuse a concept (distinct/T 0.78–0.99
+  vs 0.44 in signaling), so their literature β is 0.93–1.0. In all 10, no walk reaches
+  that β at any δw.
+- **Order and frozen-graph tests.** Walks never beat node strength, which repeats the
+  signaling result. Immunology is the only other domain where strength itself carries
+  order signal (ρ ≈ 0.35).
+- **Data limits.** Six domains have claim graphs whose largest component holds under 20%
+  of the concepts. The within-year paper tiebreak doesn't matter: reshuffled orders
+  correlate at ρ ≥ 0.95.
+
+See [the domains README](experiments/innovation-errw-domains/README.md).
+
+### Network archaeology: concept order from the final graph
+
+`experiments/innovation-network-archaeology/` tests whether snapshot methods can recover
+the order in which concepts first appeared, without dates. It covers spectral seriation,
+k-core/onion/min-degree peeling, closeness/PageRank/Jordan centre, and an approximate
+preferential-attachment history sampler. Each is compared with node strength on the five
+non-fragmented domains.
+
+```sh
+cd experiments/innovation-network-archaeology
+for d in signaling immunology moire-materials llm-post-training arxivdigestables; do
+  SCINET_DOMAIN=$d python3 archaeology.py; done
+python3 plots.py
+```
+
+Headline:
+- **Signaling and immunology:** nothing beats strength (ρ 0.45 and 0.37). Peeling ties
+  it, and in signaling strength is near the ρ ≈ 0.48 that degree reaches on synthetic
+  preferential-attachment graphs.
+- **llm-post-training and arxivdigestables:** strength is near zero, but paper seriation
+  recovers a strong time axis (|ρ| 0.76 and 0.38).
+- **Orientation:** seriation finds the time axis but not its direction, so a few dated
+  papers are needed to orient it.
+
+### ERRW with uniform teleportation
+
+`experiments/innovation-errw-teleport/` adds a teleport probability p to the co-occurrence
+ERRW and the weighted claim-graph walk. At each step, the walker jumps with probability p
+to a uniformly random concept, so it can reach every component, not just the largest. It
+runs on all 11 domains.
+
+```sh
+cd experiments/innovation-errw-teleport
+bash run_all.sh && python3 summarize.py
+```
+
+Headline:
+- **Reach:** teleportation reaches the other components.
+- **Heaps' law:** β stays below the literature in 8 of 11 domains even at p = 1 (pure
+  uniform sampling). Those literatures introduce new concepts faster than random
+  sampling with replacement (e.g. arxivdigestables: distinct/T 0.86 vs 0.59 expected).
+  Only signaling (claim graph p* ≈ 0.02), immunology (p* 0.24–0.33) and gwas-drug-targets
+  (0.37–0.55) can be matched.
+- **Small p lowers β** on the claim graph, because the walker gets trapped in small
+  components.
+- **Walks twice as long** (`LENGTH_FACTOR=2`, fitted at two steps per literature token):
+  β mostly falls, so only signaling can be matched (co-occurrence δw* drops from 22.8 to
+  0.2). Fitted parameters depend strongly on how many walk steps count as one token.
+- **Order** (walks as long as the literature): discovery-order ρ falls toward 0 as p grows. Strength stays ahead wherever
+  there is any order signal.
+
+### ERRW with negative reinforcement
+
+`experiments/innovation-errw-negative/` lets the reinforcement δw be negative. A used edge
+then loses weight (w ← max(w + δw, 0.001)), which pushes the walker toward edges it hasn't
+tried. It covers both the co-occurrence and the claim-graph walks, with δw from −10 to
+100 and teleport p ∈ {0, 0.01, 0.1}, on all 11 domains.
+
+```sh
+cd experiments/innovation-errw-negative
+bash run_all.sh && python3 summarize.py
+```
+
+Headline:
+- **Heaps' law:** β barely moves on the co-occurrence graph (signaling 0.918 → 0.919 at
+  δw = −10). It rises modestly on the claim graph (signaling 0.865 → 0.884, llm-post-training
+  0.827 → 0.892). The walk avoids used edges, not visited concepts, so it still revisits
+  known concepts through fresh edges.
+- **Fit:** no new domain can be fitted. Only signaling reaches the literature's β, as before.
+- **Order:** not improved; strength stays ahead (signaling claim graph: walk ρ 0.27 vs
+  strength 0.47).
+- **Burstiness:** at δw = −10 the signaling co-occurrence walk is no longer bursty, like the
+  literature (median reuse gap 462 vs 465 reshuffled). The fitted δw* = +18.7 is very bursty
+  (2 vs 10). Claim-graph walks stay bursty, because dead ends force immediate returns.

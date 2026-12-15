@@ -55,8 +55,8 @@ def _load(name: str, path: str):
 
 wrun = _load("wrun", os.path.join(WEIGHTED_DIR, "run.py"))   # betas, invert, corr_block, order helpers
 
-RESULTS = os.path.join(HERE, "results")
-FIGURES = os.path.join(HERE, "figures")
+RESULTS = base.outdir(HERE, "results")      # results/domains/<d>/ for non-signaling domains
+FIGURES = base.outdir(HERE, "figures")
 TELEPORTS = ["uniform", "restart"]
 
 

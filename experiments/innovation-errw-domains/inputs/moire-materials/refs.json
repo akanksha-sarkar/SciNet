@@ -1,0 +1,337 @@
+[
+ {
+  "key": "ahn2019",
+  "year": "2019",
+  "pmid": "0"
+ },
+ {
+  "key": "alexeev2019",
+  "year": "2019",
+  "pmid": "1"
+ },
+ {
+  "key": "andrei2020",
+  "year": "2020",
+  "pmid": "2"
+ },
+ {
+  "key": "bistritzer2011",
+  "year": "2011",
+  "pmid": "3"
+ },
+ {
+  "key": "bultinck2020",
+  "year": "2020",
+  "pmid": "4"
+ },
+ {
+  "key": "burg2019",
+  "year": "2019",
+  "pmid": "5"
+ },
+ {
+  "key": "cai2023",
+  "year": "2023",
+  "pmid": "6"
+ },
+ {
+  "key": "cao2018a",
+  "year": "2018",
+  "pmid": "7"
+ },
+ {
+  "key": "cao2018b",
+  "year": "2018",
+  "pmid": "8"
+ },
+ {
+  "key": "cao2020",
+  "year": "2020",
+  "pmid": "9"
+ },
+ {
+  "key": "cao2021",
+  "year": "2021",
+  "pmid": "10"
+ },
+ {
+  "key": "cao2021a",
+  "year": "2021",
+  "pmid": "11"
+ },
+ {
+  "key": "carr2017",
+  "year": "2017",
+  "pmid": "12"
+ },
+ {
+  "key": "chen2020",
+  "year": "2020",
+  "pmid": "13"
+ },
+ {
+  "key": "chen2020a",
+  "year": "2020",
+  "pmid": "14"
+ },
+ {
+  "key": "dean2013",
+  "year": "2013",
+  "pmid": "15"
+ },
+ {
+  "key": "devakul2021",
+  "year": "2021",
+  "pmid": "16"
+ },
+ {
+  "key": "guo2025",
+  "year": "2025",
+  "pmid": "17"
+ },
+ {
+  "key": "halbertal2021",
+  "year": "2021",
+  "pmid": "18"
+ },
+ {
+  "key": "jiang2019",
+  "year": "2019",
+  "pmid": "19"
+ },
+ {
+  "key": "jin2019",
+  "year": "2019",
+  "pmid": "20"
+ },
+ {
+  "key": "kang2018",
+  "year": "2018",
+  "pmid": "21"
+ },
+ {
+  "key": "kazmierczak2021",
+  "year": "2021",
+  "pmid": "22"
+ },
+ {
+  "key": "kennes2021",
+  "year": "2021",
+  "pmid": "23"
+ },
+ {
+  "key": "kerelsky2019",
+  "year": "2019",
+  "pmid": "24"
+ },
+ {
+  "key": "khalaf2019",
+  "year": "2019",
+  "pmid": "25"
+ },
+ {
+  "key": "kim2022",
+  "year": "2022",
+  "pmid": "26"
+ },
+ {
+  "key": "koshino2018",
+  "year": "2018",
+  "pmid": "27"
+ },
+ {
+  "key": "li2021",
+  "year": "2021",
+  "pmid": "28"
+ },
+ {
+  "key": "lu2019",
+  "year": "2019",
+  "pmid": "29"
+ },
+ {
+  "key": "lu2024",
+  "year": "2024",
+  "pmid": "30"
+ },
+ {
+  "key": "nam2017",
+  "year": "2017",
+  "pmid": "31"
+ },
+ {
+  "key": "nuckolls2020",
+  "year": "2020",
+  "pmid": "32"
+ },
+ {
+  "key": "oh2021",
+  "year": "2021",
+  "pmid": "33"
+ },
+ {
+  "key": "park2021",
+  "year": "2021",
+  "pmid": "34"
+ },
+ {
+  "key": "park2022",
+  "year": "2022",
+  "pmid": "35"
+ },
+ {
+  "key": "park2023",
+  "year": "2023",
+  "pmid": "36"
+ },
+ {
+  "key": "po2018",
+  "year": "2018",
+  "pmid": "37"
+ },
+ {
+  "key": "po2019",
+  "year": "2019",
+  "pmid": "38"
+ },
+ {
+  "key": "regan2020",
+  "year": "2020",
+  "pmid": "39"
+ },
+ {
+  "key": "serlin2020",
+  "year": "2020",
+  "pmid": "40"
+ },
+ {
+  "key": "seyler2019",
+  "year": "2019",
+  "pmid": "41"
+ },
+ {
+  "key": "sharpe2019",
+  "year": "2019",
+  "pmid": "42"
+ },
+ {
+  "key": "song2019",
+  "year": "2019",
+  "pmid": "43"
+ },
+ {
+  "key": "song2022",
+  "year": "2022",
+  "pmid": "44"
+ },
+ {
+  "key": "stepanov2020",
+  "year": "2020",
+  "pmid": "45"
+ },
+ {
+  "key": "suarezmorell2010",
+  "year": "2010",
+  "pmid": "46"
+ },
+ {
+  "key": "tang2020",
+  "year": "2020",
+  "pmid": "47"
+ },
+ {
+  "key": "tarnopolsky2019",
+  "year": "2019",
+  "pmid": "48"
+ },
+ {
+  "key": "tramblydelaissardiere2010",
+  "year": "2010",
+  "pmid": "49"
+ },
+ {
+  "key": "tran2019",
+  "year": "2019",
+  "pmid": "50"
+ },
+ {
+  "key": "turkel2022",
+  "year": "2022",
+  "pmid": "51"
+ },
+ {
+  "key": "uri2020",
+  "year": "2020",
+  "pmid": "52"
+ },
+ {
+  "key": "wang2020",
+  "year": "2020",
+  "pmid": "53"
+ },
+ {
+  "key": "wu2018",
+  "year": "2018",
+  "pmid": "54"
+ },
+ {
+  "key": "wu2018a",
+  "year": "2018",
+  "pmid": "55"
+ },
+ {
+  "key": "wu2019",
+  "year": "2019",
+  "pmid": "56"
+ },
+ {
+  "key": "xia2025",
+  "year": "2024",
+  "pmid": "57"
+ },
+ {
+  "key": "xie2019",
+  "year": "2019",
+  "pmid": "58"
+ },
+ {
+  "key": "xie2020",
+  "year": "2020",
+  "pmid": "59"
+ },
+ {
+  "key": "xu2020",
+  "year": "2020",
+  "pmid": "60"
+ },
+ {
+  "key": "yankowitz2019",
+  "year": "2019",
+  "pmid": "61"
+ },
+ {
+  "key": "yoo2019",
+  "year": "2019",
+  "pmid": "62"
+ },
+ {
+  "key": "zeng2023",
+  "year": "2023",
+  "pmid": "63"
+ },
+ {
+  "key": "zhang2019",
+  "year": "2019",
+  "pmid": "64"
+ },
+ {
+  "key": "zhang2022",
+  "year": "2022",
+  "pmid": "65"
+ },
+ {
+  "key": "zondiner2020",
+  "year": "2020",
+  "pmid": "66"
+ }
+]

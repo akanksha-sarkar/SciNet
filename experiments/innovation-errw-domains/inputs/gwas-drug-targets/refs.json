@@ -1,0 +1,292 @@
+[
+ {
+  "key": "astle2016",
+  "year": "2016",
+  "pmid": "0"
+ },
+ {
+  "key": "auton2015",
+  "year": "2015",
+  "pmid": "1"
+ },
+ {
+  "key": "barbeira2018",
+  "year": "2018",
+  "pmid": "2"
+ },
+ {
+  "key": "benner2016",
+  "year": "2016",
+  "pmid": "3"
+ },
+ {
+  "key": "bowden2019",
+  "year": "2019",
+  "pmid": "4"
+ },
+ {
+  "key": "bruner2024",
+  "year": "2024",
+  "pmid": "5"
+ },
+ {
+  "key": "cannon2015",
+  "year": "2015",
+  "pmid": "6"
+ },
+ {
+  "key": "deleeuw2015",
+  "year": "2015",
+  "pmid": "7"
+ },
+ {
+  "key": "denny2010",
+  "year": "2010",
+  "pmid": "8"
+ },
+ {
+  "key": "fang2019",
+  "year": "2019",
+  "pmid": "9"
+ },
+ {
+  "key": "farh2014",
+  "year": "2015",
+  "pmid": "10"
+ },
+ {
+  "key": "fu2024",
+  "year": "2024",
+  "pmid": "11"
+ },
+ {
+  "key": "gao2024",
+  "year": "2024",
+  "pmid": "12"
+ },
+ {
+  "key": "gilbert2013",
+  "year": "2013",
+  "pmid": "13"
+ },
+ {
+  "key": "grove2019",
+  "year": "2019",
+  "pmid": "14"
+ },
+ {
+  "key": "gtexconsortium2020",
+  "year": "2020",
+  "pmid": "15"
+ },
+ {
+  "key": "harold2009",
+  "year": "2009",
+  "pmid": "16"
+ },
+ {
+  "key": "hemani2018",
+  "year": "2018",
+  "pmid": "17"
+ },
+ {
+  "key": "hormozdiari2014",
+  "year": "2014",
+  "pmid": "18"
+ },
+ {
+  "key": "hormozdiari2016",
+  "year": "2016",
+  "pmid": "19"
+ },
+ {
+  "key": "howard2019",
+  "year": "2019",
+  "pmid": "20"
+ },
+ {
+  "key": "hukerikar2024",
+  "year": "2024",
+  "pmid": "21"
+ },
+ {
+  "key": "hutchinson2020",
+  "year": "2020",
+  "pmid": "22"
+ },
+ {
+  "key": "kichaev2015",
+  "year": "2015",
+  "pmid": "23"
+ },
+ {
+  "key": "king2019",
+  "year": "2019",
+  "pmid": "24"
+ },
+ {
+  "key": "lin2024",
+  "year": "2024",
+  "pmid": "25"
+ },
+ {
+  "key": "liu2020",
+  "year": "2021",
+  "pmid": "26"
+ },
+ {
+  "key": "locke2015",
+  "year": "2015",
+  "pmid": "27"
+ },
+ {
+  "key": "mahajanb2018",
+  "year": "2018",
+  "pmid": "28"
+ },
+ {
+  "key": "maller2012",
+  "year": "2012",
+  "pmid": "29"
+ },
+ {
+  "key": "meyer2008",
+  "year": "2008",
+  "pmid": "30"
+ },
+ {
+  "key": "mountjoy2021",
+  "year": "2021",
+  "pmid": "31"
+ },
+ {
+  "key": "mulvey2021",
+  "year": "2021",
+  "pmid": "32"
+ },
+ {
+  "key": "namba2025",
+  "year": "2025",
+  "pmid": "33"
+ },
+ {
+  "key": "nikpay2015",
+  "year": "2015",
+  "pmid": "34"
+ },
+ {
+  "key": "pairocastineira2020",
+  "year": "2021",
+  "pmid": "35"
+ },
+ {
+  "key": "pgc2014",
+  "year": "2014",
+  "pmid": "36"
+ },
+ {
+  "key": "schmidt2020",
+  "year": "2020",
+  "pmid": "37"
+ },
+ {
+  "key": "schwartz2018",
+  "year": "2018",
+  "pmid": "38"
+ },
+ {
+  "key": "spertus2022",
+  "year": "2022",
+  "pmid": "39"
+ },
+ {
+  "key": "spgc2011",
+  "year": "2011",
+  "pmid": "40"
+ },
+ {
+  "key": "sun2018",
+  "year": "2018",
+  "pmid": "41"
+ },
+ {
+  "key": "sun2023",
+  "year": "2023",
+  "pmid": "42"
+ },
+ {
+  "key": "trubetskoy2022",
+  "year": "2022",
+  "pmid": "43"
+ },
+ {
+  "key": "tulloch2026",
+  "year": "2026",
+  "pmid": "44"
+ },
+ {
+  "key": "visscher2017",
+  "year": "2017",
+  "pmid": "45"
+ },
+ {
+  "key": "vyse2020",
+  "year": "2020",
+  "pmid": "46"
+ },
+ {
+  "key": "welter2014",
+  "year": "2014",
+  "pmid": "47"
+ },
+ {
+  "key": "wen2015",
+  "year": "2015",
+  "pmid": "48"
+ },
+ {
+  "key": "willer2013",
+  "year": "2013",
+  "pmid": "49"
+ },
+ {
+  "key": "witztum2019",
+  "year": "2019",
+  "pmid": "50"
+ },
+ {
+  "key": "wray2018",
+  "year": "2018",
+  "pmid": "51"
+ },
+ {
+  "key": "wtccc2007",
+  "year": "2007",
+  "pmid": "52"
+ },
+ {
+  "key": "xue2018",
+  "year": "2018",
+  "pmid": "53"
+ },
+ {
+  "key": "ye2023",
+  "year": "2023",
+  "pmid": "54"
+ },
+ {
+  "key": "zhang2023",
+  "year": "2023",
+  "pmid": "55"
+ },
+ {
+  "key": "zheng2017",
+  "year": "2017",
+  "pmid": "56"
+ },
+ {
+  "key": "zheng2020",
+  "year": "2020",
+  "pmid": "57"
+ }
+]

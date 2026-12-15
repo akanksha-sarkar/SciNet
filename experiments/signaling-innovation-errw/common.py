@@ -17,11 +17,33 @@ from collections import defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, "..", ".."))
-DOMAIN = os.path.join(REPO, "domains", "signaling")
-EDGES = os.path.join(DOMAIN, "kg", "edges.jsonl")
-REFS = os.path.join(DOMAIN, "refs", "refs.json")
-RESULTS = os.path.join(HERE, "results")
-FIGURES = os.path.join(HERE, "figures")
+
+# Which knowledge graph to run on. Unset or "signaling": the original inputs under
+# domains/signaling/ and the original results/ and figures/ folders, so the signaling
+# results are unchanged. Any other name: the inputs that innovation-errw-domains/prepare.py
+# converted from data/<name>/, with outputs under results/domains/<name>/ and
+# figures/domains/<name>/ in every experiment that loads this module.
+DOMAIN = os.environ.get("SCINET_DOMAIN") or "signaling"
+if DOMAIN == "signaling":
+    _IN = os.path.join(REPO, "domains", "signaling")
+    EDGES = os.path.join(_IN, "kg", "edges.jsonl")
+    REFS = os.path.join(_IN, "refs", "refs.json")
+else:
+    _IN = os.path.join(REPO, "experiments", "innovation-errw-domains", "inputs", DOMAIN)
+    if not os.path.isdir(_IN):
+        raise SystemExit(f"unknown domain {DOMAIN!r}: run experiments/innovation-errw-domains/prepare.py")
+    EDGES = os.path.join(_IN, "edges.jsonl")
+    REFS = os.path.join(_IN, "refs.json")
+
+
+def outdir(exp_dir: str, kind: str) -> str:
+    """<exp_dir>/<kind> for signaling, <exp_dir>/<kind>/domains/<DOMAIN> otherwise."""
+    return os.path.join(exp_dir, kind) if DOMAIN == "signaling" else os.path.join(exp_dir, kind, "domains", DOMAIN)
+
+
+RESULTS = outdir(HERE, "results")
+FIGURES = outdir(HERE, "figures")
+SIGNALING_T = 4471          # length of signaling's distinct sequence
 
 
 def paper_key(claim_id: str) -> str:
@@ -91,3 +113,12 @@ def save_json(name: str, obj) -> str:
     with open(path, "w") as f:
         json.dump(obj, f, indent=1)
     return path
+
+
+def early_t() -> int:
+    """End of the "early" (unsaturated) Heaps' fit window. Signaling uses t <= 1000, i.e.
+    22% of its 4,471-token sequence; other domains use the same share of their own
+    sequence (at least 20 tokens)."""
+    if DOMAIN == "signaling":
+        return 1000
+    return max(20, round(len(sequence("distinct")) * 1000 / SIGNALING_T))

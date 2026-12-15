@@ -1,0 +1,484 @@
+{"claim_id": "benamou2000:findings:001", "subject": "formal optimality conditions of the space-time minimization", "object": "Hamilton-Jacobi equation", "relation": "requires"}
+{"claim_id": "benamou2000:findings:001", "subject": "space-time minimization problem", "object": "pressureless potential flow", "relation": "reduces_to"}
+{"claim_id": "benamou2000:findings:002", "subject": "the original quadratic minimization in M with a non-linear, non-convex, highly degenerate constraint", "object": "convex (though not quadratic) space-time minimization in density and momentum with linear constraints", "relation": "reduces_to"}
+{"claim_id": "benamou2000:findings:003", "subject": "augmented Lagrangian ALG2 algorithm", "object": "saddle-point problem", "relation": "applies_to"}
+{"claim_id": "benamou2000:findings:003", "subject": "augmented Lagrangian ALG2 algorithm", "object": "space-time constant-coefficient Laplace equation in \u03c6", "relation": "reduces_to"}
+{"claim_id": "benamou2000:findings:003", "subject": "augmented Lagrangian ALG2 algorithm", "object": "pointwise convex minimization in a and b", "relation": "reduces_to"}
+{"claim_id": "beylkin1991:findings:000", "subject": "algorithms based on wavelet bases", "object": "pseudo-differential operators", "relation": "applies_to"}
+{"claim_id": "beylkin1991:findings:010", "subject": "compressed scheme", "object": "direct calculation in single precision", "relation": "improves_on"}
+{"claim_id": "caffarelli2007:findings:000", "subject": "weighted normal derivative", "object": "ordinary normal derivative", "relation": "reduces_to"}
+{"claim_id": "chorin1968:findings:000", "subject": "finite-difference method", "object": "time-dependent Navier-Stokes equations for an incompressible fluid", "relation": "applies_to"}
+{"claim_id": "chorin1968:findings:000", "subject": "finite-difference method", "object": "problems in two and three space dimensions", "relation": "applies_to"}
+{"claim_id": "chorin1968:findings:004", "subject": "the proposed method", "object": "Pearson's two-dimensional test problem", "relation": "applies_to"}
+{"claim_id": "cooley1965:findings:005", "subject": "computer program for the IBM 7094", "object": "three-dimensional Fourier sums", "relation": "applies_to"}
+{"claim_id": "courant1928:findings:005", "subject": "Hilfssatz", "object": "von der Maschenweite unabh\u00e4ngige Ungleichung h\u00b2\u03a3\u03a3(w_x\u00b2+w_y\u00b2) \u2264 (1/a)\u00b7h\u00b2\u03a3\u03a3w\u00b2", "relation": "establishes"}
+{"claim_id": "courant1928:findings:005", "subject": "von der Maschenweite unabh\u00e4ngige Ungleichung h\u00b2\u03a3\u03a3(w_x\u00b2+w_y\u00b2) \u2264 (1/a)\u00b7h\u00b2\u03a3\u03a3w\u00b2", "object": "zwei beliebige Teilgebiete von G, von denen eines ganz im Innern des anderen liegt", "relation": "applies_to"}
+{"claim_id": "courant1928:findings:011", "subject": "L\u00f6sung der Differenzengleichung", "object": "L\u00f6sung der Differentialgleichung", "relation": "approximates"}
+{"claim_id": "courant1928:findings:015", "subject": "Differenzengleichung", "object": "W\u00e4rmeleitungsgleichung", "relation": "approximates"}
+{"claim_id": "crandall1983:findings:000", "subject": "viscosity solution", "object": "first-order Hamilton-Jacobi equations", "relation": "applies_to"}
+{"claim_id": "crandall1983:findings:000", "subject": "viscosity solution", "object": "strong uniqueness theorems", "relation": "establishes"}
+{"claim_id": "crandall1983:findings:000", "subject": "viscosity solution", "object": "stability theorems", "relation": "establishes"}
+{"claim_id": "crandall1983:findings:000", "subject": "viscosity solution", "object": "general existence theorems", "relation": "establishes"}
+{"claim_id": "crandall1983:findings:019", "subject": "Crandall\u2013Liggett exponential formula", "object": "Cauchy problem", "relation": "applies_to"}
+{"claim_id": "crank1947:findings:000", "subject": "Method III", "object": "Richardson's treatment", "relation": "improves_on"}
+{"claim_id": "crank1947:findings:000", "subject": "finite difference ratios", "object": "space and time derivatives", "relation": "approximates"}
+{"claim_id": "crank1947:findings:003", "subject": "Fourier-mode error analysis", "object": "Richardson's method", "relation": "applies_to"}
+{"claim_id": "crank1947:findings:003", "subject": "Fourier-mode error analysis", "object": "Method III", "relation": "applies_to"}
+{"claim_id": "crank1947:findings:003", "subject": "Fourier-mode error analysis", "object": "errors are damped in method III", "relation": "establishes"}
+{"claim_id": "crank1947:findings:004", "subject": "Method III", "object": "equation (21)", "relation": "applies_to"}
+{"claim_id": "crank1947:findings:004", "subject": "Method III", "object": "the Laplace-transform formal solution", "relation": "approximates"}
+{"claim_id": "crank1947:findings:004", "subject": "Method III", "object": "evaluating the formal solution", "relation": "improves_on"}
+{"claim_id": "crank1947:findings:004", "subject": "Method III", "object": "Richardson's method", "relation": "improves_on"}
+{"claim_id": "crank1947:findings:010", "subject": "12-step solution", "object": "8-step solution", "relation": "improves_on"}
+{"claim_id": "du2012:findings:003", "subject": "nonlocal operator equations on bounded domains", "object": "volume constraints", "relation": "requires"}
+{"claim_id": "du2012:findings:004", "subject": "nonlocal Poincar\u00e9 inequality", "object": "norm equivalence C*\u2016u\u2016_Hs \u2264 |||u||| \u2264 C^*\u2016u\u2016_Hs on V_c(\u03a9\u222a\u03a9_I)", "relation": "establishes"}
+{"claim_id": "du2012:findings:004", "subject": "norm equivalence C*\u2016u\u2016_Hs \u2264 |||u||| \u2264 C^*\u2016u\u2016_Hs on V_c(\u03a9\u222a\u03a9_I)", "object": "equivalence of the constrained energy space with H^s_c(\u03a9\u222a\u03a9_I)", "relation": "establishes"}
+{"claim_id": "du2012:findings:004", "subject": "norm equivalence C*\u2016u\u2016_Hs \u2264 |||u||| \u2264 C^*\u2016u\u2016_Hs on V_c(\u03a9\u222a\u03a9_I)", "object": "kernels bounded above and below by \u03b3*/|y-x|^{n+2s}", "relation": "requires"}
+{"claim_id": "du2012:findings:010", "subject": "discontinuous (across element boundaries) finite element spaces", "object": "the nonlocal problem", "relation": "applies_to"}
+{"claim_id": "du2012:findings:012", "subject": "boundary-constrained fractional Laplacian minimization problem (A.2)", "object": "1/2 < s < 1", "relation": "requires"}
+{"claim_id": "du2012:findings:013", "subject": "nonlocal operator L", "object": "fractional derivative operator \u2207^{2s}_\u03c9", "relation": "reduces_to"}
+{"claim_id": "du2012:findings:016", "subject": "nonlocal product rule", "object": "nonlocal advection-diffusion model", "relation": "applies_to"}
+{"claim_id": "du2012:findings:016", "subject": "nonlocal product rule", "object": "conventional advection", "relation": "reduces_to"}
+{"claim_id": "du2012:findings:016", "subject": "nonlocal product rule", "object": "conventional product rule", "relation": "reduces_to"}
+{"claim_id": "evans1991:findings:001", "subject": "Theorem 2.7", "object": "weak subsolutions and supersolutions", "relation": "applies_to"}
+{"claim_id": "evans1991:findings:004", "subject": "L\u221e contraction property", "object": "weak solutions", "relation": "applies_to"}
+{"claim_id": "harten1983:findings:003", "subject": "conditions on the coefficients of the scheme written in incremental form", "object": "TVNI scheme", "relation": "establishes"}
+{"claim_id": "harten1983:findings:005", "subject": "5-point second order accurate scheme", "object": "3-point first order accurate TVNI scheme", "relation": "extends"}
+{"claim_id": "harten1983:findings:005", "subject": "3-point first order accurate TVNI scheme", "object": "modified flux", "relation": "applies_to"}
+{"claim_id": "harten1983:findings:005", "subject": "5-point second order accurate scheme", "object": "CFL restriction", "relation": "requires"}
+{"claim_id": "harten1983:findings:011", "subject": "ROE", "object": "shock tube (Riemann) problem for a polytropic gas", "relation": "applies_to"}
+{"claim_id": "harten1983:findings:011", "subject": "Lax-Wendroff", "object": "shock tube (Riemann) problem for a polytropic gas", "relation": "applies_to"}
+{"claim_id": "harten1983:findings:011", "subject": "ULT1", "object": "shock tube (Riemann) problem for a polytropic gas", "relation": "applies_to"}
+{"claim_id": "harten1983:findings:013", "subject": "ROE", "object": "quasi 1-D nozzle problem", "relation": "applies_to"}
+{"claim_id": "harten1983:findings:013", "subject": "ULT1", "object": "quasi 1-D nozzle problem", "relation": "applies_to"}
+{"claim_id": "harten1983:findings:014", "subject": "hybrid scheme", "object": "2-D Mach 3 flow of air through a duct containing a step", "relation": "applies_to"}
+{"claim_id": "harten1983:findings:014", "subject": "ULT2", "object": "2-D Mach 3 flow of air through a duct containing a step", "relation": "applies_to"}
+{"claim_id": "harten1983:findings:017", "subject": "extended scheme", "object": "CFL restriction", "relation": "requires"}
+{"claim_id": "hastings1970:findings:000", "subject": "general construction of a Markov chain transition matrix with prescribed stationary distribution", "object": "Metropolis et al. (1953) method", "relation": "generalizes"}
+{"claim_id": "hastings1970:findings:000", "subject": "general construction of a Markov chain transition matrix with prescribed stationary distribution", "object": "Barker's (1965) method", "relation": "generalizes"}
+{"claim_id": "hastings1970:findings:005", "subject": "coordinate-wise Metropolis scheme", "object": "ordered-coordinate densities", "relation": "applies_to"}
+{"claim_id": "hastings1970:findings:005", "subject": "coordinate-wise Metropolis scheme", "object": "sampling eigenvalues of a Wishart matrix", "relation": "applies_to"}
+{"claim_id": "hastings1970:findings:005", "subject": "coordinate-wise Metropolis scheme", "object": "estimating conditional expected values of order statistics for the Wilk & Gnanadesikan probability plotting method", "relation": "applies_to"}
+{"claim_id": "hastings1970:findings:006", "subject": "importance sampling", "object": "Markov chain method", "relation": "combines_with"}
+{"claim_id": "hastings1970:findings:006", "subject": "Markov chain method", "object": "independent samples", "relation": "improves_on"}
+{"claim_id": "hastings1970:findings:008", "subject": "trigonometric H(0)", "object": "H(0) = I", "relation": "improves_on"}
+{"claim_id": "jiang1996:findings:008", "subject": "WENO-Roe-4", "object": "steady quasi-1D nozzle flow with a prescribed shock", "relation": "applies_to"}
+{"claim_id": "jiang1996:findings:008", "subject": "WENO-Roe-5", "object": "steady quasi-1D nozzle flow with a prescribed shock", "relation": "applies_to"}
+{"claim_id": "jiang1996:findings:010", "subject": "high order schemes", "object": "a typical second order TVD scheme", "relation": "improves_on"}
+{"claim_id": "jiang1996:findings:011", "subject": "WENO-LF-5-PS", "object": "shock/vortex interaction problem", "relation": "applies_to"}
+{"claim_id": "jiang1996:findings:011", "subject": "WENO-LF-5-PS", "object": "ENO-LF-4", "relation": "improves_on"}
+{"claim_id": "jiang1996:findings:011", "subject": "WENO-LF-5", "object": "ENO-LF-4", "relation": "improves_on"}
+{"claim_id": "jiang1996:findings:011", "subject": "WENO-LF-5", "object": "WENO-LF-5-PS", "relation": "improves_on"}
+{"claim_id": "kalman1960:findings:000", "subject": "Bode-Shannon representation of random processes", "object": "state-transition method", "relation": "combines_with"}
+{"claim_id": "kalman1960:findings:000", "subject": "formulation and solution method", "object": "stationary statistics", "relation": "applies_to"}
+{"claim_id": "kalman1960:findings:000", "subject": "formulation and solution method", "object": "nonstationary statistics", "relation": "applies_to"}
+{"claim_id": "kalman1960:findings:000", "subject": "formulation and solution method", "object": "infinite-memory filters", "relation": "applies_to"}
+{"claim_id": "kalman1960:findings:004", "subject": "nonlinear difference equation for the error covariance P*(t)", "object": "Wiener-Hopf equation", "relation": "improves_on"}
+{"claim_id": "kalman1960:findings:004", "subject": "optimal filter coefficients", "object": "P*(t)", "relation": "requires"}
+{"claim_id": "lax1954:findings:002", "subject": "viscous solutions U_lambda of the parabolic regularization", "object": "weak solution of the conservation law", "relation": "approximates"}
+{"claim_id": "lax1954:findings:004", "subject": "computed solution", "object": "exact discontinuous solution", "relation": "approximates"}
+{"claim_id": "lax1954:findings:022", "subject": "lemma", "object": "genuinely nonlinear equation (f_uu nonzero)", "relation": "applies_to"}
+{"claim_id": "lax1954:findings:024", "subject": "staggered difference scheme", "object": "several space variables", "relation": "generalizes"}
+{"claim_id": "lax1954:findings:024", "subject": "centered difference quotients", "object": "space derivatives", "relation": "approximates"}
+{"claim_id": "lax1954:findings:024", "subject": "forward difference quotient", "object": "time derivative", "relation": "approximates"}
+{"claim_id": "otto2001:findings:005", "subject": "O'Neill's formula", "object": "isometric submersion from the flat (M*,g*)", "relation": "applies_to"}
+{"claim_id": "shu1988:findings:001", "subject": "second-order TVD Runge-Kutta scheme", "object": "Heun's (modified Euler) method", "relation": "reduces_to"}
+{"claim_id": "shu1988:findings:002", "subject": "third-order TVD Runge-Kutta scheme", "object": "previous stage's L", "relation": "requires"}
+{"claim_id": "shu1988:findings:005", "subject": "fifth-order versions of the schemes", "object": "Burgers Riemann problem with a moving shock", "relation": "applies_to"}
+{"claim_id": "shu1988:findings:005", "subject": "conservative flux-based procedure", "object": "non-conservative version (3.18)", "relation": "improves_on"}
+{"claim_id": "shu1988:findings:005", "subject": "non-conservative version (3.18)", "object": "modification (3.16)", "relation": "requires"}
+{"claim_id": "shu1988:findings:009", "subject": "3-3-LF-ENO", "object": "two-dimensional Burgers-type problem", "relation": "applies_to"}
+{"claim_id": "shu1988:findings:009", "subject": "4-4-LF-ENO", "object": "two-dimensional Burgers-type problem", "relation": "applies_to"}
+{"claim_id": "shu1988:findings:010", "subject": "4th-order scheme", "object": "3rd-order method", "relation": "improves_on"}
+{"claim_id": "shu1988:findings:012", "subject": "3-3-EO-ENO", "object": "3-3-LF-ENO", "relation": "improves_on"}
+{"claim_id": "shu1988:findings:012", "subject": "3-3-EO-ENO", "object": "Buckley-Leverett nonconvex flux", "relation": "applies_to"}
+{"claim_id": "shu1988:findings:012", "subject": "3-3-LF-ENO", "object": "Buckley-Leverett nonconvex flux", "relation": "applies_to"}
+{"claim_id": "strang1968:findings:011", "subject": "normalized error E", "object": "schemes with the order of accuracy p, dimension d and a in common", "relation": "applies_to"}
+{"claim_id": "mallat1989:findings:011", "subject": "orthogonal wavelet representation", "object": "DOG representation", "relation": "improves_on"}
+{"claim_id": "silvestre2007:findings:000", "subject": "obstacle problem for (\u2212\u25b3)s", "object": "continuous obstacle \u03d5 with compact support", "relation": "applies_to"}
+{"claim_id": "silvestre2007:findings:008", "subject": "regularity result", "object": "integral operators Lu(x) = \u222b G(y)(u(x)\u2212u(x+y))dy", "relation": "applies_to"}
+{"claim_id": "silvestre2007:findings:008", "subject": "regularity result", "object": "u \u2208 C1,\u03b1 for every \u03b1 < s", "relation": "establishes"}
+{"claim_id": "silvestre2007:findings:008", "subject": "regularity result", "object": "G(y) \u2212 1/|y|^{n+2s} \u2208 L1(Rn)", "relation": "requires"}
+{"claim_id": "silvestre2007:findings:009", "subject": "obstacle problem for (\u2212\u25b3)^{1/2}", "object": "Signorini (thin obstacle) problem", "relation": "reduces_to"}
+{"claim_id": "kantorovich1942:findings:001", "subject": "potential translocation", "object": "function U", "relation": "requires"}
+{"claim_id": "kantorovich1942:findings:002", "subject": "the theorem", "object": "checking whether a given translocation of masses is minimal", "relation": "applies_to"}
+{"claim_id": "kantorovich1942:findings:003", "subject": "minimal translocation work W(\u03a6, \u03a6\u2032)", "object": "space of mass distributions", "relation": "applies_to"}
+{"claim_id": "kantorovich1942:findings:004", "subject": "the theorem", "object": "levelling a land area given surfaces z = f(x, y) and z = f1(x, y) of equal integral and the cost of transporting 1 m3 of earth", "relation": "applies_to"}
+{"claim_id": "verlet1967:findings:008", "subject": "PY II equation", "object": "Kihara potential", "relation": "combines_with"}
+{"claim_id": "verlet1967:findings:010", "subject": "Zwanzig-Mountain expressions", "object": "infinite-frequency bulk and shear moduli K_inf and G_inf", "relation": "applies_to"}
+{"claim_id": "julier2004:findings:001", "subject": "UT", "object": "polar-to-Cartesian problem", "relation": "applies_to"}
+{"claim_id": "julier2004:findings:001", "subject": "UT mean", "object": "true transformed mean", "relation": "approximates"}
+{"claim_id": "julier2004:findings:002", "subject": "UT", "object": "matrix square root", "relation": "requires"}
+{"claim_id": "julier2004:findings:002", "subject": "UT", "object": "outer products", "relation": "requires"}
+{"claim_id": "julier2004:findings:004", "subject": "unscented filter", "object": "EKF", "relation": "improves_on"}
+{"claim_id": "julier2004:findings:004", "subject": "unscented filter", "object": "reentry-vehicle tracking problem with radar range/bearing measurements", "relation": "applies_to"}
+{"claim_id": "julier2004:findings:005", "subject": "UT", "object": "conditional mean", "relation": "approximates"}
+{"claim_id": "julier2004:findings:005", "subject": "UT", "object": "EKF", "relation": "improves_on"}
+{"claim_id": "alpert1993:findings:000", "subject": "multiwavelet bases", "object": "integral operator C whose kernel is smooth except along a finite number of singular bands", "relation": "applies_to"}
+{"claim_id": "alpert1993:findings:000", "subject": "O(n log2 n) algorithm", "object": "second-kind integral equations", "relation": "applies_to"}
+{"claim_id": "ambrosio2004:findings:000", "subject": "commutator estimate", "object": "BV spatial regularity", "relation": "requires"}
+{"claim_id": "ambrosio2004:findings:000", "subject": "commutator estimate", "object": "D\u00b7b_t absolutely continuous", "relation": "requires"}
+{"claim_id": "ambrosio2004:findings:002", "subject": "Theorem 3.5", "object": "renormalization property", "relation": "establishes"}
+{"claim_id": "ambrosio2004:findings:007", "subject": "Theorem 5.4", "object": "eta_x is a Dirac mass for L^d-a.e. x", "relation": "establishes"}
+{"claim_id": "ambrosio2004:findings:010", "subject": "existence of a regular Lagrangian flow", "object": "bounded vector fields b that are BV_loc in space with finite integral of the L^infty norm of the negative part of div b_t", "relation": "requires"}
+{"claim_id": "ambrosio2004:findings:011", "subject": "Theorem 6.4", "object": "uniqueness of regular Lagrangian flows", "relation": "establishes"}
+{"claim_id": "ambrosio2004:findings:011", "subject": "Theorem 6.4", "object": "(i) and (ii) in Theorem 6.2", "relation": "requires"}
+{"claim_id": "arnoldi1951:findings:006", "subject": "Galerkin variation", "object": "Lanczos procedure", "relation": "improves_on"}
+{"claim_id": "arnoldi1951:findings:006", "subject": "Galerkin variation", "object": "eigenvalue problem", "relation": "applies_to"}
+{"claim_id": "arnoldi1951:findings:006", "subject": "Galerkin variation", "object": "reversed polynomials", "relation": "requires"}
+{"claim_id": "arnoldi1951:findings:007", "subject": "generated orthogonal functions", "object": "normal modes", "relation": "approximates"}
+{"claim_id": "ascher1995:findings:002", "subject": "SBDF", "object": "second-order methods", "relation": "improves_on"}
+{"claim_id": "ascher1995:findings:004", "subject": "SBDF", "object": "CNLF", "relation": "improves_on"}
+{"claim_id": "ascher1995:findings:004", "subject": "SBDF", "object": "CNAB", "relation": "improves_on"}
+{"claim_id": "ascher1995:findings:004", "subject": "CNLF", "object": "SBDF", "relation": "improves_on"}
+{"claim_id": "ascher1995:findings:004", "subject": "CNLF", "object": "CNAB", "relation": "improves_on"}
+{"claim_id": "ascher1995:findings:006", "subject": "third-order SBDF", "object": "third-order IMEX family", "relation": "specializes"}
+{"claim_id": "ascher1995:findings:006", "subject": "third-order SBDF", "object": "third-order IMEX schemes", "relation": "improves_on"}
+{"claim_id": "ascher1995:findings:006", "subject": "third-order SBDF", "object": "k < 0.62 h/a", "relation": "requires"}
+{"claim_id": "ascher1995:findings:008", "subject": "fourth-order SBDF", "object": "k <= 0.52 h", "relation": "requires"}
+{"claim_id": "ascher1995:findings:009", "subject": "CNLF", "object": "fourth-order SBDF", "relation": "improves_on"}
+{"claim_id": "ascher1995:findings:009", "subject": "second-order SBDF", "object": "fourth-order SBDF", "relation": "improves_on"}
+{"claim_id": "ascher1995:findings:011", "subject": "CNLF", "object": "SBDF", "relation": "improves_on"}
+{"claim_id": "ascher1995:findings:013", "subject": "Fourier sine collocation", "object": "Burgers equation", "relation": "applies_to"}
+{"claim_id": "ascher1995:findings:013", "subject": "MCNAB", "object": "CNAB", "relation": "improves_on"}
+{"claim_id": "ascher1995:findings:014", "subject": "Chebyshev pseudospectral collocation", "object": "Burgers equation", "relation": "applies_to"}
+{"claim_id": "ascher1995:findings:015", "subject": "MCNAB", "object": "CNAB", "relation": "improves_on"}
+{"claim_id": "ascher1995:findings:015", "subject": "SBDF", "object": "CNAB", "relation": "improves_on"}
+{"claim_id": "ascher1995:findings:015", "subject": "third-order SBDF", "object": "CNAB", "relation": "improves_on"}
+{"claim_id": "ascher1995:findings:016", "subject": "CNAB", "object": "undesirably small time steps", "relation": "requires"}
+{"claim_id": "ascher1995:findings:016", "subject": "CNLF", "object": "undesirably small time steps", "relation": "requires"}
+{"claim_id": "ascher1995:findings:017", "subject": "SBDF", "object": "CNAB", "relation": "improves_on"}
+{"claim_id": "ascher1995:findings:017", "subject": "SBDF", "object": "CNLF", "relation": "improves_on"}
+{"claim_id": "ascher1995:findings:017", "subject": "MCNAB", "object": "CNAB", "relation": "improves_on"}
+{"claim_id": "ascher1995:findings:017", "subject": "MCNAB", "object": "CNLF", "relation": "improves_on"}
+{"claim_id": "ascher1995:findings:018", "subject": "SBDF", "object": "CNLF", "relation": "improves_on"}
+{"claim_id": "ascher1995:findings:018", "subject": "MCNAB", "object": "CNLF", "relation": "improves_on"}
+{"claim_id": "barles1991:findings:000", "subject": "monotone, stable and consistent approximation scheme", "object": "viscosity solution", "relation": "approximates"}
+{"claim_id": "barles1991:findings:000", "subject": "monotone, stable and consistent approximation scheme", "object": "comparison principle for the limiting equation", "relation": "requires"}
+{"claim_id": "barles1991:findings:000", "subject": "monotone, stable and consistent approximation scheme", "object": "fully nonlinear second-order elliptic or parabolic, possibly degenerate, PDE", "relation": "applies_to"}
+{"claim_id": "barnes1986:findings:000", "subject": "method of directly calculating the force on N bodies", "object": "tree-structured hierarchical subdivision of space into cubic cells", "relation": "requires"}
+{"claim_id": "barnes1986:findings:005", "subject": "our technique", "object": "direct-summation force calculation", "relation": "improves_on"}
+{"claim_id": "barnes1986:findings:007", "subject": "rigorous error analysis of the force-calculation algorithm", "object": "unique, well-characterized tree structure", "relation": "requires"}
+{"claim_id": "barnes1986:findings:008", "subject": "boxing algorithm", "object": "systems with arbitrarily complicated geometry", "relation": "applies_to"}
+{"claim_id": "berger1984:findings:002", "subject": "adaptive mesh refinement", "object": "the one-dimensional Sod shock tube problem", "relation": "applies_to"}
+{"claim_id": "berger1984:findings:002", "subject": "adaptive mesh refinement", "object": "two-step Lax-Wendroff", "relation": "combines_with"}
+{"claim_id": "berger1984:findings:002", "subject": "adaptive mesh refinement", "object": "uniform fine grid calculation", "relation": "improves_on"}
+{"claim_id": "berger1984:findings:004", "subject": "mesh refinement", "object": "uniform fine grid computation", "relation": "improves_on"}
+{"claim_id": "berger1984:findings:005", "subject": "mesh refinement computation", "object": "uniform fine grid", "relation": "improves_on"}
+{"claim_id": "berger1984:findings:005", "subject": "mesh refinement computation", "object": "2-D rotating cone problem", "relation": "applies_to"}
+{"claim_id": "berger1984:findings:006", "subject": "mesh refinement computations", "object": "coarse grid computation", "relation": "improves_on"}
+{"claim_id": "berger1984:findings:007", "subject": "mesh refinement calculation", "object": "uniform fine grid", "relation": "improves_on"}
+{"claim_id": "berger1984:findings:007", "subject": "mesh refinement calculation", "object": "2-D inviscid Burgers equation", "relation": "applies_to"}
+{"claim_id": "berger1984:findings:010", "subject": "Richardson estimate", "object": "nonsmooth solutions", "relation": "applies_to"}
+{"claim_id": "brandt1977:findings:007", "subject": "weighted Jacobi", "object": "Gauss-Seidel relaxation", "relation": "improves_on"}
+{"claim_id": "brandt1977:findings:007", "subject": "Gauss-Seidel relaxation", "object": "13-point biharmonic operator", "relation": "applies_to"}
+{"claim_id": "brandt1977:findings:007", "subject": "weighted Jacobi", "object": "13-point biharmonic operator", "relation": "applies_to"}
+{"claim_id": "brandt1977:findings:007", "subject": "splitting into AV = F, AU = V", "object": "alternating Gauss-Seidel sweeps", "relation": "combines_with"}
+{"claim_id": "brandt1977:findings:009", "subject": "CS mode", "object": "FAS mode", "relation": "improves_on"}
+{"claim_id": "brandt1977:findings:010", "subject": "simple function of the smoothing factor p and mesh-size ratio", "object": "multi-grid convergence factor", "relation": "approximates"}
+{"claim_id": "brandt1977:findings:016", "subject": "equations of the form aU_xx + cU_yy with a >> c", "object": "line relaxation", "relation": "requires"}
+{"claim_id": "brandt1977:findings:016", "subject": "the biharmonic equation", "object": "weighting schemes", "relation": "requires"}
+{"claim_id": "brandt1977:findings:020", "subject": "local mode analysis", "object": "nonuniform grids", "relation": "applies_to"}
+{"claim_id": "brandt1977:findings:020", "subject": "multi-grid", "object": "nonuniform grids", "relation": "applies_to"}
+{"claim_id": "brandt1977:findings:023", "subject": "optimal adaptive discretization", "object": "singularly perturbed one-dimensional problem with boundary-layer resolution", "relation": "applies_to"}
+{"claim_id": "brandt1977:findings:025", "subject": "optimal adaptive mesh-spacing derived from the optimization equations", "object": "E ~ W^{-p/d}", "relation": "establishes"}
+{"claim_id": "brandt1977:findings:025", "subject": "optimal adaptive mesh-spacing derived from the optimization equations", "object": "two-dimensional Poisson equation near a boundary corner", "relation": "applies_to"}
+{"claim_id": "brandt1977:findings:029", "subject": "nontrivial weighting", "object": "injection", "relation": "improves_on"}
+{"claim_id": "brandt1977:findings:030", "subject": "residual weighting (A.12)", "object": "line relaxation", "relation": "combines_with"}
+{"claim_id": "brandt1977:findings:030", "subject": "convergence factors smaller than 0.7", "object": "residual weighting (A.12)", "relation": "requires"}
+{"claim_id": "brandt1977:findings:030", "subject": "convergence factors smaller than 0.7", "object": "line relaxation", "relation": "requires"}
+{"claim_id": "brandt1977:findings:032", "subject": "Gauss-Seidel relaxation", "object": "Poisson equation", "relation": "applies_to"}
+{"claim_id": "brandt1977:findings:033", "subject": "criterion (A.15)", "object": "5-point Poisson equation", "relation": "applies_to"}
+{"claim_id": "brandt1977:findings:037", "subject": "multi-grid", "object": "correct forms of the stopping criteria", "relation": "requires"}
+{"claim_id": "brandt1977:findings:037", "subject": "multi-grid", "object": "basic rules of interpolation", "relation": "requires"}
+{"claim_id": "brenier1991:findings:003", "subject": "polar factorization", "object": "polar factorization of real matrices", "relation": "generalizes"}
+{"claim_id": "brenier1991:findings:003", "subject": "polar factorization", "object": "Helmholtz decomposition of vector fields", "relation": "generalizes"}
+{"claim_id": "brenier1991:findings:003", "subject": "polar factorization", "object": "nondecreasing rearrangements of real-valued functions", "relation": "generalizes"}
+{"claim_id": "butcher1964:findings:003", "subject": "A(2v)", "object": "B(2v)", "relation": "requires"}
+{"claim_id": "butcher1964:findings:003", "subject": "A(2v)", "object": "C(v)", "relation": "requires"}
+{"claim_id": "butcher1964:findings:003", "subject": "A(2v)", "object": "D(v)", "relation": "requires"}
+{"claim_id": "butcher1964:findings:003", "subject": "C(v)", "object": "D(v)", "relation": "requires"}
+{"claim_id": "butcher1964:findings:003", "subject": "D(v)", "object": "C(v)", "relation": "requires"}
+{"claim_id": "butcher1964:findings:003", "subject": "C(v)", "object": "A(2v)", "relation": "requires"}
+{"claim_id": "butcher1964:findings:003", "subject": "D(v)", "object": "A(2v)", "relation": "requires"}
+{"claim_id": "butcher1964:findings:007", "subject": "v = 3 process", "object": "y' = y, y(0) = 1", "relation": "applies_to"}
+{"claim_id": "butcher1964:findings:008", "subject": "iteration (13)", "object": "Lipschitz condition", "relation": "requires"}
+{"claim_id": "butcher1964:findings:008", "subject": "iteration (13)", "object": "|h| < 1/(La)", "relation": "requires"}
+{"claim_id": "butcher1964:findings:008", "subject": "iteration (13)", "object": "stage equations of a non-explicit process", "relation": "applies_to"}
+{"claim_id": "cheng1999:findings:001", "subject": "diagonal exponential translation scheme", "object": "fast rotation-based schemes", "relation": "improves_on"}
+{"claim_id": "cheng1999:findings:002", "subject": "symmetry considerations", "object": "multipole-to-local translations", "relation": "applies_to"}
+{"claim_id": "cheng1999:findings:006", "subject": "adaptive scheme", "object": "direct calculation", "relation": "improves_on"}
+{"claim_id": "cheng1999:findings:008", "subject": "FMM", "object": "direct calculation", "relation": "improves_on"}
+{"claim_id": "cockburn1989:findings:000", "subject": "TVB discontinuous Galerkin finite element methods", "object": "scalar one-dimensional conservation laws", "relation": "applies_to"}
+{"claim_id": "cockburn1989:findings:000", "subject": "TVB discontinuous Galerkin finite element methods", "object": "TVBM (total variation bounded in the means)", "relation": "establishes"}
+{"claim_id": "cockburn1989:findings:000", "subject": "TVB discontinuous Galerkin finite element methods", "object": "TVB", "relation": "establishes"}
+{"claim_id": "colella1984:findings:002", "subject": "monotonicity-limited slope", "object": "average slope", "relation": "improves_on"}
+{"claim_id": "colella1984:findings:004", "subject": "detection algorithm", "object": "density interpolation", "relation": "applies_to"}
+{"claim_id": "colella1984:findings:004", "subject": "detection algorithm", "object": "contact discontinuities", "relation": "applies_to"}
+{"claim_id": "colella1984:findings:006", "subject": "monotonicity constraints", "object": "pressure profile", "relation": "applies_to"}
+{"claim_id": "colella1984:findings:009", "subject": "Lagrangian PPM", "object": "extremely strong isolated planar shock in a polytropic gas with y = 5/3", "relation": "applies_to"}
+{"claim_id": "colella1984:findings:012", "subject": "Godunov calculation", "object": "iterations in solving each Riemann problem", "relation": "requires"}
+{"claim_id": "colella1984:findings:014", "subject": "single-step Eulerian PPM", "object": "artificial viscosity", "relation": "requires"}
+{"claim_id": "colella1984:findings:014", "subject": "MacCormack's method", "object": "artificial viscosity", "relation": "requires"}
+{"claim_id": "colella1984:findings:014", "subject": "PPM", "object": "MacCormack's method", "relation": "improves_on"}
+{"claim_id": "colella1984:findings:016", "subject": "pressure-steepness flattening", "object": "dissipative flux", "relation": "combines_with"}
+{"claim_id": "colella1984:findings:016", "subject": "simple dissipation scheme", "object": "single-step Eulerian calculations", "relation": "applies_to"}
+{"claim_id": "colella1984:findings:017", "subject": "flattening", "object": "one-dimensional Lagrangian calculations", "relation": "applies_to"}
+{"claim_id": "coppersmith1990:findings:000", "subject": "new method for accelerating matrix multiplication", "object": "Strassen's ideas", "relation": "extends"}
+{"claim_id": "coppersmith1990:findings:000", "subject": "new method for accelerating matrix multiplication", "object": "Salem-Spencer Theorem", "relation": "requires"}
+{"claim_id": "coppersmith1990:findings:000", "subject": "new method for accelerating matrix multiplication", "object": "basic trilinear form which is not a matrix product", "relation": "requires"}
+{"claim_id": "coppersmith1990:findings:000", "subject": "matrix exponent of 2.376", "object": "Strassen's 2.479", "relation": "improves_on"}
+{"claim_id": "coppersmith1990:findings:001", "subject": "easy-case construction", "object": "modified Strassen algorithm", "relation": "requires"}
+{"claim_id": "coppersmith1990:findings:001", "subject": "easy-case construction", "object": "Salem-Spencer hashing and pruning argument", "relation": "combines_with"}
+{"claim_id": "coppersmith1990:findings:001", "subject": "easy-case construction", "object": "omega <= log8(4000127) < 2.40364", "relation": "establishes"}
+{"claim_id": "coppersmith1990:findings:003", "subject": "tensor square of Construction (10)", "object": "exponent 3tau < 2.375477", "relation": "establishes"}
+{"claim_id": "crandall1984:findings:006", "subject": "Theorem 2.1", "object": "comparison estimate sup(u-v)+ <= sup(f-g)+", "relation": "establishes"}
+{"claim_id": "crandall1984:findings:006", "subject": "Theorem 2.1", "object": "||u - v|| <= ||f - g|| in the sup norm on bounded continuous functions", "relation": "establishes"}
+{"claim_id": "crandall1984:findings:006", "subject": "comparison estimate sup(u-v)+ <= sup(f-g)+", "object": "bounded viscosity solutions u, v of u + H(Du) = f and v + H(Dv) = g on R^n", "relation": "applies_to"}
+{"claim_id": "crandall1984:findings:006", "subject": "comparison estimate sup(u-v)+ <= sup(f-g)+", "object": "f, g uniformly continuous", "relation": "requires"}
+{"claim_id": "crandall1984:findings:012", "subject": "the authors", "object": "A is m-accretive on X", "relation": "establishes"}
+{"claim_id": "dahlquist1963:findings:004", "subject": "trapezoidal rule", "object": "A-stable linear multistep method", "relation": "specializes"}
+{"claim_id": "dahlquist1963:findings:005", "subject": "attaining p = 2 with the minimal error constant", "object": "r(z)/s(z) = 2/z", "relation": "requires"}
+{"claim_id": "dahlquist1963:findings:007", "subject": "trapezoidal integration", "object": "Richardson extrapolation", "relation": "combines_with"}
+{"claim_id": "dahlquist1963:findings:012", "subject": "Richardson extrapolation", "object": "trapezoidal formula", "relation": "applies_to"}
+{"claim_id": "dahlquist1963:findings:012", "subject": "elimination", "object": "iteration", "relation": "combines_with"}
+{"claim_id": "daubechies1988:findings:001", "subject": "the construction", "object": "orthonormal basis", "relation": "establishes"}
+{"claim_id": "daubechies1988:findings:002", "subject": "one-to-one correspondence between orthonormal wavelet bases and discrete multiresolution decompositions", "object": "regularity condition", "relation": "requires"}
+{"claim_id": "daubechies1988:findings:003", "subject": "Mallat's algorithm", "object": "Laplacian pyramid scheme", "relation": "improves_on"}
+{"claim_id": "daubechies1988:findings:018", "subject": "the construction", "object": "orthonormal bases of compactly supported wavelets with an arbitrarily high number of zero moments", "relation": "establishes"}
+{"claim_id": "duane1987:findings:000", "subject": "hybrid Monte Carlo Markov process", "object": "detailed balance", "relation": "establishes"}
+{"claim_id": "duane1987:findings:001", "subject": "leapfrog integrator", "object": "exact integration of Hamilton's equations", "relation": "approximates"}
+{"claim_id": "duane1987:findings:007", "subject": "molecular dynamics step", "object": "conjugate gradient inversion", "relation": "requires"}
+{"claim_id": "evensen1994:findings:010", "subject": "assimilation procedure", "object": "full extended Kalman filter", "relation": "improves_on"}
+{"claim_id": "evensen1994:findings:012", "subject": "Monte Carlo approach", "object": "storage of O(100) model state vectors", "relation": "requires"}
+{"claim_id": "evensen1994:findings:012", "subject": "Monte Carlo approach", "object": "CPU of O(100) model forecasts", "relation": "requires"}
+{"claim_id": "evensen1994:findings:012", "subject": "extended Kalman filter", "object": "2n model integrations", "relation": "requires"}
+{"claim_id": "evensen1994:findings:012", "subject": "extended Kalman filter", "object": "storage of an n^2 error covariance matrix", "relation": "requires"}
+{"claim_id": "evensen1994:findings:013", "subject": "updating every ensemble member with the Kalman gain", "object": "P^a = (I - KH)P^f", "relation": "establishes"}
+{"claim_id": "frigo2005:findings:000", "subject": "FFTW", "object": "other publicly available codes", "relation": "improves_on"}
+{"claim_id": "frigo2005:findings:002", "subject": "impatient mode", "object": "full planner", "relation": "improves_on"}
+{"claim_id": "frigo2005:findings:004", "subject": "indirect plans", "object": "large out-of-place DFTs", "relation": "applies_to"}
+{"claim_id": "frigo2005:findings:005", "subject": "scheduling phase of the codelet generator genfft", "object": "cache-oblivious algorithm theory", "relation": "motivated_by"}
+{"claim_id": "frigo2005:findings:006", "subject": "real DFT", "object": "discrete Hartley transform", "relation": "reduces_to"}
+{"claim_id": "frigo2005:findings:006", "subject": "DHT variant of Rader's algorithm", "object": "prime-size real-data transforms", "relation": "applies_to"}
+{"claim_id": "frigo2005:findings:007", "subject": "type-IV trigonometric transforms", "object": "equal-length real-input DFT", "relation": "reduces_to"}
+{"claim_id": "frigo2005:findings:008", "subject": "complex DFT", "object": "pair of real DFTs computed in parallel", "relation": "reduces_to"}
+{"claim_id": "frigo2005:findings:008", "subject": "FFTW's SIMD scheme", "object": "DFTs of any size", "relation": "applies_to"}
+{"claim_id": "gelfand1990:findings:005", "subject": "Gibbs Sampler", "object": "pump-failure data", "relation": "applies_to"}
+{"claim_id": "gelfand1990:findings:005", "subject": "exchangeable Poisson conjugate hierarchical model", "object": "pump-failure data", "relation": "applies_to"}
+{"claim_id": "gelfand1990:findings:005", "subject": "marginal posterior densities computed with m = 10 and m = 100", "object": "exact densities", "relation": "approximates"}
+{"claim_id": "geman1984:findings:001", "subject": "Gibbs Sampler", "object": "temperature schedule T(t) > NA/log t", "relation": "requires"}
+{"claim_id": "geman1984:findings:008", "subject": "four-state line process", "object": "boundary finding", "relation": "applies_to"}
+{"claim_id": "geman1984:findings:010", "subject": "Theorem C (Ergodicity)", "object": "every site is visited within each block of tau steps", "relation": "requires"}
+{"claim_id": "geman1984:findings:011", "subject": "parallel version of the Gibbs Sampler", "object": "serial VAX 780 implementation", "relation": "improves_on"}
+{"claim_id": "george1973:findings:001", "subject": "nested dissection numbering of the mesh", "object": "LDLT factorization of A", "relation": "applies_to"}
+{"claim_id": "george1973:findings:004", "subject": "Lemma 5.1", "object": "arbitrary ordering of the regular n x n mesh", "relation": "applies_to"}
+{"claim_id": "george1973:findings:009", "subject": "nested dissection ordering", "object": "row by row numbering", "relation": "improves_on"}
+{"claim_id": "george1973:findings:010", "subject": "upper bound results", "object": "regular unit cube mesh of cuboid elements", "relation": "applies_to"}
+{"claim_id": "gillespie1977:findings:002", "subject": "stochastic simulation program", "object": "N + 2M + 1 principal stored variables", "relation": "requires"}
+{"claim_id": "golub1965:findings:000", "subject": "two-stage scheme", "object": "previously known methods", "relation": "improves_on"}
+{"claim_id": "golub1965:findings:002", "subject": "Lanczos-type algorithm", "object": "reorthogonalization", "relation": "requires"}
+{"claim_id": "golub1965:findings:003", "subject": "singular values of J", "object": "eigenvalues of the 2n X 2n tridiagonal matrix T", "relation": "reduces_to"}
+{"claim_id": "golub1965:findings:003", "subject": "singular values of J", "object": "eigenvalues of the real symmetric positive semi-definite tridiagonal matrix K", "relation": "reduces_to"}
+{"claim_id": "golub1965:findings:005", "subject": "eigenvector computation", "object": "tridiagonal K", "relation": "applies_to"}
+{"claim_id": "golub1965:findings:005", "subject": "eigenvector computation", "object": "Gaussian elimination on K - lambda I without pivotal interchanges", "relation": "requires"}
+{"claim_id": "greengard1991:findings:004", "subject": "two-dimensional Fortran implementation", "object": "p^d = 8^2 terms in the Hermite and Taylor expansions", "relation": "requires"}
+{"claim_id": "greengard1991:findings:006", "subject": "fast algorithm", "object": "direct evaluation", "relation": "improves_on"}
+{"claim_id": "greengard1991:findings:009", "subject": "semicontinuous Gauss transform", "object": "standard Gauss transform algorithm", "relation": "improves_on"}
+{"claim_id": "halko2011:findings:000", "subject": "randomized algorithms", "object": "classical algorithms", "relation": "improves_on"}
+{"claim_id": "halko2011:findings:001", "subject": "randomized techniques", "object": "classical algorithms", "relation": "improves_on"}
+{"claim_id": "halko2011:findings:007", "subject": "power/subspace iteration variant (Algorithm 4.3)", "object": "basic randomized range finder", "relation": "improves_on"}
+{"claim_id": "halko2011:findings:012", "subject": "Nystrom approximation", "object": "positive semidefinite input matrices", "relation": "applies_to"}
+{"claim_id": "halko2011:findings:012", "subject": "Nystrom approximation", "object": "QQ*A", "relation": "improves_on"}
+{"claim_id": "halko2011:findings:016", "subject": "randomized scheme", "object": "matrices with fast matrix\u2013vector products", "relation": "applies_to"}
+{"claim_id": "halko2011:findings:016", "subject": "q power iterations", "object": "randomized scheme", "relation": "improves_on"}
+{"claim_id": "halko2011:findings:023", "subject": "SRFT", "object": "classical techniques", "relation": "improves_on"}
+{"claim_id": "halko2011:findings:023", "subject": "standard Gaussian test matrix", "object": "classical methods", "relation": "improves_on"}
+{"claim_id": "halko2011:findings:031", "subject": "Corollary 10.10", "object": "Gaussian power scheme", "relation": "applies_to"}
+{"claim_id": "halko2011:findings:033", "subject": "Theorem 11.2", "object": "SRFT error bounds", "relation": "establishes"}
+{"claim_id": "harten1983b:findings:005", "subject": "Osher's scheme", "object": "entropy condition", "relation": "establishes"}
+{"claim_id": "harten1983b:findings:005", "subject": "stationary shock", "object": "intermediate state", "relation": "requires"}
+{"claim_id": "harten1983b:findings:008", "subject": "single-intermediate-state approximate Riemann solver", "object": "lower and upper signal-speed bounds aL and aR", "relation": "requires"}
+{"claim_id": "harten1983b:findings:008", "subject": "Jensen's inequality", "object": "entropy inequality", "relation": "establishes"}
+{"claim_id": "harten1983b:findings:012", "subject": "collisionless Boltzmann equation", "object": "conservation law", "relation": "approximates"}
+{"claim_id": "harten1983b:findings:012", "subject": "Boltzmann-type schemes", "object": "\u03c4Q \u2264 \u0394", "relation": "requires"}
+{"claim_id": "harten1983b:findings:012", "subject": "Boltzmann-type schemes", "object": "Steger-Warming scheme", "relation": "reduces_to"}
+{"claim_id": "harten1983b:findings:012", "subject": "Steger-Warming scheme", "object": "CFL condition", "relation": "requires"}
+{"claim_id": "harten1983b:findings:014", "subject": "van Leer's split-flux scheme", "object": "the Euler equations", "relation": "applies_to"}
+{"claim_id": "harten1987:findings:001", "subject": "ENO schemes", "object": "CFL restriction of 1", "relation": "requires"}
+{"claim_id": "harten1987:findings:002", "subject": "crude entropy correction", "object": "entropy solution", "relation": "approximates"}
+{"claim_id": "harten1994:findings:001", "subject": "decoding of the truncated multiresolution representation", "object": "original fine-grid data", "relation": "approximates"}
+{"claim_id": "harten1994:findings:002", "subject": "multiresolution algorithm", "object": "periodic Burgers problem", "relation": "applies_to"}
+{"claim_id": "harten1994:findings:002", "subject": "multiresolution algorithm", "object": "first-order Roe flux", "relation": "combines_with"}
+{"claim_id": "harten1994:findings:002", "subject": "multiresolution algorithm", "object": "second-order Lax\u2013Wendroff flux", "relation": "combines_with"}
+{"claim_id": "harten1994:findings:005", "subject": "SENO", "object": "ENO schemes", "relation": "improves_on"}
+{"claim_id": "harten1994:findings:012", "subject": "two-cell shock", "object": "ENO fluxes", "relation": "requires"}
+{"claim_id": "harten1994:findings:012", "subject": "smeared contact discontinuity", "object": "ENO fluxes", "relation": "requires"}
+{"claim_id": "jiang2000:findings:000", "subject": "WENO scheme", "object": "Hamilton\u2013Jacobi equations", "relation": "applies_to"}
+{"claim_id": "jiang2000:findings:000", "subject": "WENO scheme", "object": "third order ENO scheme", "relation": "extends"}
+{"claim_id": "jiang2000:findings:000", "subject": "WENO scheme", "object": "third order ENO scheme", "relation": "improves_on"}
+{"claim_id": "jiang2000:findings:003", "subject": "WENO-RF", "object": "ENO-RF", "relation": "improves_on"}
+{"claim_id": "jiang2000:findings:006", "subject": "ENO-RF", "object": "2D nonconvex Riemann problem", "relation": "applies_to"}
+{"claim_id": "jiang2000:findings:006", "subject": "WENO-RF", "object": "2D nonconvex Riemann problem", "relation": "applies_to"}
+{"claim_id": "jiang2000:findings:008", "subject": "WENO-LF", "object": "ENO-LF", "relation": "improves_on"}
+{"claim_id": "jiang2000:findings:008", "subject": "WENO-LF", "object": "shape-from-shading problem", "relation": "applies_to"}
+{"claim_id": "jiang2000:findings:009", "subject": "WENO scheme", "object": "ENO schemes", "relation": "improves_on"}
+{"claim_id": "lanczos1950:findings:000", "subject": "S-expansion", "object": "Liouville-Neumann-type series", "relation": "improves_on"}
+{"claim_id": "lanczos1950:findings:009", "subject": "minimization process", "object": "two correction terms", "relation": "requires"}
+{"claim_id": "lanczos1950:findings:016", "subject": "minimized iterations", "object": "vibrating membrane kernel", "relation": "applies_to"}
+{"claim_id": "lanczos1950:findings:016", "subject": "Legendre polynomials renormalized to the range 0 to 1", "object": "Jacobi polynomials G_k(p,q;x)", "relation": "specializes"}
+{"claim_id": "lanczos1950:findings:017", "subject": "minimized iterations", "object": "even Jacobi polynomials G_k(p,q;x^2) with p=q=1/2", "relation": "reduces_to"}
+{"claim_id": "lanczos1950:findings:017", "subject": "minimized iterations", "object": "the even modes of the vibrating string", "relation": "applies_to"}
+{"claim_id": "lanczos1950:findings:017", "subject": "the zeros of the q_i polynomials", "object": "eigenvalues", "relation": "approximates"}
+{"claim_id": "lanczos1950:findings:018", "subject": "orthogonal functions of the minimized iterations", "object": "Jacobi polynomials G_k(p,q;x) with p=q=3/2", "relation": "reduces_to"}
+{"claim_id": "lanczos1950:findings:018", "subject": "minimized iterations", "object": "odd modes of the vibrating string", "relation": "applies_to"}
+{"claim_id": "lanczos1950:findings:018", "subject": "the zeros of the q_i polynomials", "object": "eigenvalues", "relation": "approximates"}
+{"claim_id": "lanczos1950:findings:019", "subject": "interpolation variant that iterates with the differential operator itself and avoids all integrations", "object": "lateral vibrations of a uniform bar clamped at both ends", "relation": "applies_to"}
+{"claim_id": "lanczos1950:findings:020", "subject": "Milne's trigonometric scheme", "object": "plain iteration method", "relation": "improves_on"}
+{"claim_id": "lanczos1950:findings:021", "subject": "correction factor sin(h/2 mu_i)/(h/2 mu_i)", "object": "bar eigenvalues of section IX", "relation": "applies_to"}
+{"claim_id": "lanczos1950:findings:021", "subject": "correction factor sin(h/2 mu_i)/(h/2 mu_i)", "object": "solutions of the stated asymptotic form", "relation": "requires"}
+{"claim_id": "lax1956:findings:000", "subject": "C(\u0394t)", "object": "linear initial value problem", "relation": "approximates"}
+{"claim_id": "lax1956:findings:002", "subject": "Von Neumann necessary condition for stability", "object": "constant-coefficient problems treated by Fourier series", "relation": "applies_to"}
+{"claim_id": "lax1956:findings:003", "subject": "corollary", "object": "Von Neumann condition", "relation": "establishes"}
+{"claim_id": "lax1956:findings:007", "subject": "staggered fluid-dynamics scheme (33)", "object": "wave equation", "relation": "applies_to"}
+{"claim_id": "lax1956:findings:007", "subject": "staggered fluid-dynamics scheme (33)", "object": "c\u0394t/\u0394x \u2264 1", "relation": "requires"}
+{"claim_id": "lax1956:findings:011", "subject": "Section 16 criterion", "object": "Du Fort\u2013Frankel equations", "relation": "applies_to"}
+{"claim_id": "lax1956:findings:012", "subject": "|C(\u0394t)| \u2264 1 + A\u0394t", "object": "explicit two-level schemes", "relation": "applies_to"}
+{"claim_id": "liu1994:findings:003", "subject": "r=3 scheme", "object": "Burgers' equation", "relation": "applies_to"}
+{"claim_id": "liu1994:findings:006", "subject": "r=3 scheme", "object": "Euler equations of gas dynamics", "relation": "applies_to"}
+{"claim_id": "mccann1997:findings:000", "subject": "displacement interpolation", "object": "Brenier's theorem", "relation": "requires"}
+{"claim_id": "mccann1997:findings:000", "subject": "displacement interpolation", "object": "absolutely continuous probability measures on R^d", "relation": "applies_to"}
+{"claim_id": "mccann1997:findings:001", "subject": "displacement interpolant rho_t", "object": "convex structure on P_ac(R^d)", "relation": "establishes"}
+{"claim_id": "mccann1997:findings:005", "subject": "Brunn-Minkowski inequality", "object": "displacement convexity results", "relation": "specializes"}
+{"claim_id": "meijerink1977:findings:001", "subject": "symmetric incomplete decomposition A = LL^T - R", "object": "symmetric M-matrices", "relation": "applies_to"}
+{"claim_id": "meijerink1977:findings:001", "subject": "symmetric incomplete decomposition A = LL^T - R", "object": "symmetric zero-pattern P", "relation": "requires"}
+{"claim_id": "meijerink1977:findings:003", "subject": "incomplete LU-decomposition", "object": "M-matrix", "relation": "applies_to"}
+{"claim_id": "meijerink1977:findings:004", "subject": "incomplete LU-decomposition", "object": "Jacobi method", "relation": "generalizes"}
+{"claim_id": "meijerink1977:findings:004", "subject": "incomplete LU-decomposition", "object": "Gauss-Seidel method", "relation": "generalizes"}
+{"claim_id": "meijerink1977:findings:011", "subject": "sparse-structure-exploiting direct method", "object": "banded complete Choleski", "relation": "improves_on"}
+{"claim_id": "metropolis1953:findings:000", "subject": "modified Monte Carlo scheme", "object": "Monte Carlo", "relation": "extends"}
+{"claim_id": "metropolis1953:findings:000", "subject": "modified Monte Carlo scheme", "object": "canonical distribution", "relation": "approximates"}
+{"claim_id": "metropolis1953:findings:004", "subject": "computed equation of state", "object": "free volume theory", "relation": "approximates"}
+{"claim_id": "metropolis1953:findings:004", "subject": "computed equation of state", "object": "four-term virial expansion", "relation": "approximates"}
+{"claim_id": "nash1958:findings:000", "subject": "H\u00f6lder continuity estimate", "object": "uniformly elliptic parabolic equations V\u00b7(C(x,t)\u00b7VT)=T_t", "relation": "applies_to"}
+{"claim_id": "nash1958:findings:000", "subject": "H\u00f6lder continuity estimate", "object": "eigenvalue bounds c1 \u2264 \u03b8 \u2264 c2", "relation": "requires"}
+{"claim_id": "nash1958:findings:007", "subject": "iterative use of the overlap estimate", "object": "\u222b|S(x,t,x1,t0)-S(x,t,x2,t0)|dx \u2264 A1(|x1-x2|/(t-t0)^{1/2})^a", "relation": "establishes"}
+{"claim_id": "nash1958:findings:007", "subject": "\u222b|S(x,t,x1,t0)-S(x,t,x2,t0)|dx \u2264 A1(|x1-x2|/(t-t0)^{1/2})^a", "object": "spatial H\u00f6lder continuity |T(x1,t)-T(x2,t)| \u2264 BA1(|x1-x2|/(t-t0)^{1/2})^a", "relation": "establishes"}
+{"claim_id": "nash1958:findings:007", "subject": "spatial H\u00f6lder continuity |T(x1,t)-T(x2,t)| \u2264 BA1(|x1-x2|/(t-t0)^{1/2})^a", "object": "bounded solutions", "relation": "applies_to"}
+{"claim_id": "osher1991:findings:001", "subject": "ENO-3-RF", "object": "ENO-3-Godunov", "relation": "improves_on"}
+{"claim_id": "osher1991:findings:002", "subject": "ENO schemes", "object": "two dimensions", "relation": "applies_to"}
+{"claim_id": "osher1991:findings:004", "subject": "ENO-3", "object": "viscosity solution", "relation": "approximates"}
+{"claim_id": "osher1991:findings:004", "subject": "ENO-3", "object": "first-order monotone schemes", "relation": "improves_on"}
+{"claim_id": "osher1991:findings:004", "subject": "ENO-3", "object": "LF", "relation": "combines_with"}
+{"claim_id": "osher1991:findings:004", "subject": "ENO-3", "object": "RF", "relation": "combines_with"}
+{"claim_id": "osher1991:findings:006", "subject": "ENO-3", "object": "Roe flux", "relation": "combines_with"}
+{"claim_id": "osher1991:findings:008", "subject": "local Lax-Friedrichs flux", "object": "Lax-Friedrichs flux", "relation": "improves_on"}
+{"claim_id": "osher1991:findings:008", "subject": "Roe flux", "object": "LLF entropy correction", "relation": "combines_with"}
+{"claim_id": "osher1991:findings:009", "subject": "LLLF", "object": "LLF", "relation": "reduces_to"}
+{"claim_id": "otto2000:findings:003", "subject": "HWI inequality", "object": "LSI(K)", "relation": "establishes"}
+{"claim_id": "otto2000:findings:003", "subject": "HWI inequality", "object": "Bakry-Emery result", "relation": "generalizes"}
+{"claim_id": "otto2000:findings:009", "subject": "Talagrand's inequality T(rho)", "object": "Poincare inequality P(rho)", "relation": "reduces_to"}
+{"claim_id": "paige1975:findings:000", "subject": "SYMMLQ", "object": "symmetric positive definite systems", "relation": "applies_to"}
+{"claim_id": "paige1975:findings:001", "subject": "CGM", "object": "SYMMLQ", "relation": "improves_on"}
+{"claim_id": "paige1975:findings:003", "subject": "MINRES", "object": "2-dimensional Laplacean matrix", "relation": "applies_to"}
+{"claim_id": "roe1981:findings:002", "subject": "A~ = C B^{-1}", "object": "Euler Au->AF mapping", "relation": "applies_to"}
+{"claim_id": "roe1981:findings:004", "subject": "approximate Riemann solution", "object": "Sod's standard shock-tube problem", "relation": "applies_to"}
+{"claim_id": "roe1981:findings:006", "subject": "present approximate solver", "object": "exact iterative Riemann solver", "relation": "improves_on"}
+{"claim_id": "roe1981:findings:009", "subject": "present methods", "object": "transonic flow over aerofoils", "relation": "applies_to"}
+{"claim_id": "rokhlin1985:findings:000", "subject": "algorithm of the present paper", "object": "previously published algorithms of this type", "relation": "improves_on"}
+{"claim_id": "rokhlin1985:findings:003", "subject": "four-stage hierarchical algorithm", "object": "matrix A_n", "relation": "approximates"}
+{"claim_id": "rokhlin1985:findings:003", "subject": "four-stage hierarchical algorithm", "object": "GCRA", "relation": "combines_with"}
+{"claim_id": "rokhlin1985:findings:007", "subject": "conjugate residual iteration", "object": "more than n2 multiplications", "relation": "requires"}
+{"claim_id": "ruelle1971:findings:001", "subject": "Peixoto's theorem", "object": "Banach space of C^r vector fields on the torus", "relation": "applies_to"}
+{"claim_id": "ruelle1971:findings:008", "subject": "center-manifold reduction (Proposition 5.2)", "object": "the case dim(H) = 2", "relation": "reduces_to"}
+{"claim_id": "ruelle1971:findings:008", "subject": "center-manifold reduction (Proposition 5.2)", "object": "one-parameter family of C^k vector fields on a Hilbert space", "relation": "applies_to"}
+{"claim_id": "ruelle1971:findings:013", "subject": "bifurcation theorem", "object": "fixed points of a nonlinear map in a Banach space", "relation": "applies_to"}
+{"claim_id": "ruge1987:findings:006", "subject": "AMG", "object": "12 real storage locations and 14 integer locations per point on the finest grid", "relation": "requires"}
+{"claim_id": "ruge1987:findings:017", "subject": "AMG solver with convergence factor 0", "object": "splitting variables so that no F-variable is connected to another F-variable", "relation": "requires"}
+{"claim_id": "ruge1987:findings:017", "subject": "AMG solver with convergence factor 0", "object": "relaxing F-variables last", "relation": "requires"}
+{"claim_id": "ruge1987:findings:020", "subject": "AMG", "object": "finite difference equations in 3-D", "relation": "applies_to"}
+{"claim_id": "ruge1987:findings:020", "subject": "long-range interpolation", "object": "high operator complexity", "relation": "motivated_by"}
+{"claim_id": "ruge1987:findings:021", "subject": "\"unknown\" approach", "object": "2-D plane-stress elasticity problem", "relation": "applies_to"}
+{"claim_id": "ruge1987:findings:025", "subject": "AMG", "object": "VLSI problem", "relation": "applies_to"}
+{"claim_id": "ruge1987:findings:026", "subject": "point-oriented approach", "object": "\"unknown\" approach", "relation": "improves_on"}
+{"claim_id": "saad1986:findings:000", "subject": "GMRES", "object": "Arnoldi process", "relation": "requires"}
+{"claim_id": "saad1986:findings:004", "subject": "GMRES", "object": "GCR", "relation": "improves_on"}
+{"claim_id": "saad1986:findings:004", "subject": "GMRES", "object": "ORTHODIR", "relation": "improves_on"}
+{"claim_id": "saad1986:findings:009", "subject": "GMRES(5)", "object": "GCR(1)", "relation": "improves_on"}
+{"claim_id": "sethian1996:findings:001", "subject": "heapsort algorithm with back pointers", "object": "O(log N) algorithm for the total amount of work", "relation": "establishes"}
+{"claim_id": "sethian1996:findings:002", "subject": "constructive proof in two dimensions", "object": "no recomputed neighbor obtains a value less than the accepted value", "relation": "establishes"}
+{"claim_id": "sethian1996:findings:005", "subject": "simple isotropic deposition", "object": "two-dimensional trench", "relation": "applies_to"}
+{"claim_id": "sethian1996:findings:005", "subject": "sharp corner", "object": "entropy condition", "relation": "requires"}
+{"claim_id": "sethian2001:findings:000", "subject": "ordered upwind methods", "object": "static Hamilton\u2013Jacobi equations with Dirichlet boundary conditions", "relation": "applies_to"}
+{"claim_id": "sethian2001:findings:003", "subject": "first-order discretization 15", "object": "geodesic-distance test problem on the manifold z = 0.75 sin(3px) sin(3py)", "relation": "applies_to"}
+{"claim_id": "sethian2001:findings:004", "subject": "first-order discretization 15", "object": "min-time optimal trajectory problem", "relation": "applies_to"}
+{"claim_id": "smale1967:findings:006", "subject": "g restricted to \u039b", "object": "shift automorphism on a symbol set of cardinality 2", "relation": "reduces_to"}
+{"claim_id": "smale1967:findings:007", "subject": "modified horseshoe construction", "object": "shift automorphisms", "relation": "applies_to"}
+{"claim_id": "smale1967:findings:017", "subject": "Anosov's structural stability theorem", "object": "Anosov diffeomorphism", "relation": "applies_to"}
+{"claim_id": "smale1967:findings:017", "subject": "Anosov's structural stability theorem", "object": "f* \u2212 id is an isomorphism of \u0393(TM)", "relation": "requires"}
+{"claim_id": "smale1967:findings:023", "subject": "Z(s)", "object": "Selberg zeta function", "relation": "reduces_to"}
+{"claim_id": "smale1967:findings:023", "subject": "Z(s)", "object": "geodesic flow for a 2-manifold of constant negative curvature", "relation": "applies_to"}
+{"claim_id": "smale1967:findings:024", "subject": "spectral decomposition theorem", "object": "Axiom A'", "relation": "requires"}
+{"claim_id": "smale1967:findings:024", "subject": "spectral decomposition theorem", "object": "flows", "relation": "applies_to"}
+{"claim_id": "smale1967:findings:026", "subject": "Pugh's theorem", "object": "C^r vector fields", "relation": "applies_to"}
+{"claim_id": "smale1967:findings:030", "subject": "geodesic flows on manifolds of negative curvature", "object": "Hamiltonian", "relation": "specializes"}
+{"claim_id": "smale1967:findings:034", "subject": "Kopell's theorem", "object": "C^\u221e contraction f: W\u2192W", "relation": "applies_to"}
+{"claim_id": "smale1967:findings:039", "subject": "Palais's strong structural stability (rigidity) result", "object": "compact group actions", "relation": "applies_to"}
+{"claim_id": "smale1967:findings:043", "subject": "induced action", "object": "suspension construction", "relation": "reduces_to"}
+{"claim_id": "smale1967:findings:043", "subject": "induced action", "object": "Mackey's induced representation", "relation": "reduces_to"}
+{"claim_id": "sweldens1998:findings:000", "subject": "lifting scheme", "object": "second generation wavelets", "relation": "establishes"}
+{"claim_id": "sweldens1998:findings:000", "subject": "second generation wavelets", "object": "intervals", "relation": "applies_to"}
+{"claim_id": "sweldens1998:findings:000", "subject": "second generation wavelets", "object": "domains", "relation": "applies_to"}
+{"claim_id": "sweldens1998:findings:000", "subject": "second generation wavelets", "object": "surfaces", "relation": "applies_to"}
+{"claim_id": "sweldens1998:findings:000", "subject": "second generation wavelets", "object": "weights", "relation": "applies_to"}
+{"claim_id": "sweldens1998:findings:000", "subject": "second generation wavelets", "object": "irregular samples", "relation": "applies_to"}
+{"claim_id": "sweldens1998:findings:000", "subject": "lifting scheme", "object": "wavelet transform", "relation": "improves_on"}
+{"claim_id": "sweldens1998:findings:004", "subject": "vanishing-moment design", "object": "linear system", "relation": "reduces_to"}
+{"claim_id": "sweldens1998:findings:009", "subject": "biorthogonal Haar multiresolution analysis", "object": "Lazy wavelet", "relation": "extends"}
+{"claim_id": "sweldens1998:findings:009", "subject": "half-Haar basis", "object": "Lazy wavelet", "relation": "extends"}
+{"claim_id": "sweldens1998:findings:010", "subject": "fast lifted wavelet transform", "object": "already-computed wavelet coefficients", "relation": "requires"}
+{"claim_id": "sweldens1998:findings:011", "subject": "LIFTPACK", "object": "existing biorthogonal wavelet filters", "relation": "improves_on"}
+{"claim_id": "sweldens1998:findings:011", "subject": "LIFTPACK", "object": "wavelet transformation of images", "relation": "applies_to"}
+{"claim_id": "sweldens1998:findings:013", "subject": "the mesh", "object": "restriction criterion that neighboring sets differ by at most one level", "relation": "requires"}
+{"claim_id": "sweldens1998:findings:013", "subject": "adaptive wavelet algorithms", "object": "conditions on stability, regularity, and norm equivalence", "relation": "requires"}
+{"claim_id": "takens1981:findings:004", "subject": "main theorem", "object": "limit capacity of L+(p)", "relation": "establishes"}
+{"claim_id": "takens1981:findings:004", "subject": "main theorem", "object": "topological entropy of \u03c6_a restricted to L+(p)", "relation": "establishes"}
+{"claim_id": "takens1981:findings:009", "subject": "limit capacity", "object": "topological dimension", "relation": "reduces_to"}
+{"claim_id": "tsitsiklis1995:findings:000", "subject": "Dijkstra-like one-pass algorithm", "object": "discretized Hamilton-Jacobi equation", "relation": "applies_to"}
+{"claim_id": "tsitsiklis1995:findings:010", "subject": "Dijkstra-like algorithm", "object": "Gauss-Seidel method", "relation": "improves_on"}
+{"claim_id": "vandervorst1992:findings:000", "subject": "Bi-CGSTAB", "object": "IDR method", "relation": "reduces_to"}
+{"claim_id": "vandervorst1992:findings:001", "subject": "Bi-CGSTAB", "object": "matrix vector products with A", "relation": "requires"}
+{"claim_id": "vandervorst1992:findings:001", "subject": "CG-S", "object": "matrix vector products with A", "relation": "requires"}
+{"claim_id": "vandervorst1992:findings:003", "subject": "CG-S", "object": "Bi-CG", "relation": "improves_on"}
+{"claim_id": "vandervorst1992:findings:004", "subject": "Bi-CGSTAB", "object": "CG-S", "relation": "improves_on"}
+{"claim_id": "vandervorst1992:findings:005", "subject": "Bi-CGSTAB", "object": "CG-S", "relation": "improves_on"}
+{"claim_id": "vandervorst1992:findings:008", "subject": "Bi-CGSTAB", "object": "CG-S", "relation": "improves_on"}
+{"claim_id": "vandervorst1992:findings:008", "subject": "Bi-CGSTAB-P", "object": "CG-S", "relation": "improves_on"}
+{"claim_id": "vanleer1979:findings:000", "subject": "second-order method", "object": "Godunov's method", "relation": "improves_on"}
+{"claim_id": "vanleer1979:findings:000", "subject": "second-order method", "object": "two-dimensional flow problems", "relation": "applies_to"}
+{"claim_id": "vanleer1979:findings:006", "subject": "the present method", "object": "all methods tested by Sod", "relation": "improves_on"}
+{"claim_id": "vanleer1979:findings:006", "subject": "the present method", "object": "Phoenical SHASTA", "relation": "improves_on"}
+{"claim_id": "vanleer1979:findings:006", "subject": "the present method", "object": "Sod's shock tube problem", "relation": "applies_to"}
+{"claim_id": "vanleer1979:findings:007", "subject": "MUSCL", "object": "100-cell one-dimensional shock tube problem", "relation": "applies_to"}
+{"claim_id": "vanleer1979:findings:010", "subject": "MUSCL", "object": "Godunov's method", "relation": "reduces_to"}
+{"claim_id": "vanleer1979:findings:010", "subject": "second-order MUSCL scheme", "object": "Godunov's method", "relation": "improves_on"}
+{"claim_id": "vanleer1979:findings:012", "subject": "composite Lagrangean-plus-remap scheme", "object": "\u0394t < min(\u0394x/|u|, \u0394x/c)", "relation": "requires"}
+{"claim_id": "vanleer1979:findings:012", "subject": "composite Lagrangean-plus-remap scheme", "object": "fully Eulerian scheme", "relation": "improves_on"}
+{"claim_id": "vanleer1979:findings:016", "subject": "monotonicity algorithm", "object": "interface-value differencing", "relation": "applies_to"}
+{"claim_id": "wolf1985:findings:002", "subject": "fixed evolution time program", "object": "Lorenz system", "relation": "applies_to"}
+{"claim_id": "wolf1985:findings:002", "subject": "interactive runs", "object": "Lorenz attractor", "relation": "applies_to"}
+{"claim_id": "wolf1985:findings:006", "subject": "largest Lyapunov exponent", "object": "Couette-Taylor experiment", "relation": "applies_to"}
+{"claim_id": "wolf1985:findings:006", "subject": "largest Lyapunov exponent", "object": "onset of chaos at R/Rc = 12", "relation": "establishes"}
+{"claim_id": "wolf1985:findings:007", "subject": "largest-exponent estimates", "object": "8 meaningful bits of precision", "relation": "requires"}
+{"claim_id": "wolf1985:findings:010", "subject": "fixed evolution time program", "object": "Rossler attractor data", "relation": "applies_to"}
+{"claim_id": "wolf1985:findings:014", "subject": "ODE tangent-space algorithm with Gram-Schmidt reorthonormalization", "object": "Rossler attractor", "relation": "applies_to"}
+{"claim_id": "wolf1985:findings:014", "subject": "ODE tangent-space algorithm with Gram-Schmidt reorthonormalization", "object": "integration of the 3 equations of motion and 9 linearized equations", "relation": "requires"}
+{"claim_id": "wolf1985:findings:018", "subject": "low-pass filtering", "object": "multiperiodic data with added white noise", "relation": "applies_to"}
+{"claim_id": "wolf1985:findings:019", "subject": "interactive monitoring of length evolution", "object": "Couette-Taylor attractors", "relation": "applies_to"}
+{"claim_id": "yoshida1990:findings:005", "subject": "Brent method", "object": "simultaneous algebraic equations", "relation": "applies_to"}
+{"claim_id": "zhao2005:findings:000", "subject": "Godunov upwind discretization", "object": "Gauss-Seidel iterations with alternating sweeping orderings", "relation": "combines_with"}
+{"claim_id": "zhao2005:findings:001", "subject": "fast sweeping method", "object": "maximum change principle", "relation": "establishes"}
+{"claim_id": "zhao2005:findings:001", "subject": "fast sweeping method", "object": "monotonicity", "relation": "establishes"}
+{"claim_id": "zhao2005:findings:002", "subject": "uh(x, x0)", "object": "d(x, x0)", "relation": "approximates"}
+{"claim_id": "zhao2005:findings:012", "subject": "fast sweeping method", "object": "recorded local minima as boundary conditions", "relation": "requires"}
+{"claim_id": "zhao2005:findings:013", "subject": "distance contour", "object": "visualization of laser-scanned points", "relation": "applies_to"}

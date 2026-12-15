@@ -30,7 +30,7 @@ import errw
 SEQ_MODES = ["distinct", "mentions"]
 DW_GRID = [0.0] + np.geomspace(1e-2, 1e3, 31).round(6).tolist()
 REPS = 50
-WINDOWS = {"full": (10, None), "early": (10, 1000)}
+WINDOWS = {"full": (10, None), "early": (10, common.early_t())}   # early: t <= 1000 on signaling
 
 
 def betas(mean: np.ndarray, curves: np.ndarray) -> dict:

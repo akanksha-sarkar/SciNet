@@ -104,8 +104,9 @@ def summary(lit, ranks, found, rho, rho_found, ov, degree) -> dict:
 def main():
     fit = run.load("fit")
     subs = run.substrates()
-    settings = [(name, dw) for name in subs
-                for dw in (0.0, fit[f"{name}/distinct/early"]["dw"])]
+    settings = [(name, dw) for name in subs                     # dw* is None when the
+                for dw in (0.0, fit[f"{name}/distinct/early"]["dw"])  # target beta is out of
+                if dw is not None]                                    # the sweep's range
     out = {"T": len(common.sequence("distinct")), "walks": WALKS, "results": {}}
     with ProcessPoolExecutor() as ex:
         for name, dw, ranks, found, rho, rho_found, ov in ex.map(
@@ -128,7 +129,7 @@ def main():
                 rows.append((stats.spearmanr(lit, rank)[0], overlap(lit, rank, n, OVERLAP_AT)))
             out["results"][f"{name}/{bname}"] = {
                 "substrate": name, "N": n, "rho_single": float(np.mean([r for r, _ in rows])),
-                "overlap_at": {k: float(np.mean([o[k] for _, o in rows])) for k in OVERLAP_AT}}
+                "overlap_at": {k: float(np.mean([o[k] for _, o in rows])) for k in OVERLAP_AT if k in rows[0][1]}}
     for key, r in out["results"].items():
         extra = (f"  found {r['found_mean']:6.0f}/{r['N']}  rho expected {r['rho_expected']:+.3f}  "
                  f"rho found-only {r['rho_found_only']:+.3f}±{r['rho_found_only_sd']:.3f}  "

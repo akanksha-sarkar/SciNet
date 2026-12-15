@@ -1,0 +1,353 @@
+{"claim_id": "wang2012:findings:000", "subject": "Structure searches", "object": "CaH4", "relation": "predicts"}
+{"claim_id": "wang2012:findings:000", "subject": "Structure searches", "object": "CaH6", "relation": "predicts"}
+{"claim_id": "wang2012:findings:002", "subject": "formation enthalpy of CaH6", "object": "softened phonons of the H4 moieties", "relation": "explained_by"}
+{"claim_id": "wang2012:findings:003", "subject": "electron-phonon coupling parameter lambda", "object": "T2g and Eg zero-centre modes of the H4 unit", "relation": "explained_by"}
+{"claim_id": "wang2012:findings:003", "subject": "electron-phonon coupling parameter lambda", "object": "Jahn-Teller-like partial occupation of degenerate bands at Gamma", "relation": "explained_by"}
+{"claim_id": "wang2012:findings:004", "subject": "Eliashberg equations", "object": "Tc of 235 K and 220 K for CaH6", "relation": "predicts"}
+{"claim_id": "wang2012:context:000", "subject": "Prior hydride predictions", "object": "Tc values ranging from 10 to 139 K", "relation": "predicts"}
+{"claim_id": "somayazulu2019:findings:000", "subject": "LaH10\u00b1x", "object": "Four-probe resistance", "relation": "measured_by"}
+{"claim_id": "somayazulu2019:findings:001", "subject": "resistance losses", "object": "pseudo-four-probe measurements", "relation": "measured_by"}
+{"claim_id": "somayazulu2019:findings:004", "subject": "resistance drop", "object": "predicted near-room-temperature superconductivity in LaH10", "relation": "confirms"}
+{"claim_id": "somayazulu2019:findings:004", "subject": "resistance drop", "object": "BCS-predicted Tc for LaH10", "relation": "confirms"}
+{"claim_id": "somayazulu2019:findings:004", "subject": "BCS", "object": "Tc for LaH10", "relation": "predicts"}
+{"claim_id": "drozdov2015:findings:001", "subject": "transition to the superconducting state", "object": "resistance", "relation": "measured_by"}
+{"claim_id": "drozdov2015:findings:002", "subject": "calculations for H2S", "object": "superconductivity seen in the low-temperature runs", "relation": "agrees_with"}
+{"claim_id": "drozdov2015:findings:007", "subject": "sharp diamagnetic transition", "object": "Zero-field-cooled magnetization measurements", "relation": "measured_by"}
+{"claim_id": "drozdov2015:findings:008", "subject": "onset of superconductivity", "object": "Magnetization curves M(H)", "relation": "measured_by"}
+{"claim_id": "drozdov2015:findings:008", "subject": "onset of superconductivity", "object": "susceptibility measurements", "relation": "agrees_with"}
+{"claim_id": "drozdov2015:findings:010", "subject": "strong H2 Raman stretching mode was never observed", "object": "H2S dissociates into higher hydrides", "relation": "explained_by"}
+{"claim_id": "drozdov2015:findings:012", "subject": "sulfur", "object": "Raman and X-ray scattering", "relation": "measured_by"}
+{"claim_id": "matsumoto2018:context:000", "subject": "choice of PbBi2Te4", "object": "pressure-induced superconductivity in SnBi2Se4", "relation": "motivated_by"}
+{"claim_id": "matsumoto2018:context:000", "subject": "high-throughput first-principles calculations", "object": "flat bands near the Fermi level", "relation": "screens_for"}
+{"claim_id": "matsumoto2018:findings:002", "subject": "trigonal R-3m", "object": "powder XRD", "relation": "measured_by"}
+{"claim_id": "matsumoto2018:findings:002", "subject": "composition", "object": "EDX", "relation": "measured_by"}
+{"claim_id": "matsumoto2018:findings:003", "subject": "Pb2+, Bi3+ and Te2- valence states", "object": "XPS", "relation": "measured_by"}
+{"claim_id": "matsumoto2018:findings:003", "subject": "Pb2+, Bi3+ and Te2- valence states", "object": "formal charge valence", "relation": "agrees_with"}
+{"claim_id": "matsumoto2018:findings:004", "subject": "PbBi2Te4", "object": "SnBi2Se4", "relation": "outperforms"}
+{"claim_id": "kaplan2025:findings:000", "subject": "fully-connected network", "object": "SuperCon", "relation": "trained_on"}
+{"claim_id": "kaplan2025:findings:001", "subject": "convolutional network", "object": "fully-connected network", "relation": "outperforms"}
+{"claim_id": "kaplan2025:findings:002", "subject": "FCNN", "object": "random forest baseline", "relation": "outperforms"}
+{"claim_id": "kaplan2025:findings:002", "subject": "CNN", "object": "random forest baseline", "relation": "outperforms"}
+{"claim_id": "kaplan2025:findings:003", "subject": "CNN", "object": "Mo4Re2Si", "relation": "predicts"}
+{"claim_id": "kaplan2025:findings:003", "subject": "CNN", "object": "Mo4Re2Ge", "relation": "predicts"}
+{"claim_id": "kaplan2025:findings:005", "subject": "material obtained from loading composition Mo4Re2Ge", "object": "Ge prediction", "relation": "contradicts"}
+{"claim_id": "lesser2025:findings:006", "subject": "GP-Tc", "object": "1,202 crystalline materials with Tc above 10 K", "relation": "predicts"}
+{"claim_id": "lesser2025:findings:008", "subject": "GP-Tc", "object": "Tc of about 2.93 K for PtPb3Bi", "relation": "predicts"}
+{"claim_id": "lesser2025:findings:010", "subject": "upper critical field", "object": "simplified WHH fit", "relation": "measured_by"}
+{"claim_id": "lesser2025:findings:011", "subject": "GP-Tc", "object": "Tc = 51.5 K", "relation": "predicts"}
+{"claim_id": "lesser2025:findings:013", "subject": "upper critical field \u03bc0Hc2(0)", "object": "WHH fit", "relation": "measured_by"}
+{"claim_id": "lesser2025:findings:013", "subject": "upper critical field \u03bc0Hc2(0)", "object": "orbital-pair breaking mechanism", "relation": "explained_by"}
+{"claim_id": "gibson2026:findings:000", "subject": "CPD BEE-NET variant", "object": "CSO variant", "relation": "outperforms"}
+{"claim_id": "gibson2026:findings:002", "subject": "multi-stage screening", "object": "stable metals with DFT Tc above 5 K", "relation": "screens_for"}
+{"claim_id": "gibson2026:findings:005", "subject": "onset Tc", "object": "Resistivity", "relation": "measured_by"}
+{"claim_id": "gibson2026:findings:005", "subject": "\u0394C/(\u03b3Tc)", "object": "specific heat", "relation": "measured_by"}
+{"claim_id": "floreslivas2020:findings:000", "subject": "isotope effect", "object": "phonon-assisted mechanism", "relation": "explained_by"}
+{"claim_id": "floreslivas2020:findings:001", "subject": "superconducting onset Tc", "object": "Magnetization", "relation": "measured_by"}
+{"claim_id": "floreslivas2020:findings:001", "subject": "first critical field Hc1", "object": "Magnetization", "relation": "measured_by"}
+{"claim_id": "floreslivas2020:findings:002", "subject": "metallization", "object": "Resistivity", "relation": "measured_by"}
+{"claim_id": "floreslivas2020:context:001", "subject": "MgB2", "object": "hard limit of 25 K", "relation": "contradicts"}
+{"claim_id": "floreslivas2020:context:001", "subject": "H3S", "object": "hard limit of 25 K", "relation": "contradicts"}
+{"claim_id": "floreslivas2020:context:001", "subject": "LaH10", "object": "hard limit of 25 K", "relation": "contradicts"}
+{"claim_id": "floreslivas2020:findings:006", "subject": "first-principles calculations", "object": "5.0 K for PdH and 6.5 K for PdD", "relation": "predicts"}
+{"claim_id": "floreslivas2020:findings:006", "subject": "anharmonic calculation", "object": "anomalous inverse isotope effect", "relation": "agrees_with"}
+{"claim_id": "floreslivas2020:findings:008", "subject": "limited Tc", "object": "hydrogenic phonons scattering the hydrogen-related electronic states inefficiently", "relation": "explained_by"}
+{"claim_id": "floreslivas2020:findings:008", "subject": "hydrogenic phonons scattering the hydrogen-related electronic states inefficiently", "object": "layered structure", "relation": "explained_by"}
+{"claim_id": "floreslivas2020:findings:010", "subject": "calculated Tc for H3S", "object": "experimentally reported critical temperature", "relation": "agrees_with"}
+{"claim_id": "floreslivas2020:context:002", "subject": "Duan and coworkers", "object": "stability and superconductivity in H3S", "relation": "predicts"}
+{"claim_id": "floreslivas2020:context:003", "subject": "Two computational groups", "object": "metastable PH, PH2 and PH3 phases", "relation": "predicts"}
+{"claim_id": "floreslivas2020:context:004", "subject": "Li et al.", "object": "Tc of 280 K", "relation": "predicts"}
+{"claim_id": "floreslivas2020:findings:013", "subject": "modified McMillan-Allen-Dynes formula", "object": "Tc of 215 K", "relation": "predicts"}
+{"claim_id": "floreslivas2020:findings:014", "subject": "sodalite-like LaH10 structure", "object": "230 GPa", "relation": "requires"}
+{"claim_id": "floreslivas2020:findings:020", "subject": "Tc from 189 K to 212 K", "object": "van Hove singularity", "relation": "explained_by"}
+{"claim_id": "floreslivas2020:findings:020", "subject": "Computational studies", "object": "Tc from 189 K to 212 K", "relation": "predicts"}
+{"claim_id": "floreslivas2020:findings:021", "subject": "Tc maximization", "object": "hydrogen or light-element states crossing the Fermi level", "relation": "requires"}
+{"claim_id": "floreslivas2020:findings:021", "subject": "Tc maximization", "object": "covalent bonding among these elements or with the host", "relation": "requires"}
+{"claim_id": "floreslivas2020:findings:021", "subject": "Tc maximization", "object": "phonon energies tuned to the coupling strength", "relation": "requires"}
+{"claim_id": "xie2019:findings:002", "subject": "failure", "object": "strong 2D character and anisotropic electron-phonon coupling of MgB2", "relation": "explained_by"}
+{"claim_id": "xie2019:context:000", "subject": "alternate approximate Tc formula", "object": "Eliashberg theory", "relation": "derived_from"}
+{"claim_id": "hamidieh2018:findings:000", "subject": "tuned XGBoost model", "object": "21,263 superconductors", "relation": "trained_on"}
+{"claim_id": "hamidieh2018:findings:004", "subject": "XGBoost", "object": "Tc for the newly reported Ca0.5Sr0.5C6 and NaSn2As2", "relation": "deviates_from"}
+{"claim_id": "hamidieh2018:findings:004", "subject": "XGBoost", "object": "H2S under high pressure", "relation": "fails_to_extrapolate_to"}
+{"claim_id": "hamidieh2018:findings:004", "subject": "prediction for H2S under high pressure", "object": "no feature capturing pressure", "relation": "explained_by"}
+{"claim_id": "bardeen1957:findings:000", "subject": "ground-state energy difference between the superconducting and normal states", "object": "isotope effect", "relation": "agrees_with"}
+{"claim_id": "bardeen1957:findings:004", "subject": "calculated critical-field curve", "object": "Gorter-Casimir parabolic law", "relation": "agrees_with"}
+{"claim_id": "bercx2025:findings:000", "subject": "4533 nonmagnetic metals", "object": "Materials Cloud 3D database", "relation": "derived_from"}
+{"claim_id": "bercx2025:findings:002", "subject": "the workflow missed seven", "object": "phonon calculation failures", "relation": "explained_by"}
+{"claim_id": "bercx2025:findings:002", "subject": "the workflow missed seven", "object": "insufficient Wannier interpolation quality", "relation": "explained_by"}
+{"claim_id": "bercx2025:findings:002", "subject": "the workflow missed seven", "object": "soft modes", "relation": "explained_by"}
+{"claim_id": "bercx2025:findings:004", "subject": "Pristine hexagonal BaB2", "object": "hole doping", "relation": "tuned_by"}
+{"claim_id": "cerqueira2024:findings:001", "subject": "modnet machine-learning model", "object": "compounds with Tc above 5 K", "relation": "screens_for"}
+{"claim_id": "cerqueira2024:findings:008", "subject": "formation energy of about -0.3 eV", "object": "experimental spontaneous antisite formation", "relation": "agrees_with"}
+{"claim_id": "cerqueira2024:context:000", "subject": "machine-learning accelerated workflow", "object": "dynamically stable materials with Tc above 5 K", "relation": "screens_for"}
+{"claim_id": "choi2002:findings:003", "subject": "large gap variation", "object": "differing electron-phonon coupling strengths", "relation": "explained_by"}
+{"claim_id": "choi2002:findings:006", "subject": "anomalous low-temperature bump", "object": "low-energy excitations above the small gap on the weakly coupled 3D pi sheets", "relation": "explained_by"}
+{"claim_id": "choi2002:findings:006", "subject": "calculated jump \u0394C/\u03b3Tc", "object": "measured range", "relation": "agrees_with"}
+{"claim_id": "choi2002:context:000", "subject": "anomalous bump", "object": "single-gap BCS theory", "relation": "contradicts"}
+{"claim_id": "choudhary2022:findings:000", "subject": "BCS-inspired pre-screening", "object": "Debye temperature above 300 K", "relation": "screens_for"}
+{"claim_id": "choudhary2022:findings:000", "subject": "BCS-inspired pre-screening", "object": "electronic DOS at the Fermi level above 1 states/eV/Nelect", "relation": "screens_for"}
+{"claim_id": "choudhary2022:findings:005", "subject": "ALIGNN", "object": "JARVIS-DFT", "relation": "trained_on"}
+{"claim_id": "choudhary2022:findings:006", "subject": "ALIGNN", "object": "CFID", "relation": "outperforms"}
+{"claim_id": "choudhary2022:findings:007", "subject": "predicting the Eliashberg function as an intermediate quantity", "object": "direct prediction", "relation": "outperforms"}
+{"claim_id": "choudhary2022:findings:008", "subject": "ALIGNN Tc predictor", "object": "COD candidates with Tc \u2265 10 K", "relation": "screens_for"}
+{"claim_id": "choudhary2022:context:000", "subject": "this structure-based workflow", "object": "lacked detailed atomic structure information", "relation": "motivated_by"}
+{"claim_id": "court2020:findings:000", "subject": "final database", "object": "corpus of 74,000 articles", "relation": "derived_from"}
+{"claim_id": "court2020:findings:003", "subject": "auto-reconstructed La1-xSrxMnO3 phase diagram", "object": "generally reported trend", "relation": "agrees_with"}
+{"claim_id": "court2020:findings:004", "subject": "non-linear dependence", "object": "structural transition between hexagonal and orthorhombic compounds", "relation": "explained_by"}
+{"claim_id": "court2020:findings:004", "subject": "reconstructed N\u00e9el temperature", "object": "reference values", "relation": "agrees_with"}
+{"claim_id": "court2020:findings:005", "subject": "ridge regression", "object": "N\u00e9el temperatures for missing LNCrO3 members", "relation": "predicts"}
+{"claim_id": "court2020:findings:007", "subject": "reference values for CeCrO3 N\u00e9el temperature", "object": "the predictions", "relation": "confirms"}
+{"claim_id": "court2020:findings:009", "subject": "Random forest regression", "object": "Tc for LNFeAsO1-xFx", "relation": "predicts"}
+{"claim_id": "drozdov2019:findings:003", "subject": "onset of the superconducting transition", "object": "applied magnetic field", "relation": "tuned_by"}
+{"claim_id": "drozdov2019:findings:005", "subject": "higher-temperature step", "object": "field", "relation": "tuned_by"}
+{"claim_id": "drozdov2019:findings:006", "subject": "face-centered cubic Fm3m lattice", "object": "X-ray diffraction", "relation": "measured_by"}
+{"claim_id": "drozdov2019:findings:006", "subject": "stoichiometry of LaH9.6", "object": "predictions for LaH10", "relation": "confirms"}
+{"claim_id": "drozdov2019:findings:007", "subject": "values above 0.5", "object": "soft anharmonism of H/D vibrations", "relation": "explained_by"}
+{"claim_id": "drozdov2019:findings:014", "subject": "Magnetization measurements could not detect the Meissner effect", "object": "a signal below SQUID sensitivity", "relation": "explained_by"}
+{"claim_id": "einaga2016:context:001", "subject": "A theoretical work", "object": "R3m and Im-3m structures", "relation": "predicts"}
+{"claim_id": "einaga2016:context:001", "subject": "A theoretical work", "object": "calculated Tc of about 200 K", "relation": "predicts"}
+{"claim_id": "einaga2016:findings:000", "subject": "pattern", "object": "predicted bcc and hexagonal H3S phases", "relation": "confirms"}
+{"claim_id": "einaga2016:findings:000", "subject": "bcc and hexagonal H3S phases", "object": "Synchrotron XRD", "relation": "measured_by"}
+{"claim_id": "einaga2016:findings:002", "subject": "predicted bcc and hexagonal H3S structures", "object": "sulfur hydride pattern", "relation": "agrees_with"}
+{"claim_id": "einaga2016:findings:002", "subject": "lattice parameters", "object": "Rietveld refinement", "relation": "measured_by"}
+{"claim_id": "einaga2016:findings:005", "subject": "compressibility", "object": "theoretical prediction", "relation": "confirms"}
+{"claim_id": "einaga2016:findings:006", "subject": "The volume of \u03b2-Po elemental sulfur", "object": "earlier results", "relation": "deviates_from"}
+{"claim_id": "einaga2016:findings:006", "subject": "The volume of \u03b2-Po elemental sulfur", "object": "lattice expansion from hydrogenation of sulfur", "relation": "explained_by"}
+{"claim_id": "einaga2016:findings:007", "subject": "Tc data of this work", "object": "previous data", "relation": "agrees_with"}
+{"claim_id": "errea2020:context:000", "subject": "Earlier DFT predictions", "object": "sodalite-type Fm-3m LaH10", "relation": "predicts"}
+{"claim_id": "errea2020:context:000", "subject": "Earlier DFT predictions", "object": "Tc of about 280 K", "relation": "predicts"}
+{"claim_id": "errea2020:context:000", "subject": "Earlier DFT predictions", "object": "distorted version", "relation": "predicts"}
+{"claim_id": "errea2020:findings:002", "subject": "structures", "object": "Quantum effects", "relation": "tuned_by"}
+{"claim_id": "errea2020:findings:004", "subject": "Fm-3m LaH10", "object": "129 GPa", "relation": "tuned_by"}
+{"claim_id": "errea2020:findings:004", "subject": "Fm-3m LaD10", "object": "126 GPa", "relation": "tuned_by"}
+{"claim_id": "errea2020:findings:008", "subject": "calculated Tc of R-3m LaH10", "object": "Fm-3m", "relation": "deviates_from"}
+{"claim_id": "errea2020:findings:009", "subject": "R-3m distortion", "object": "anisotropic stress in the DAC", "relation": "explained_by"}
+{"claim_id": "errea2020:findings:011", "subject": "Allen\u2013Dynes", "object": "7 K", "relation": "predicts"}
+{"claim_id": "foppiano2021:findings:000", "subject": "SuperMat", "object": "superconductor publications", "relation": "derived_from"}
+{"claim_id": "foppiano2021:findings:001", "subject": "low <doping> score", "object": "heavy overlap with <material>", "relation": "explained_by"}
+{"claim_id": "gibson2025:findings:005", "subject": "modern-regime model", "object": "critical-regime model", "relation": "outperforms"}
+{"claim_id": "gibson2025:findings:005", "subject": "modern-regime model", "object": "model at the classical minimum", "relation": "outperforms"}
+{"claim_id": "gibson2025:findings:007", "subject": "CSO model", "object": "Cerqueira model", "relation": "outperforms"}
+{"claim_id": "gibson2025:findings:008", "subject": "under-predictions of \u03bb", "object": "under-predict low-frequency peaks of \u03b12F(\u03c9)", "relation": "explained_by"}
+{"claim_id": "gibson2025:findings:009", "subject": "CSO criterion on predicted Tc", "object": "DFT Tc of at least 5 K", "relation": "screens_for"}
+{"claim_id": "gibson2025:findings:011", "subject": "CPD", "object": "random classifier", "relation": "outperforms"}
+{"claim_id": "gibson2025:findings:011", "subject": "FPD", "object": "random classifier", "relation": "outperforms"}
+{"claim_id": "gibson2025:context:000", "subject": "ALIGNN", "object": "database of dynamically stable materials with \u03b12F(\u03c9)", "relation": "trained_on"}
+{"claim_id": "hutcheon2020:context:000", "subject": "Prior machine learning work", "object": "maximum obtainable critical temperature", "relation": "predicts"}
+{"claim_id": "hutcheon2020:findings:000", "subject": "fully-connected neural network", "object": "literature dataset of binary hydrides", "relation": "trained_on"}
+{"claim_id": "hutcheon2020:findings:000", "subject": "fully-connected neural network", "object": "literature Tc and pressure", "relation": "agrees_with"}
+{"claim_id": "hutcheon2020:findings:002", "subject": "DFPT electron-phonon calculations", "object": "Tc of 115 K for Immm-RbH12", "relation": "predicts"}
+{"claim_id": "hutcheon2020:findings:002", "subject": "DFPT electron-phonon calculations", "object": "119 K", "relation": "predicts"}
+{"claim_id": "hutcheon2020:findings:002", "subject": "DFPT electron-phonon calculations", "object": "126 K", "relation": "predicts"}
+{"claim_id": "konno2021:findings:001", "subject": "preliminary model", "object": "SuperCon", "relation": "trained_on"}
+{"claim_id": "konno2021:findings:003", "subject": "preliminary model", "object": "SuperCon", "relation": "trained_on"}
+{"claim_id": "konno2021:findings:004", "subject": "deep learning classification model", "object": "random forest classification", "relation": "outperforms"}
+{"claim_id": "konno2021:findings:005", "subject": "garbage-in model", "object": "candidates with Tc above 0 K", "relation": "screens_for"}
+{"claim_id": "konno2021:findings:006", "subject": "the large model", "object": "data before 2008", "relation": "trained_on"}
+{"claim_id": "konno2021:findings:006", "subject": "the large model", "object": "finite Tc for some of the 1399 FeSCs", "relation": "predicts"}
+{"claim_id": "konno2021:findings:006", "subject": "shallow 10-layer networks", "object": "FeSCs", "relation": "fails_to_extrapolate_to"}
+{"claim_id": "konno2021:findings:006", "subject": "Random Forest", "object": "FeSCs", "relation": "fails_to_extrapolate_to"}
+{"claim_id": "konno2021:findings:006", "subject": "the large model", "object": "shallow 10-layer networks", "relation": "outperforms"}
+{"claim_id": "konno2021:findings:006", "subject": "the large model", "object": "Random Forest", "relation": "outperforms"}
+{"claim_id": "konno2021:context:000", "subject": "new approaches to finding superconductors", "object": "only 3% of candidate materials showed superconductivity", "relation": "motivated_by"}
+{"claim_id": "luders2005:context:000", "subject": "ab-initio approach of this paper", "object": "mu*", "relation": "motivated_by"}
+{"claim_id": "luders2005:context:001", "subject": "strong electron-phonon coupling could not be handled", "object": "electron-phonon coupling only through a given non-retarded BCS-type interaction", "relation": "explained_by"}
+{"claim_id": "luders2005:findings:004", "subject": "Zph,sym", "object": "value expected from McMillan's formula", "relation": "deviates_from"}
+{"claim_id": "luders2005:findings:004", "subject": "Tc values from this functional", "object": "Eliashberg phonon-only Tc values", "relation": "deviates_from"}
+{"claim_id": "luders2005:findings:006", "subject": "phonon-only Tc values", "object": "Eliashberg-equation Tc values", "relation": "agrees_with"}
+{"claim_id": "luders2005:findings:007", "subject": "counterpart of mu* around 0.1", "object": "typical simple-metal mu* values of 0.10\u20130.15", "relation": "agrees_with"}
+{"claim_id": "luders2005:findings:008", "subject": "partially linearized xc potential", "object": "extremely complicated analytical structure", "relation": "motivated_by"}
+{"claim_id": "moscato2023:findings:000", "subject": "XGBoost", "object": "Random Forest", "relation": "outperforms"}
+{"claim_id": "moscato2023:findings:000", "subject": "XGBoost", "object": "Spln-CFR", "relation": "outperforms"}
+{"claim_id": "moscato2023:findings:000", "subject": "XGBoost", "object": "Gradient Boosting", "relation": "outperforms"}
+{"claim_id": "moscato2023:findings:000", "subject": "Random Forest", "object": "Spln-CFR", "relation": "outperforms"}
+{"claim_id": "moscato2023:findings:000", "subject": "Spln-CFR", "object": "Gradient Boosting", "relation": "outperforms"}
+{"claim_id": "moscato2023:findings:003", "subject": "Spln-CFR", "object": "XGBoost", "relation": "outperforms"}
+{"claim_id": "moscato2023:findings:003", "subject": "Spln-CFR", "object": "Linear Regression", "relation": "outperforms"}
+{"claim_id": "moscato2023:findings:003", "subject": "Spln-CFR", "object": "Random Forest", "relation": "outperforms"}
+{"claim_id": "moscato2023:findings:003", "subject": "Spln-CFR", "object": "Gradient Boosting", "relation": "outperforms"}
+{"claim_id": "moscato2023:findings:003", "subject": "Spln-CFR", "object": "AdaBoost", "relation": "outperforms"}
+{"claim_id": "moscato2023:findings:003", "subject": "Spln-CFR", "object": "Lasso Lars", "relation": "outperforms"}
+{"claim_id": "moscato2023:findings:005", "subject": "Spln-CFR", "object": "MARS", "relation": "outperforms"}
+{"claim_id": "moscato2023:findings:005", "subject": "Spln-CFR", "object": "Linear Regression", "relation": "outperforms"}
+{"claim_id": "norman2016:findings:002", "subject": "Klintenberg and Eriksson", "object": "cuprate-like band structure", "relation": "screens_for"}
+{"claim_id": "norman2016:findings:002", "subject": "Klintenberg and Eriksson", "object": "Ca2CuBr2O2", "relation": "screens_for"}
+{"claim_id": "norman2016:findings:002", "subject": "Klintenberg and Eriksson", "object": "K2CoF4", "relation": "screens_for"}
+{"claim_id": "norman2016:findings:002", "subject": "Klintenberg and Eriksson", "object": "Sr2MoO4", "relation": "screens_for"}
+{"claim_id": "norman2016:findings:009", "subject": "Fermi arcs", "object": "K-deposition", "relation": "tuned_by"}
+{"claim_id": "norman2016:findings:011", "subject": "modular layer-design principle", "object": "complex iron oxide phase Y2.24Ba2.28Ca3.48Fe7.44Cu0.56O21", "relation": "predicts"}
+{"claim_id": "norman2016:findings:011", "subject": "synthesized structure", "object": "predicted one", "relation": "confirms"}
+{"claim_id": "norman2016:context:000", "subject": "Matthias's design principles", "object": "cuprates", "relation": "fails_to_extrapolate_to"}
+{"claim_id": "pogue2023:findings:000", "subject": "RooSt-based ML prediction", "object": "five known superconductors", "relation": "screens_for"}
+{"claim_id": "pogue2023:findings:003", "subject": "multiple iterations of training, synthesis and retraining", "object": "performance degraded significantly and varied by test cluster", "relation": "motivated_by"}
+{"claim_id": "pogue2023:context:000", "subject": "Prior black-box ML studies of superconductivity", "object": "previously unreported families of superconductors", "relation": "fails_to_extrapolate_to"}
+{"claim_id": "pogue2023:context:000", "subject": "Prior black-box ML studies of superconductivity", "object": "difficulty extrapolating beyond known families", "relation": "explained_by"}
+{"claim_id": "pogue2023:context:000", "subject": "Prior black-box ML studies of superconductivity", "object": "predicted materials with chemical attributes unlikely to superconduct", "relation": "explained_by"}
+{"claim_id": "savrasov1996:findings:002", "subject": "calculated alpha2F", "object": "measured spectrum", "relation": "deviates_from"}
+{"claim_id": "savrasov1996:findings:002", "subject": "rigid-muffin-tin calculation", "object": "linear-response result", "relation": "agrees_with"}
+{"claim_id": "savrasov1996:findings:003", "subject": "calculated alpha2F", "object": "tunnelling", "relation": "agrees_with"}
+{"claim_id": "savrasov1996:findings:004", "subject": "calculated electron-phonon lambda", "object": "specific-heat lambda", "relation": "deviates_from"}
+{"claim_id": "savrasov1996:findings:005", "subject": "RMTA anisotropy", "object": "de Haas-van Alphen values", "relation": "deviates_from"}
+{"claim_id": "savrasov1996:findings:008", "subject": "Calculated transport constants lambda_tr", "object": "values from measured resistivity", "relation": "agrees_with"}
+{"claim_id": "savrasov1996:findings:008", "subject": "Pb has the largest discrepancy", "object": "anharmonic effects", "relation": "explained_by"}
+{"claim_id": "savrasov1996:context:000", "subject": "RMTA", "object": "anisotropy of mass enhancement in Nb", "relation": "deviates_from"}
+{"claim_id": "sommer2023:findings:000", "subject": "3DSC_MP", "object": "SuperCon", "relation": "derived_from"}
+{"claim_id": "sommer2023:findings:000", "subject": "3DSC_MP", "object": "Materials Project", "relation": "derived_from"}
+{"claim_id": "sommer2023:findings:000", "subject": "3DSC_ICSD", "object": "SuperCon", "relation": "derived_from"}
+{"claim_id": "sommer2023:findings:000", "subject": "3DSC_ICSD", "object": "ICSD", "relation": "derived_from"}
+{"claim_id": "sommer2023:findings:001", "subject": "proposed matching algorithm", "object": "standard exact-formula matching", "relation": "outperforms"}
+{"claim_id": "sommer2023:findings:002", "subject": "XGB models with structural features", "object": "MAGPIE-only chemical formula features", "relation": "outperforms"}
+{"claim_id": "sommer2023:findings:003", "subject": "XGB", "object": "full SuperCon", "relation": "trained_on"}
+{"claim_id": "sommer2023:findings:003", "subject": "structure-aware models on 3DSC_ICSD", "object": "full-SuperCon model", "relation": "outperforms"}
+{"claim_id": "sommer2023:context:000", "subject": "matched structures", "object": "AFLOW", "relation": "derived_from"}
+{"claim_id": "stanev2018:findings:000", "subject": "Random Forest classifier", "object": "SuperCon compounds", "relation": "trained_on"}
+{"claim_id": "stanev2018:findings:003", "subject": "Regression models trained on one family", "object": "other families", "relation": "fails_to_extrapolate_to"}
+{"claim_id": "stanev2018:findings:003", "subject": "low-Tc model", "object": "Tc of cuprates and iron-based materials", "relation": "deviates_from"}
+{"claim_id": "stanev2018:findings:003", "subject": "cuprate model", "object": "Tc of low-Tc and iron-based materials", "relation": "deviates_from"}
+{"claim_id": "stanev2018:findings:006", "subject": "Late fusion", "object": "Magpie/SuperCon classifier", "relation": "outperforms"}
+{"claim_id": "stanev2018:findings:006", "subject": "Late fusion", "object": "AFLOW/ICSD classifier", "relation": "outperforms"}
+{"claim_id": "stanev2018:findings:007", "subject": "classification-then-regression pipeline", "object": "compounds with predicted Tc above 20 K", "relation": "screens_for"}
+{"claim_id": "stanev2021:findings:000", "subject": "ML pipeline", "object": "MatNavi SuperCon database", "relation": "trained_on"}
+{"claim_id": "stanev2021:findings:000", "subject": "ML pipeline", "object": "materials families not in the training set", "relation": "fails_to_extrapolate_to"}
+{"claim_id": "stanev2021:findings:001", "subject": "Gradient Boosting", "object": "topology of a known material", "relation": "predicts"}
+{"claim_id": "stanev2021:findings:002", "subject": "CAMEO", "object": "novel phase-change composition", "relation": "screens_for"}
+{"claim_id": "stanev2021:context:000", "subject": "A very recent study", "object": "flat bands have long been considered a way to boost Tc", "relation": "contradicts"}
+{"claim_id": "tran2024:context:001", "subject": "superconductivity in synthesized H3S samples", "object": "2014 prediction", "relation": "confirms"}
+{"claim_id": "tran2024:findings:002", "subject": "Tc values", "object": "resistance", "relation": "measured_by"}
+{"claim_id": "tran2024:findings:005", "subject": "Random Forest classifier", "object": "SuperCon", "relation": "trained_on"}
+{"claim_id": "tran2024:findings:011", "subject": "simple Tc expression", "object": "solutions of the Eliashberg equations", "relation": "derived_from"}
+{"claim_id": "tran2024:findings:011", "subject": "modified McMillan form", "object": "hydride dataset", "relation": "derived_from"}
+{"claim_id": "wines2023:findings:003", "subject": "CDVAE structures", "object": "training data", "relation": "deviates_from"}
+{"claim_id": "xie2022:findings:000", "subject": "correction f_\u03c9", "object": "Allen\u2013Dynes equation", "relation": "outperforms"}
+{"claim_id": "xie2022:findings:001", "subject": "second factor f_\u03bc", "object": "f_\u03c9 alone", "relation": "outperforms"}
+{"claim_id": "xie2022:findings:002", "subject": "f_\u03c9", "object": "McMillan equation", "relation": "outperforms"}
+{"claim_id": "xie2022:findings:003", "subject": "symbolic regression model", "object": "Allen\u2013Dynes", "relation": "outperforms"}
+{"claim_id": "xie2022:findings:003", "subject": "Random Forest", "object": "Allen\u2013Dynes", "relation": "outperforms"}
+{"claim_id": "xie2022:findings:003", "subject": "ANN", "object": "Allen\u2013Dynes", "relation": "outperforms"}
+{"claim_id": "xie2022:findings:004", "subject": "Allen-Dynes Tc", "object": "Eliashberg Tc", "relation": "agrees_with"}
+{"claim_id": "xie2022:findings:005", "subject": "Random Forest", "object": "above \u03bb = 3.8", "relation": "fails_to_extrapolate_to"}
+{"claim_id": "xie2022:context:000", "subject": "The Allen\u2013Dynes equation", "object": "217 Eliashberg solutions", "relation": "derived_from"}
+{"claim_id": "yuan2019:findings:003", "subject": "machine-learning classifier", "object": "SuperCon", "relation": "trained_on"}
+{"claim_id": "yuan2019:findings:006", "subject": "Klintenberg and Eriksson", "object": "cuprate band-structure criteria", "relation": "screens_for"}
+{"claim_id": "yuan2019:findings:006", "subject": "Klintenberg and Eriksson", "object": "potential high-Tc superconductors", "relation": "screens_for"}
+{"claim_id": "yuan2019:context:000", "subject": "ab-initio high-throughput evolutionary calculation", "object": "iron-boron phase", "relation": "predicts"}
+{"claim_id": "yuan2019:context:000", "subject": "later combinatorial experimental search", "object": "prior ab-initio high-throughput evolutionary calculation", "relation": "motivated_by"}
+{"claim_id": "li2015:findings:000", "subject": "Structure searches", "object": "YH4 and YH6", "relation": "predicts"}
+{"claim_id": "li2015:findings:000", "subject": "YH4 and YH6", "object": "110 GPa", "relation": "requires"}
+{"claim_id": "li2015:findings:001", "subject": "formation enthalpy of tI10-YH4", "object": "128 GPa", "relation": "tuned_by"}
+{"claim_id": "li2015:findings:002", "subject": "cI14-YH6", "object": "122 GPa", "relation": "requires"}
+{"claim_id": "li2015:findings:004", "subject": "Eliashberg equations", "object": "84\u201395 K for tI10-YH4", "relation": "predicts"}
+{"claim_id": "li2015:findings:004", "subject": "Eliashberg equations", "object": "251\u2013264 K for cI14-YH6", "relation": "predicts"}
+{"claim_id": "li2015:context:000", "subject": "Kim et al.", "object": "Tc of 40 K", "relation": "predicts"}
+{"claim_id": "ma2022:findings:001", "subject": "measured bcc cell volume of 40.07 \u00c53", "object": "predicted CaH6 volume of 40.09 \u00c53 at 190 GPa", "relation": "confirms"}
+{"claim_id": "ma2022:findings:003", "subject": "measured Tc of 215 K", "object": "earlier theoretical estimate of 213 K", "relation": "confirms"}
+{"claim_id": "ma2022:findings:006", "subject": "superconductivity disappeared", "object": "decomposition of the superconducting phase", "relation": "explained_by"}
+{"claim_id": "sanna2024:findings:000", "subject": "machine-learning accelerated search", "object": "Mg2XH6 (X = Rh, Ir, Pd, Pt)", "relation": "screens_for"}
+{"claim_id": "sanna2024:findings:002", "subject": "three methods", "object": "45\u201350 K for Rh", "relation": "predicts"}
+{"claim_id": "sanna2024:findings:002", "subject": "three methods", "object": "51\u201367 K for Pd", "relation": "predicts"}
+{"claim_id": "sanna2024:findings:002", "subject": "three methods", "object": "66\u201377 K for Ir", "relation": "predicts"}
+{"claim_id": "sanna2024:findings:002", "subject": "three methods", "object": "64\u201380 K for Pt Mg2XH6", "relation": "predicts"}
+{"claim_id": "sanna2024:findings:003", "subject": "electron-phonon coupling", "object": "hydrogen modes", "relation": "explained_by"}
+{"claim_id": "sanna2024:findings:004", "subject": "Rigid-shift doping calculations", "object": "above 100 K for electron-doped Pt", "relation": "predicts"}
+{"claim_id": "sanna2024:findings:006", "subject": "The authors' Ir compound Tc", "object": "a later preprint (ref. 45)", "relation": "deviates_from"}
+{"claim_id": "sanna2024:findings:006", "subject": "critical temperature twice as large", "object": "a larger \u03bb", "relation": "explained_by"}
+{"claim_id": "sanna2024:findings:006", "subject": "critical temperature twice as large", "object": "use of \u03bc* = 0.16", "relation": "explained_by"}
+{"claim_id": "shipley2021:findings:006", "subject": "Gaussian Process Regression Tc model", "object": "160 literature structures", "relation": "trained_on"}
+{"claim_id": "shipley2021:findings:007", "subject": "Allen-Dynes Tc", "object": "Eliashberg Tc", "relation": "deviates_from"}
+{"claim_id": "giustino2017:context:001", "subject": "calculated average coupling strength", "object": "value extracted from the superconducting transition temperature", "relation": "agrees_with"}
+{"claim_id": "giustino2017:findings:001", "subject": "DFPT", "object": "frozen-phonon supercell method", "relation": "outperforms"}
+{"claim_id": "giustino2017:findings:003", "subject": "eigenvalues are real", "object": "real and symmetric", "relation": "explained_by"}
+{"claim_id": "giustino2017:findings:006", "subject": "adiabatic Allen-Heine formula", "object": "field-theoretic band structure renormalization", "relation": "derived_from"}
+{"claim_id": "giustino2017:findings:007", "subject": "S-shaped kink", "object": "electron-phonon interaction", "relation": "explained_by"}
+{"claim_id": "giustino2017:findings:008", "subject": "adiabatic calculations", "object": "measured Raman G band frequency", "relation": "deviates_from"}
+{"claim_id": "giustino2017:findings:008", "subject": "Calculations including the non-adiabatic self-energy", "object": "measurements", "relation": "agrees_with"}
+{"claim_id": "giustino2017:findings:009", "subject": "non-adiabatic E2g frequencies", "object": "adiabatic ones", "relation": "outperforms"}
+{"claim_id": "giustino2017:findings:009", "subject": "calculated non-adiabatic frequency", "object": "reported experimental value", "relation": "deviates_from"}
+{"claim_id": "giustino2017:findings:010", "subject": "photoemission kink", "object": "coupling strength \u03bbnk", "relation": "explained_by"}
+{"claim_id": "giustino2017:findings:011", "subject": "Their calculations", "object": "measured redshift of the band gap", "relation": "agrees_with"}
+{"claim_id": "giustino2017:findings:016", "subject": "calculated Tc of 50 K", "object": "experimental Tc of 39 K", "relation": "deviates_from"}
+{"claim_id": "giustino2017:findings:016", "subject": "discrepancy", "object": "empirical treatment of Coulomb repulsion via mu*", "relation": "explained_by"}
+{"claim_id": "giustino2017:findings:016", "subject": "Anisotropic Migdal-Eliashberg calculations", "object": "Tc of 50 K", "relation": "predicts"}
+{"claim_id": "giustino2017:findings:020", "subject": "PBE0 functional", "object": "253-270 K", "relation": "predicts"}
+{"claim_id": "giustino2017:findings:020", "subject": "PBE", "object": "201-217 K", "relation": "predicts"}
+{"claim_id": "giustino2017:findings:021", "subject": "phonon-dispersion slopes near K", "object": "inelastic X-ray scattering", "relation": "agrees_with"}
+{"claim_id": "errea2015:findings:000", "subject": "second decomposition into H3S and HS2", "object": "zero-point energy", "relation": "tuned_by"}
+{"claim_id": "errea2015:findings:001", "subject": "decomposition of H2S into H3S and HS2", "object": "250 GPa and above", "relation": "tuned_by"}
+{"claim_id": "errea2015:findings:001", "subject": "C2/c HS2 structure", "object": "250 GPa and above", "relation": "tuned_by"}
+{"claim_id": "errea2015:findings:002", "subject": "HS phase", "object": "300 GPa", "relation": "tuned_by"}
+{"claim_id": "errea2015:findings:004", "subject": "H\u2013S bond-stretching modes", "object": "anharmonicity", "relation": "explained_by"}
+{"claim_id": "errea2015:findings:004", "subject": "H\u2013S bond-bending modes", "object": "anharmonicity", "relation": "explained_by"}
+{"claim_id": "errea2015:findings:005", "subject": "electron-phonon coupling", "object": "anharmonicity", "relation": "explained_by"}
+{"claim_id": "errea2015:findings:005", "subject": "electron-phonon coupling", "object": "hardening of the H\u2225 modes", "relation": "explained_by"}
+{"claim_id": "errea2015:findings:007", "subject": "Migdal-Eliashberg calculations with the harmonic phonon spectrum of H3S", "object": "claims in previous publications", "relation": "contradicts"}
+{"claim_id": "errea2015:findings:008", "subject": "Migdal-Eliashberg equations", "object": "experimental Tc of H3S", "relation": "agrees_with"}
+{"claim_id": "roter2020:findings:000", "subject": "k-Nearest Neighbors classification model", "object": "other AI techniques", "relation": "outperforms"}
+{"claim_id": "prakash2026:findings:000", "subject": "Tc distribution", "object": "guidance", "relation": "tuned_by"}
+{"claim_id": "prakash2026:findings:002", "subject": "Screening funnel", "object": "DFT-calculated Tc > 5 K", "relation": "screens_for"}
+{"claim_id": "prakash2026:findings:002", "subject": "Screening funnel", "object": "Ehull < 200 meV/atom", "relation": "screens_for"}
+{"claim_id": "prakash2026:findings:006", "subject": "predicted", "object": "measured Tc values", "relation": "deviates_from"}
+{"claim_id": "prakash2026:findings:006", "subject": "disordered BCC solid solutions or multiphase mixtures", "object": "X-ray diffraction", "relation": "measured_by"}
+{"claim_id": "prakash2026:findings:008", "subject": "bcc solid solutions", "object": "XRD", "relation": "measured_by"}
+{"claim_id": "prakash2026:findings:009", "subject": "about half of the sample was superconducting at 5.3 K", "object": "Bulk specific heat", "relation": "measured_by"}
+{"claim_id": "prakash2026:findings:011", "subject": "predicted stability in underexplored chemistries", "object": "an incomplete convex hull", "relation": "explained_by"}
+{"claim_id": "prakash2026:context:000", "subject": "ALIGNN", "object": "small dataset of 1,058 structures", "relation": "trained_on"}
+{"claim_id": "pickard2020:findings:000", "subject": "McMillan equation", "object": "Tc of 125 K", "relation": "predicts"}
+{"claim_id": "pickard2020:findings:000", "subject": "Migdal-Eliashberg equations", "object": "194 K", "relation": "predicts"}
+{"claim_id": "pickard2020:findings:000", "subject": "predicted Tc of 125 K", "object": "194 K", "relation": "deviates_from"}
+{"claim_id": "pickard2020:findings:002", "subject": "cubic Im-3m H3S becomes favorable", "object": "quantum zero-point energy", "relation": "explained_by"}
+{"claim_id": "pickard2020:findings:002", "subject": "its phonons", "object": "anharmonicity", "relation": "explained_by"}
+{"claim_id": "pickard2020:findings:004", "subject": "Variable stoichiometry structure predictions", "object": "H3S and S", "relation": "predicts"}
+{"claim_id": "pickard2020:findings:005", "subject": "decomposition to H3S", "object": "XRD", "relation": "measured_by"}
+{"claim_id": "pickard2020:findings:005", "subject": "rhombohedral distortion", "object": "pressure release", "relation": "tuned_by"}
+{"claim_id": "pickard2020:findings:006", "subject": "first principles computations", "object": "lambda of about 2", "relation": "agrees_with"}
+{"claim_id": "pickard2020:findings:006", "subject": "critical field", "object": "Magnetic measurements", "relation": "measured_by"}
+{"claim_id": "pickard2020:context:000", "subject": "Ashcroft", "object": "solid metallic hydrogen", "relation": "predicts"}
+{"claim_id": "pickard2020:context:002", "subject": "H2S was chosen for experiment", "object": "predicted to superconduct at high pressure, with a Tc around 80 K", "relation": "motivated_by"}
+{"claim_id": "zhang2022:findings:000", "subject": "Eliashberg calculations", "object": "Tc of 191 K", "relation": "predicts"}
+{"claim_id": "zhang2022:findings:001", "subject": "LaBeH8", "object": "50 GPa", "relation": "tuned_by"}
+{"claim_id": "zhang2022:findings:001", "subject": "LaBH8", "object": "70 GPa", "relation": "tuned_by"}
+{"claim_id": "zhang2022:findings:001", "subject": "LaAlH8", "object": "100 GPa", "relation": "tuned_by"}
+{"claim_id": "zhang2022:findings:001", "subject": "CaBH8", "object": "100 GPa", "relation": "tuned_by"}
+{"claim_id": "zhang2022:findings:001", "subject": "YBeH8", "object": "100 GPa", "relation": "tuned_by"}
+{"claim_id": "zhang2022:findings:001", "subject": "SrBH8", "object": "150 GPa", "relation": "tuned_by"}
+{"claim_id": "zhang2022:findings:001", "subject": "CaBeH8", "object": "210 GPa", "relation": "tuned_by"}
+{"claim_id": "zhang2022:findings:002", "subject": "Convex-hull calculations from AIRSS", "object": "LaBeH8, CaBH8, YBeH8 and SrBH8", "relation": "predicts"}
+{"claim_id": "zhang2022:findings:002", "subject": "CaBH8, YBeH8 and SrBH8", "object": "300 GPa", "relation": "requires"}
+{"claim_id": "zhang2022:findings:004", "subject": "H-H bonds elongated", "object": "charge transferred to the H-H bond", "relation": "explained_by"}
+{"claim_id": "zhang2022:findings:005", "subject": "Substituting Si, P and S", "object": "hard-sphere model", "relation": "motivated_by"}
+{"claim_id": "minkov2023:findings:002", "subject": "positive trapped-flux response", "object": "very strong pinning", "relation": "explained_by"}
+{"claim_id": "minkov2023:findings:004", "subject": "critical current density", "object": "Bean model", "relation": "measured_by"}
+{"claim_id": "minkov2023:findings:004", "subject": "temperature dependence", "object": "\u03b4Tc pinning", "relation": "explained_by"}
+{"claim_id": "minkov2023:findings:006", "subject": "memory effect", "object": "very strong pinning", "relation": "explained_by"}
+{"claim_id": "minkov2023:findings:008", "subject": "absence of a pronounced Meissner effect in H3S", "object": "very strong vortex pinning", "relation": "explained_by"}
+{"claim_id": "albumustaf2026:findings:005", "subject": "total DOS at EF", "object": "Ru dx2-y2 quasi-flat band becomes more dispersive", "relation": "explained_by"}
+{"claim_id": "albumustaf2026:findings:006", "subject": "reduced lambda", "object": "suppressed dx2-y2 DOS", "relation": "explained_by"}
+{"claim_id": "albumustaf2026:findings:006", "subject": "reduced lambda", "object": "phonon hardening", "relation": "explained_by"}
+{"claim_id": "albumustaf2026:findings:008", "subject": "geometric contribution is negligible", "object": "band dispersion at the Fermi level is large relative to the gap", "relation": "explained_by"}
+{"claim_id": "albumustaf2026:findings:009", "subject": "superfluid-weight calculations", "object": "Experimental ideal London penetration depths", "relation": "agrees_with"}
+{"claim_id": "albumustaf2026:context:000", "subject": "The Lu compound was initially overlooked", "object": "its calculated phonon spectrum showed weakly imaginary modes", "relation": "explained_by"}
+{"claim_id": "albumustaf2026:context:001", "subject": "ML-accelerated high-throughput screening", "object": "kagome family", "relation": "screens_for"}
+{"claim_id": "albumustaf2026:context:001", "subject": "ML-accelerated high-throughput screening", "object": "YRu3B2", "relation": "predicts"}
+{"claim_id": "deng2025:findings:001", "subject": "electron-phonon coupling constant", "object": "B3u (local x) phonon of the kagome lattice", "relation": "explained_by"}
+{"claim_id": "deng2025:findings:003", "subject": "dominant B3u contribution to the coupling", "object": "B3u phonon has a lower frequency than the B2u phonon", "relation": "explained_by"}
+{"claim_id": "deng2025:findings:006", "subject": "structural instability", "object": "Heavy hole doping", "relation": "tuned_by"}
+{"claim_id": "deng2025:findings:006", "subject": "ferromagnetism", "object": "Heavy hole doping", "relation": "tuned_by"}
+{"claim_id": "deng2025:findings:008", "subject": "superconducting gap on the Fermi surface of LaRu3Si2", "object": "reported two-gap structure", "relation": "agrees_with"}
+{"claim_id": "deng2025:findings:008", "subject": "superconducting gap on the Fermi surface of LaRu3Si2", "object": "Ru Ag(dx2-y2) orbitals", "relation": "explained_by"}
+{"claim_id": "deng2025:context:000", "subject": "theoretical investigation", "object": "mechanisms underlying both the superconducting and CDW phases in LaRu3Si2 were unresolved", "relation": "motivated_by"}
+{"claim_id": "deng2025:findings:013", "subject": "kagome tight-binding model", "object": "mean-field Tc of 33 K", "relation": "predicts"}
+{"claim_id": "deng2025:findings:013", "subject": "gap", "object": "chemical potential", "relation": "tuned_by"}
+{"claim_id": "deng2025:findings:015", "subject": "High-throughput DFPT screening", "object": "RT3X2 kagome family", "relation": "screens_for"}
+{"claim_id": "deng2025:findings:016", "subject": "EPC", "object": "low-frequency phonons", "relation": "explained_by"}
+{"claim_id": "deng2025:findings:016", "subject": "EPC", "object": "kagome-x phonons", "relation": "explained_by"}
+{"claim_id": "duan2014:findings:000", "subject": "USPEX structure prediction", "object": "triclinic P1 structure", "relation": "predicts"}
+{"claim_id": "duan2014:findings:000", "subject": "Raman spectrum", "object": "two H2 vibron peaks", "relation": "agrees_with"}
+{"claim_id": "duan2014:findings:002", "subject": "R3m structure", "object": "111 GPa", "relation": "requires"}
+{"claim_id": "duan2014:findings:002", "subject": "cubic Im-3m structure", "object": "180 GPa", "relation": "requires"}
+{"claim_id": "duan2014:findings:004", "subject": "Allen-Dynes-modified McMillan equation", "object": "Tc of 155 K to 166 K", "relation": "predicts"}
+{"claim_id": "duan2014:findings:007", "subject": "electron-phonon coupling", "object": "H vibrations above 20 THz", "relation": "explained_by"}
+{"claim_id": "duan2014:findings:007", "subject": "electron-phonon coupling", "object": "H vibrations above 18 THz", "relation": "explained_by"}
+{"claim_id": "duan2014:context:000", "subject": "tetragonal space group I4/mcm", "object": "XRD", "relation": "measured_by"}
+{"claim_id": "duan2014:context:000", "subject": "ordering", "object": "Raman", "relation": "measured_by"}
+{"claim_id": "duan2014:context:000", "subject": "DFT relaxation", "object": "candidate I222 structure", "relation": "predicts"}
+{"claim_id": "kong2021:findings:001", "subject": "YH9", "object": "Fm-3m YH10", "relation": "contradicts"}
+{"claim_id": "kong2021:context:001", "subject": "Troyan et al.", "object": "Tc = 262 K at 182 GPa", "relation": "contradicts"}

@@ -1,0 +1,123 @@
+[
+ {
+  "domain": "arxivdigestables",
+  "edges": 10316,
+  "dropped_edges": 0,
+  "papers_with_edges": 801,
+  "within_year_order": "paper key (alphabetical)",
+  "years": [
+   2005,
+   2023
+  ]
+ },
+ {
+  "domain": "collective-dynamics",
+  "edges": 102,
+  "dropped_edges": 0,
+  "papers_with_edges": 14,
+  "within_year_order": "paper key (alphabetical)",
+  "years": [
+   1999,
+   2020
+  ]
+ },
+ {
+  "domain": "gene-regulatory-networks",
+  "edges": 161,
+  "dropped_edges": 0,
+  "papers_with_edges": 25,
+  "within_year_order": "paper key (alphabetical)",
+  "years": [
+   2002,
+   2023
+  ]
+ },
+ {
+  "domain": "gwas-drug-targets",
+  "edges": 269,
+  "dropped_edges": 0,
+  "papers_with_edges": 58,
+  "within_year_order": "paper key (alphabetical)",
+  "years": [
+   2007,
+   2026
+  ]
+ },
+ {
+  "domain": "immunology",
+  "edges": 1275,
+  "dropped_edges": 0,
+  "papers_with_edges": 173,
+  "within_year_order": "paper key (alphabetical)",
+  "years": [
+   1975,
+   2024
+  ]
+ },
+ {
+  "domain": "llm-post-training",
+  "edges": 2793,
+  "dropped_edges": 0,
+  "papers_with_edges": 154,
+  "within_year_order": "arXiv ID",
+  "years": [
+   2016,
+   2026
+  ]
+ },
+ {
+  "domain": "moire-materials",
+  "edges": 806,
+  "dropped_edges": 0,
+  "papers_with_edges": 67,
+  "within_year_order": "paper key (alphabetical)",
+  "years": [
+   2010,
+   2025
+  ]
+ },
+ {
+  "domain": "scientific-computing",
+  "edges": 484,
+  "dropped_edges": 1,
+  "papers_with_edges": 80,
+  "within_year_order": "paper key (alphabetical)",
+  "years": [
+   1928,
+   2012
+  ]
+ },
+ {
+  "domain": "superconductivity",
+  "edges": 353,
+  "dropped_edges": 0,
+  "papers_with_edges": 50,
+  "within_year_order": "paper key (alphabetical)",
+  "years": [
+   1957,
+   2026
+  ]
+ },
+ {
+  "domain": "surfactants",
+  "edges": 295,
+  "dropped_edges": 0,
+  "papers_with_edges": 32,
+  "within_year_order": "paper key (alphabetical)",
+  "years": [
+   1936,
+   2026
+  ]
+ },
+ {
+  "domain": "signaling-alpha",
+  "edges": 4901,
+  "dropped_edges": 0,
+  "papers_with_edges": 378,
+  "within_year_order": "paper key (alphabetical)",
+  "years": [
+   1991,
+   2026
+  ]
+ }
+]

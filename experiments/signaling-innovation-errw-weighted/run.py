@@ -35,7 +35,7 @@ import correlations as cr
 SEQ_MODES = ["distinct", "mentions"]
 DW_GRID = [0.0] + np.geomspace(1e-2, 1e3, 31).round(6).tolist()
 REPS = 50
-WINDOWS = {"full": (10, None), "early": (10, 1000)}
+WINDOWS = {"full": (10, None), "early": (10, sub.base.early_t())}   # early: t <= 1000 on signaling
 VARIANTS = [("weighted", "earliest"), ("weighted", "random"),
             ("unweighted", "earliest"), ("unweighted", "random")]
 PRIMARY = "weighted/earliest"
@@ -315,7 +315,7 @@ def order_summary(lit_rank, ranks, strength) -> dict:
         "overlap_mean": ov.mean(axis=0).tolist(),
         "overlap_lo": np.percentile(ov, 5, axis=0).tolist(),
         "overlap_hi": np.percentile(ov, 95, axis=0).tolist(),
-        "overlap_at": {n: float(ov[:, n - 1].mean()) for n in OVERLAP_AT},
+        "overlap_at": {n: float(ov[:, n - 1].mean()) for n in OVERLAP_AT if n <= ov.shape[1]},
         "mean_rank": mean_rank.tolist(),
     }
 

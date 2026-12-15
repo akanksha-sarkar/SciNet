@@ -1,0 +1,295 @@
+{"claim_id": "aguiar2003:findings:001", "subject": "(xCMC)2", "object": "CMC obtained by the conductance method", "relation": "agrees_with"}
+{"claim_id": "aguiar2003:findings:001", "subject": "(xCMC)1", "object": "cmc", "relation": "agrees_with"}
+{"claim_id": "aguiar2003:findings:005", "subject": "(xCMC)2", "object": "CMCs from conductance and pyrene-3-carboxylaldehyde fluorescence", "relation": "agrees_with"}
+{"claim_id": "barlow2023:findings:002", "subject": "surfactant concentration", "object": "Coffee-ring thickness variability", "relation": "raises"}
+{"claim_id": "barlow2023:findings:004", "subject": "estimated cmc", "object": "values determined using uncoated slides", "relation": "agrees_with"}
+{"claim_id": "barlow2023:findings:005", "subject": "micelle deposition", "object": "Marangoni eddies", "relation": "produces"}
+{"claim_id": "barlow2023:findings:005", "subject": "micelle deposition", "object": "tree-ring-like deposits", "relation": "produces"}
+{"claim_id": "barlow2023:context:000", "subject": "a simpler microscope-based coffee-ring method", "object": "require specialized, often expensive equipment and are relatively time-consuming", "relation": "motivated_by"}
+{"claim_id": "cassie1944:findings:000", "subject": "cos \u03b8D = f1 cos \u03b8A \u2212 f2", "object": "Wenzel's equation", "relation": "extends"}
+{"claim_id": "cassie1944:findings:002", "subject": "observed apparent advancing and receding angles", "object": "calculated values", "relation": "agrees_with"}
+{"claim_id": "cassie1944:findings:004", "subject": "Large apparent contact angles", "object": "large (r+d)/r without large pores", "relation": "requires"}
+{"claim_id": "cassie1944:findings:004", "subject": "large (r+d)/r without large pores", "object": "small-radius fibres", "relation": "requires"}
+{"claim_id": "cassie1944:findings:004", "subject": "rain drops", "object": "(r+d)/r", "relation": "lowers"}
+{"claim_id": "cassie1944:findings:004", "subject": "rain drops", "object": "apparent angles", "relation": "lowers"}
+{"claim_id": "chakraborty2025:findings:001", "subject": "temperature", "object": "cmc", "relation": "lowers"}
+{"claim_id": "chakraborty2025:findings:001", "subject": "cmc", "object": "weakened hydrogen bonding between water and hydrophilic groups favoring micellization", "relation": "explained_by"}
+{"claim_id": "chakraborty2025:findings:005", "subject": "Alkali and salt", "object": "emulsion droplet radius", "relation": "lowers"}
+{"claim_id": "chakraborty2025:findings:005", "subject": "MEA", "object": "Na2CO3", "relation": "outperforms"}
+{"claim_id": "chakraborty2025:findings:006", "subject": "viscosity", "object": "smaller droplets", "relation": "explained_by"}
+{"claim_id": "chakraborty2025:findings:007", "subject": "DI water", "object": "contact angle", "relation": "lowers"}
+{"claim_id": "chakraborty2025:findings:007", "subject": "MEA", "object": "contact angle", "relation": "lowers"}
+{"claim_id": "chakraborty2025:findings:007", "subject": "Na2CO3", "object": "contact angle", "relation": "lowers"}
+{"claim_id": "dankloff2025:findings:000", "subject": "Worthington number of 0.6 or higher", "object": "precise surface tension measurements", "relation": "raises"}
+{"claim_id": "dankloff2025:findings:002", "subject": "CMC, \u0393max and KL", "object": "Hamiltonian MCMC", "relation": "measured_by"}
+{"claim_id": "dankloff2025:findings:003", "subject": "cmc", "object": "surfactant isotherms", "relation": "measured_by"}
+{"claim_id": "dankloff2025:findings:003", "subject": "\u03b3cmc", "object": "surfactant isotherms", "relation": "measured_by"}
+{"claim_id": "dankloff2025:findings:003", "subject": "\u0393max", "object": "surfactant isotherms", "relation": "measured_by"}
+{"claim_id": "dankloff2025:findings:003", "subject": "surface tension dip below CMC", "object": "impurity", "relation": "explained_by"}
+{"claim_id": "dankloff2025:findings:005", "subject": "exploit points", "object": "slow equilibration", "relation": "explained_by"}
+{"claim_id": "dankloff2025:findings:005", "subject": "higher standard deviation in \u0393max", "object": "omission of the exploit phase", "relation": "explained_by"}
+{"claim_id": "dehghani2024:findings:000", "subject": "Henry's law coefficient", "object": "film permeability K", "relation": "raises"}
+{"claim_id": "dehghani2024:findings:000", "subject": "N2-foam", "object": "CO2-foam", "relation": "outperforms"}
+{"claim_id": "dehghani2024:findings:001", "subject": "N2 foam", "object": "CO2 foam", "relation": "outperforms"}
+{"claim_id": "dehghani2024:findings:001", "subject": "CH4 foam", "object": "CO2 foam", "relation": "outperforms"}
+{"claim_id": "dehghani2024:findings:001", "subject": "N2 foam", "object": "CO2 foam", "relation": "outperforms"}
+{"claim_id": "dehghani2024:findings:002", "subject": "anionic surfactants such as SDS", "object": "cationic CTAB", "relation": "outperforms"}
+{"claim_id": "dehghani2024:findings:002", "subject": "cationic", "object": "non-ionic", "relation": "outperforms"}
+{"claim_id": "dehghani2024:findings:002", "subject": "certain zwitterionic surfactants (EDSB, DSB)", "object": "anionic SDS and AES", "relation": "outperforms"}
+{"claim_id": "dehghani2024:findings:005", "subject": "nanoparticles", "object": "half-life", "relation": "raises"}
+{"claim_id": "dehghani2024:findings:005", "subject": "SiO2 NP N2-foam", "object": "base foam", "relation": "outperforms"}
+{"claim_id": "dehghani2024:findings:005", "subject": "TiO2 CH4-foam", "object": "base foam", "relation": "outperforms"}
+{"claim_id": "dehghani2024:findings:006", "subject": "SiO2", "object": "the base foam", "relation": "outperforms"}
+{"claim_id": "dehghani2024:findings:006", "subject": "SiO2", "object": "the base foam", "relation": "outperforms"}
+{"claim_id": "dehghani2024:findings:007", "subject": "SiO2 of 35 nm", "object": "146 nm particles", "relation": "outperforms"}
+{"claim_id": "dehghani2024:findings:007", "subject": "10 nm", "object": "200 nm", "relation": "outperforms"}
+{"claim_id": "dehghani2024:findings:007", "subject": "Smaller nanoparticles gave longer foam half-life", "object": "the inverse dependence of maximum capillary pressure on particle size", "relation": "explained_by"}
+{"claim_id": "dehghani2024:findings:009", "subject": "molecular weight", "object": "foam stability", "relation": "raises"}
+{"claim_id": "dehghani2024:findings:010", "subject": "NaCl", "object": "half-life", "relation": "lowers"}
+{"claim_id": "dehghani2024:findings:010", "subject": "MgCl2", "object": "half-life", "relation": "lowers"}
+{"claim_id": "dehghani2024:findings:010", "subject": "CaCl2", "object": "half-life", "relation": "lowers"}
+{"claim_id": "dehghani2024:findings:010", "subject": "bivalent cations (Mg2+, Ca2+)", "object": "monovalent Na+", "relation": "outperforms"}
+{"claim_id": "dehghani2024:findings:010", "subject": "NaCl", "object": "half-life", "relation": "raises"}
+{"claim_id": "dehghani2024:findings:011", "subject": "temperature", "object": "half-life", "relation": "lowers"}
+{"claim_id": "dehghani2024:findings:011", "subject": "Foam half-life decreased with increasing temperature", "object": "faster drainage, coalescence and gas diffusion", "relation": "explained_by"}
+{"claim_id": "dehghani2024:findings:013", "subject": "polymers and NPs", "object": "foam stability", "relation": "raises"}
+{"claim_id": "dehghani2024:context:000", "subject": "surfactant\u2013nanoparticle mixtures", "object": "foam stability", "relation": "raises"}
+{"claim_id": "dehghani2024:context:000", "subject": "surfactant\u2013polymer mixtures", "object": "viscosity", "relation": "raises"}
+{"claim_id": "dehghani2024:context:000", "subject": "surfactant\u2013polymer mixtures", "object": "gravity drainage", "relation": "lowers"}
+{"claim_id": "derjaguin1993:findings:002", "subject": "equilibrium thickness of free water films", "object": "interaction of ionic atmospheres when they overlap", "relation": "explained_by"}
+{"claim_id": "derjaguin1993:findings:002", "subject": "equilibrium thickness of free water films", "object": "interaction between hydrate shells", "relation": "explained_by"}
+{"claim_id": "derjaguin1993:findings:004", "subject": "free films of higher alcohols in aniline", "object": "Pure aniline and solutions of fatty acids and naphthalene in it", "relation": "outperforms"}
+{"claim_id": "derjaguin1993:findings:006", "subject": "film radius R", "object": "Film lifetime", "relation": "raises"}
+{"claim_id": "derjaguin1993:findings:006", "subject": "alcohol concentration", "object": "slope of lifetime-vs-R lines", "relation": "raises"}
+{"claim_id": "derjaguin1993:findings:006", "subject": "concentration C", "object": "Film lifetime", "relation": "raises"}
+{"claim_id": "derjaguin1993:findings:006", "subject": "chain length", "object": "Film lifetime", "relation": "raises"}
+{"claim_id": "derjaguin1993:findings:007", "subject": "h_min = a*eta*r^2/(sigma*tau)", "object": "film edge minimum thickness", "relation": "predicts"}
+{"claim_id": "derjaguin1993:findings:007", "subject": "stability", "object": "radial stretching and diffusion of solute to the surface", "relation": "explained_by"}
+{"claim_id": "derjaguin1993:findings:007", "subject": "radial stretching and diffusion of solute to the surface", "object": "lifetime approximately proportional to R", "relation": "predicts"}
+{"claim_id": "derjaguin1993:context:000", "subject": "the stability of free films and froths", "object": "the local increase in surface tension a due to the drop in specific adsorption", "relation": "explained_by"}
+{"claim_id": "facchini2000:findings:001", "subject": "Neutral compounds", "object": "surface tension decrease", "relation": "lowers"}
+{"claim_id": "facchini2000:findings:001", "subject": "two acidic fractions", "object": "surface tension decrease", "relation": "lowers"}
+{"claim_id": "facchini2000:findings:001", "subject": "polycarboxylic acids", "object": "mono-/dicarboxylic acids", "relation": "outperforms"}
+{"claim_id": "facchini2000:findings:001", "subject": "surface tension decrease", "object": "sum of the three fractions", "relation": "agrees_with"}
+{"claim_id": "facchini2000:findings:002", "subject": "polycarboxylic acid fraction", "object": "mono- and dicarboxylic acid fraction", "relation": "outperforms"}
+{"claim_id": "facchini2000:findings:002", "subject": "polycarboxylic acid fraction", "object": "neutral compound fraction", "relation": "outperforms"}
+{"claim_id": "facchini2000:findings:003", "subject": "viscoelastic behaviour", "object": "soluble substances rather than insoluble ones", "relation": "explained_by"}
+{"claim_id": "forestieri2018:findings:000", "subject": "oleic acid", "object": "surface tension", "relation": "lowers"}
+{"claim_id": "forestieri2018:findings:002", "subject": "A0 values for oleic acid in droplets", "object": "macroscopic Langmuir trough systems", "relation": "agrees_with"}
+{"claim_id": "forestieri2018:findings:002", "subject": "film-model \u03c0 values", "object": "macroscopic Langmuir trough systems", "relation": "contradicts"}
+{"claim_id": "forestieri2018:findings:002", "subject": "film-model \u03c0 values", "object": "physical differences such as rapid droplet growth over seconds versus slow trough compression", "relation": "explained_by"}
+{"claim_id": "forestieri2018:findings:003", "subject": "Upper-limit \u03c0", "object": "the film model", "relation": "agrees_with"}
+{"claim_id": "forestieri2018:findings:004", "subject": "The myristic acid A0 from droplets", "object": "the fresh-subphase macroscopic isotherm", "relation": "agrees_with"}
+{"claim_id": "forestieri2018:findings:004", "subject": "The myristic acid A0 from droplets", "object": "the used-subphase one", "relation": "contradicts"}
+{"claim_id": "forestieri2018:findings:005", "subject": "palmitic acid", "object": "droplet sizes", "relation": "lowers"}
+{"claim_id": "forestieri2018:findings:005", "subject": "droplet sizes", "object": "kinetic inhibition of water uptake", "relation": "explained_by"}
+{"claim_id": "forestieri2018:findings:005", "subject": "coating thickness", "object": "suppression", "relation": "lowers"}
+{"claim_id": "garciamateos1990:context:000", "subject": "cmc", "object": "intersection of two straight lines in a conductivity vs concentration plot", "relation": "measured_by"}
+{"claim_id": "garciamateos1990:context:000", "subject": "the new method", "object": "the conductivity/concentration plot affords a curve that is not compatible with two straight lines", "relation": "motivated_by"}
+{"claim_id": "garciamateos1990:findings:000", "subject": "cmc", "object": "deconvolution into Gaussians of the second derivative of the conductivity/concentration data, followed by two consecutive numerical integrations", "relation": "measured_by"}
+{"claim_id": "garciamateos1990:findings:001", "subject": "cmc", "object": "Gaussian-fit", "relation": "measured_by"}
+{"claim_id": "garciamateos1990:findings:002", "subject": "an intense Gaussian", "object": "mixed micelle formation", "relation": "explained_by"}
+{"claim_id": "hoseintabar2025:findings:000", "subject": "GS1", "object": "the monomeric IL", "relation": "outperforms"}
+{"claim_id": "hoseintabar2025:findings:000", "subject": "GS2", "object": "the monomeric IL", "relation": "outperforms"}
+{"claim_id": "israelachvili1976:findings:003", "subject": "the ellipse-of-revolution model", "object": "an area nearly invariant with chain length", "relation": "predicts"}
+{"claim_id": "israelachvili1976:findings:003", "subject": "an area nearly invariant with chain length", "object": "Tanford's ellipsoidal calculation", "relation": "contradicts"}
+{"claim_id": "israelachvili1976:findings:009", "subject": "tubular bilayer vesicles", "object": "free energy per amphiphile", "relation": "raises"}
+{"claim_id": "israelachvili1976:context:000", "subject": "Prior thermodynamic models of micellization", "object": "spherical micelles", "relation": "predicts"}
+{"claim_id": "israelachvili1976:context:000", "subject": "spheres", "object": "observed rod-like micelles and bilayers", "relation": "contradicts"}
+{"claim_id": "jafarbeigi2026:findings:007", "subject": "ZTCP nanofluid", "object": "ZnO\u2013TiO2 nanofluid without CTAB/polydopamine", "relation": "outperforms"}
+{"claim_id": "jafarbeigi2026:findings:007", "subject": "ZTCP nanofluid", "object": "ZnO\u2013TiO2 nanofluid without CTAB/polydopamine", "relation": "outperforms"}
+{"claim_id": "kabeil2025:findings:000", "subject": "Rhamnolipids", "object": "surface tension", "relation": "lowers"}
+{"claim_id": "kabeil2025:findings:000", "subject": "Rhamnolipids", "object": "interfacial tension", "relation": "lowers"}
+{"claim_id": "kabeil2025:findings:003", "subject": "surface tension reduction", "object": "1.4% NaCl concentration", "relation": "requires"}
+{"claim_id": "kabeil2025:findings:005", "subject": "P. aeruginosa UW-1", "object": "Rhamnolipids", "relation": "produces"}
+{"claim_id": "kabeil2025:findings:005", "subject": "vegetable oils (canola, soybean)", "object": "glucose", "relation": "outperforms"}
+{"claim_id": "kabeil2025:findings:007", "subject": "Rhamnolipids", "object": "mineralization", "relation": "raises"}
+{"claim_id": "kabeil2025:findings:009", "subject": "Rhamnolipids", "object": "tap water", "relation": "outperforms"}
+{"claim_id": "kabeil2025:findings:009", "subject": "Rhamnolipids", "object": "synthetic surfactants", "relation": "outperforms"}
+{"claim_id": "kabeil2025:findings:009", "subject": "Cu2+", "object": "Pb2+", "relation": "outperforms"}
+{"claim_id": "kabeil2025:findings:009", "subject": "Pb2+", "object": "Zn2+", "relation": "outperforms"}
+{"claim_id": "kabeil2025:findings:009", "subject": "Zn2+", "object": "Fe3+", "relation": "outperforms"}
+{"claim_id": "kabeil2025:findings:010", "subject": "Rhamnolipids", "object": "Heterosigma akashiwo", "relation": "lowers"}
+{"claim_id": "kabeil2025:findings:011", "subject": "biocontrol", "object": "Rhamnolipids", "relation": "requires"}
+{"claim_id": "kabeil2025:findings:012", "subject": "Long-chain rhamnolipids from Burkholderia thailandensis", "object": "biofilm formation", "relation": "lowers"}
+{"claim_id": "kabeil2025:findings:013", "subject": "synthetic surfactants", "object": "biosurfactants", "relation": "outperforms"}
+{"claim_id": "kabeil2025:findings:014", "subject": "Paraburkholderia spp.", "object": "rhamnolipid methyl esters", "relation": "produces"}
+{"claim_id": "kabeil2025:findings:014", "subject": "rhamnolipid methyl esters", "object": "Pseudomonas rhamnolipids", "relation": "outperforms"}
+{"claim_id": "kabeil2025:findings:014", "subject": "rhamnolipid methyl esters", "object": "Pseudomonas rhamnolipids", "relation": "outperforms"}
+{"claim_id": "kabeil2025:findings:014", "subject": "rhamnolipid methyl esters", "object": "Pseudomonas rhamnolipids", "relation": "outperforms"}
+{"claim_id": "kabeil2025:context:000", "subject": "strategies such as engineered yeast and recombinant P. putida", "object": "need to further decrease production costs", "relation": "motivated_by"}
+{"claim_id": "kleinheins2025:findings:002", "subject": "a mixed particle", "object": "pure NaCl", "relation": "agrees_with"}
+{"claim_id": "kleinheins2025:findings:002", "subject": "neglecting bulk depletion", "object": "surface tension lowering", "relation": "raises"}
+{"claim_id": "kleinheins2025:findings:006", "subject": "temperature", "object": "SScrit", "relation": "lowers"}
+{"claim_id": "kleinheins2025:findings:006", "subject": "temperature", "object": "the relative difference between classical K\u00f6hler and Eberhart\u2013monolayer results", "relation": "lowers"}
+{"claim_id": "kleinheins2025:findings:006", "subject": "the relative difference between classical K\u00f6hler and Eberhart\u2013monolayer results", "object": "water's surface tension has stronger temperature dependence than oleic acid's", "relation": "explained_by"}
+{"claim_id": "liu2022:findings:000", "subject": "FC-1", "object": "interfacial tension", "relation": "lowers"}
+{"claim_id": "liu2022:findings:000", "subject": "FC-2", "object": "interfacial tension", "relation": "lowers"}
+{"claim_id": "liu2022:findings:000", "subject": "FC-3", "object": "interfacial tension", "relation": "lowers"}
+{"claim_id": "liu2022:findings:001", "subject": "FC-1", "object": "contact angle", "relation": "raises"}
+{"claim_id": "liu2022:findings:002", "subject": "FC-1", "object": "Injection pressure", "relation": "lowers"}
+{"claim_id": "liu2022:findings:004", "subject": "FC-1", "object": "water-phase permeability", "relation": "raises"}
+{"claim_id": "liu2022:findings:004", "subject": "GS surfactant", "object": "water-phase permeability", "relation": "raises"}
+{"claim_id": "lu2024:findings:000", "subject": "C8\u03b1Glc", "object": "C8\u03b2Gal", "relation": "outperforms"}
+{"claim_id": "lu2024:findings:000", "subject": "C8\u03b2Gal", "object": "C8\u03b2Glc", "relation": "outperforms"}
+{"claim_id": "lu2024:findings:000", "subject": "C8\u03b2Gal", "object": "C8\u03b1Gal", "relation": "outperforms"}
+{"claim_id": "lu2024:findings:000", "subject": "C8\u03b2Gal Tk", "object": "42 \u00b0C derived from the earlier phase diagram", "relation": "contradicts"}
+{"claim_id": "lu2024:findings:001", "subject": "higher Tk values", "object": "crystal packing", "relation": "explained_by"}
+{"claim_id": "lu2024:findings:002", "subject": "Alkyl uronates", "object": "methyl 6-O-acyl-\u03b1-glucopyranosides", "relation": "outperforms"}
+{"claim_id": "lu2024:findings:004", "subject": "Octyl galactosides", "object": "octyl glucosides", "relation": "outperforms"}
+{"claim_id": "lu2024:findings:005", "subject": "Glucose-derived esters", "object": "surface tension", "relation": "lowers"}
+{"claim_id": "lu2024:findings:005", "subject": "chain length", "object": "\u03b3cmc", "relation": "lowers"}
+{"claim_id": "lu2024:findings:006", "subject": "chain length", "object": "Log CMC", "relation": "lowers"}
+{"claim_id": "lu2024:findings:006", "subject": "chain length", "object": "Log CMC", "relation": "lowers"}
+{"claim_id": "lu2024:findings:007", "subject": "Me\u03b1Glc(C=O)OC8", "object": "Me\u03b1GlcO(C=O)C7", "relation": "outperforms"}
+{"claim_id": "lu2024:findings:007", "subject": "Me\u03b1Glc(C=O)OC8", "object": "C8\u03b1Glc", "relation": "outperforms"}
+{"claim_id": "lu2024:findings:007", "subject": "Me\u03b1Glc(C=O)OC8", "object": "C8\u03b2Glc", "relation": "outperforms"}
+{"claim_id": "lu2024:findings:007", "subject": "Me\u03b1GlcO(C=O)C7", "object": "C8\u03b1Glc", "relation": "outperforms"}
+{"claim_id": "lu2024:findings:007", "subject": "Me\u03b1GlcO(C=O)C7", "object": "C8\u03b2Glc", "relation": "outperforms"}
+{"claim_id": "lu2024:findings:008", "subject": "no significant influence of ester orientation", "object": "Razafindralambo et al.'s report", "relation": "contradicts"}
+{"claim_id": "lu2024:findings:008", "subject": "chain length", "object": "Amin", "relation": "raises"}
+{"claim_id": "lu2024:findings:009", "subject": "Me\u03b2Gal-based esters", "object": "Me\u03b1Glc-based esters", "relation": "outperforms"}
+{"claim_id": "lu2024:findings:009", "subject": "Me\u03b2Gal(C=O)OC8", "object": "Me\u03b2GalO(C=O)C7", "relation": "outperforms"}
+{"claim_id": "moone2025:findings:000", "subject": "nonionic EFA", "object": "EFA-rich top layer", "relation": "forms"}
+{"claim_id": "moone2025:findings:001", "subject": "BAS", "object": "contact angle", "relation": "lowers"}
+{"claim_id": "moone2025:findings:001", "subject": "AES", "object": "contact angle", "relation": "lowers"}
+{"claim_id": "moone2025:findings:001", "subject": "PUF-AES", "object": "PUF-BAS", "relation": "outperforms"}
+{"claim_id": "moone2025:findings:002", "subject": "became hazy during curing", "object": "phase separation", "relation": "explained_by"}
+{"claim_id": "moone2025:findings:002", "subject": "urea", "object": "phase separation", "relation": "lowers"}
+{"claim_id": "moone2025:findings:003", "subject": "BAS and AES", "object": "PUF-WA counterparts", "relation": "agrees_with"}
+{"claim_id": "moone2025:findings:003", "subject": "PUF-WA counterparts", "object": "PF-WA coatings", "relation": "outperforms"}
+{"claim_id": "moone2025:findings:004", "subject": "powders", "object": "WAs", "relation": "produces"}
+{"claim_id": "moone2025:findings:005", "subject": "EFA-containing coatings", "object": "PUF or PF", "relation": "agrees_with"}
+{"claim_id": "moone2025:findings:005", "subject": "wiping with wet and dry tissue", "object": "contact angle", "relation": "raises"}
+{"claim_id": "moone2025:findings:007", "subject": "EFA", "object": "BAS", "relation": "outperforms"}
+{"claim_id": "moone2025:findings:007", "subject": "EFA", "object": "AES", "relation": "outperforms"}
+{"claim_id": "moone2025:findings:009", "subject": "cmc", "object": "surface tension", "relation": "measured_by"}
+{"claim_id": "ondo2024:findings:000", "subject": "RaMe-\u03b1-CD", "object": "\u03b1-CD", "relation": "outperforms"}
+{"claim_id": "ondo2024:findings:000", "subject": "\u03b1-CD", "object": "\u03b2-CD", "relation": "outperforms"}
+{"claim_id": "ondo2024:findings:000", "subject": "\u03b2-CD", "object": "HP-\u03b2-CD", "relation": "outperforms"}
+{"claim_id": "ondo2024:findings:000", "subject": "HP-\u03b2-CD", "object": "HP-\u03b1-CD", "relation": "outperforms"}
+{"claim_id": "ondo2024:findings:000", "subject": "HP-\u03b1-CD", "object": "\u03b3-CD", "relation": "outperforms"}
+{"claim_id": "ondo2024:findings:000", "subject": "temperature", "object": "1:1 binding constant", "relation": "lowers"}
+{"claim_id": "ondo2024:findings:004", "subject": "an extreme in \u0394Q/\u0394n", "object": "calorimetric titrations", "relation": "measured_by"}
+{"claim_id": "ondo2024:findings:004", "subject": "The basic mass-action model", "object": "curve shapes", "relation": "agrees_with"}
+{"claim_id": "ondo2024:findings:004", "subject": "calculated CMCs", "object": "higher-order complexes not captured", "relation": "explained_by"}
+{"claim_id": "peng2024:findings:004", "subject": "temperature", "object": "cmc", "relation": "raises"}
+{"claim_id": "peng2024:findings:004", "subject": "temperature", "object": "cmc", "relation": "raises"}
+{"claim_id": "peng2024:findings:004", "subject": "temperature", "object": "cmc", "relation": "raises"}
+{"claim_id": "peng2024:findings:006", "subject": "Critical packing parameter P", "object": "vesicles", "relation": "predicts"}
+{"claim_id": "peng2024:findings:006", "subject": "vesicles", "object": "TEM", "relation": "agrees_with"}
+{"claim_id": "peng2024:findings:006", "subject": "Critical packing parameter P", "object": "rod-like micelles", "relation": "predicts"}
+{"claim_id": "peng2024:findings:006", "subject": "SFDC vesicles", "object": "rod-like micelles", "relation": "contradicts"}
+{"claim_id": "peng2024:findings:006", "subject": "P being underestimated", "object": "lc was approximated as l", "relation": "explained_by"}
+{"claim_id": "peng2024:findings:006", "subject": "SFDC/HTAB", "object": "rod-like micelles", "relation": "forms"}
+{"claim_id": "peng2024:findings:007", "subject": "SFDC", "object": "SFDC-L", "relation": "outperforms"}
+{"claim_id": "peng2024:findings:008", "subject": "Deff/Ds", "object": "diffusion-controlled adsorption at the air/water interface", "relation": "explained_by"}
+{"claim_id": "peng2024:context:000", "subject": "SFDC and SFDC/HTAB", "object": "few reports exist on dual-fluorocarbon-chain surfactants, and almost none on their combination with hydrocarbon surfactants", "relation": "motivated_by"}
+{"claim_id": "prisle2021:findings:000", "subject": "mass-based full partitioning model (P)", "object": "K\u00f6hler theory", "relation": "extends"}
+{"claim_id": "prisle2021:findings:000", "subject": "mass-based full partitioning model (P)", "object": "ternary parametrizations of surface tension and water activity", "relation": "requires"}
+{"claim_id": "prisle2021:findings:002", "subject": "Models (P), (S) and (K)", "object": "measured critical supersaturations", "relation": "agrees_with"}
+{"claim_id": "prisle2021:findings:002", "subject": "partitioning models (P) and (S)", "object": "CCN activity", "relation": "contradicts"}
+{"claim_id": "prisle2021:findings:002", "subject": "bulk model (B)", "object": "experimental critical supersaturations", "relation": "contradicts"}
+{"claim_id": "prisle2021:findings:003", "subject": "mass-based full partitioning model (P)", "object": "pure-NAFA data", "relation": "agrees_with"}
+{"claim_id": "prisle2021:findings:003", "subject": "model (S)", "object": "pure-NAFA data", "relation": "agrees_with"}
+{"claim_id": "prisle2021:findings:006", "subject": "Models (S), (I) and (K)", "object": "critical droplet properties (SSc, Kelvin and Raoult terms, growth factors)", "relation": "predicts"}
+{"claim_id": "prisle2021:findings:006", "subject": "Models (S), (I) and (K)", "object": "mass-based full partitioning model (P)", "relation": "agrees_with"}
+{"claim_id": "prisle2021:findings:007", "subject": "neglecting surface activity altogether", "object": "including surface tension effects of NAFA without considering the altered bulk-phase composition from surface partitioning in droplets", "relation": "outperforms"}
+{"claim_id": "prisle2021:findings:007", "subject": "basic K\u00f6hler agreement", "object": "cancellation between Kelvin and Raoult terms", "relation": "explained_by"}
+{"claim_id": "prisle2021:findings:008", "subject": "activation", "object": "bulk depletion from surface partitioning", "relation": "explained_by"}
+{"claim_id": "prisle2021:context:000", "subject": "a K\u00f6hler model assuming macroscopic-solution surface tension", "object": "CCN activity", "relation": "contradicts"}
+{"claim_id": "rotenberg1983:findings:000", "subject": "interfacial tension", "object": "axisymmetric drop shapes", "relation": "measured_by"}
+{"claim_id": "rotenberg1983:findings:000", "subject": "contact angle", "object": "axisymmetric drop shapes", "relation": "measured_by"}
+{"claim_id": "rotenberg1983:context:000", "subject": "Prior tabular methods (Bashforth and Adams; Fordham)", "object": "separate treatment of sessile and pendant drops", "relation": "requires"}
+{"claim_id": "rotenberg1983:context:000", "subject": "Prior tabular methods (Bashforth and Adams; Fordham)", "object": "precise measurement of a few critical points", "relation": "requires"}
+{"claim_id": "rotenberg1983:context:000", "subject": "Maze and Burnet's regression approach", "object": "initial estimates from tables", "relation": "requires"}
+{"claim_id": "shahabadi2025:findings:000", "subject": "electrodeformation results", "object": "extrapolated literature data", "relation": "agrees_with"}
+{"claim_id": "shahabadi2025:findings:003", "subject": "SMS", "object": "surface tension", "relation": "lowers"}
+{"claim_id": "shahabadi2025:findings:003", "subject": "SES", "object": "surface tension", "relation": "lowers"}
+{"claim_id": "shahabadi2025:findings:003", "subject": "SES", "object": "SMS", "relation": "outperforms"}
+{"claim_id": "shahabadi2025:findings:005", "subject": "Growth factor curves of ternary CA\u2013OS systems", "object": "binary CA", "relation": "agrees_with"}
+{"claim_id": "singh2024:findings:000", "subject": "ClxNa concentration", "object": "cmc", "relation": "raises"}
+{"claim_id": "singh2024:findings:000", "subject": "ClxNa concentration", "object": "cmc", "relation": "raises"}
+{"claim_id": "singh2024:findings:000", "subject": "CTAB", "object": "TTAB", "relation": "outperforms"}
+{"claim_id": "singh2024:findings:003", "subject": "CMC vs temperature is nonlinear and U-shaped", "object": "competing headgroup dehydration (favoring micellization at lower T) and disruption of structured water around hydrophobic groups (dominant above 298.15 K)", "relation": "explained_by"}
+{"claim_id": "singh2024:context:000", "subject": "cmc", "object": "conductivity", "relation": "measured_by"}
+{"claim_id": "singh2024:context:000", "subject": "cmc", "object": "surface tension method", "relation": "measured_by"}
+{"claim_id": "singh2025:findings:001", "subject": "CPF concentration", "object": "cmc", "relation": "raises"}
+{"claim_id": "singh2025:findings:001", "subject": "cmc", "object": "electrostatic repulsion between CPF's negative sites and sulphate headgroups", "relation": "explained_by"}
+{"claim_id": "singh2025:findings:002", "subject": "temperature", "object": "cmc", "relation": "raises"}
+{"claim_id": "singh2025:findings:002", "subject": "temperature", "object": "cmc", "relation": "raises"}
+{"claim_id": "singh2025:findings:002", "subject": "temperature", "object": "cmc", "relation": "raises"}
+{"claim_id": "singh2025:findings:003", "subject": "SDS", "object": "the cationic surfactants", "relation": "outperforms"}
+{"claim_id": "singh2025:findings:005", "subject": "CPF", "object": "\u0394H\u00b0m", "relation": "lowers"}
+{"claim_id": "singh2025:findings:005", "subject": "1 mM CTAB enthalpy", "object": "second-order polynomial fitting", "relation": "requires"}
+{"claim_id": "singh2025:findings:009", "subject": "shift in the hydroxyl (O\u2013H) stretching frequency of CPF", "object": "FTIR spectra", "relation": "measured_by"}
+{"claim_id": "singh2025:findings:009", "subject": "shift in the hydroxyl (O\u2013H) stretching frequency of CPF", "object": "drug\u2013surfactant interaction", "relation": "explained_by"}
+{"claim_id": "staskiewicz2024:findings:000", "subject": "modified SIFT passive droplet sorter", "object": "earlier SIFT systems", "relation": "outperforms"}
+{"claim_id": "staskiewicz2024:findings:003", "subject": "passive sorting", "object": "around 50 CMC", "relation": "requires"}
+{"claim_id": "tanford1974:findings:000", "subject": "the repulsion constant a", "object": "the calculated cmc", "relation": "raises"}
+{"claim_id": "tanford1974:findings:000", "subject": "the repulsion constant a", "object": "the optimal micelle size m*", "relation": "lowers"}
+{"claim_id": "tanford1974:findings:004", "subject": "the experimental m*\u2013cmc relations", "object": "Different head-group W functions", "relation": "requires"}
+{"claim_id": "tanford1974:findings:004", "subject": "the extra-flattened function", "object": "C12H25NH3Cl data", "relation": "agrees_with"}
+{"claim_id": "tanford1974:findings:005", "subject": "larger experimental ratios", "object": "two populations or micelle association", "relation": "explained_by"}
+{"claim_id": "tanford1974:findings:007", "subject": "total concentration", "object": "fraction of amphiphile in prolate micelles", "relation": "raises"}
+{"claim_id": "tanford1974:findings:008", "subject": "calculated dependence of RT d ln cmc/dnc", "object": "experimental \u2212710 (N-alkyl betaines)", "relation": "agrees_with"}
+{"claim_id": "tanford1974:findings:008", "subject": "calculated dependence of RT d ln cmc/dnc", "object": "\u2212715 cal/mol (hexaoxyethylene glycols)", "relation": "agrees_with"}
+{"claim_id": "tanford1974:findings:008", "subject": "predicted m* versus chain length", "object": "mw data", "relation": "agrees_with"}
+{"claim_id": "taylor1998:findings:006", "subject": "Ripening results with hexadecane, octadecane and tetradecane additives", "object": "literature reports that higher alkanes have solubilities similar to dodecane", "relation": "contradicts"}
+{"claim_id": "taylor1998:findings:006", "subject": "chain length", "object": "aqueous solubility", "relation": "lowers"}
+{"claim_id": "taylor1998:findings:006", "subject": "high literature values", "object": "dispersed microdroplets", "relation": "explained_by"}
+{"claim_id": "taylor1998:findings:007", "subject": "average radius", "object": "crystallization and redissolution of octadecane in smaller droplets", "relation": "explained_by"}
+{"claim_id": "taylor1998:findings:007", "subject": "turbidity", "object": "crystallization and redissolution of octadecane in smaller droplets", "relation": "explained_by"}
+{"claim_id": "taylor1998:findings:009", "subject": "alkane solubility", "object": "the group contribution law", "relation": "agrees_with"}
+{"claim_id": "taylor1998:findings:009", "subject": "the high GLC values", "object": "stranded alkane microdroplets in the aqueous phase", "relation": "explained_by"}
+{"claim_id": "taylor1998:findings:011", "subject": "Ostwald ripening rate measurement", "object": "factor of 2.5 between experimental and LSW rates", "relation": "requires"}
+{"claim_id": "taylor1998:findings:011", "subject": "Ostwald ripening rate measurement", "object": "oil diffusion coefficient", "relation": "requires"}
+{"claim_id": "taylor1998:findings:014", "subject": "low-solubility additive", "object": "Ostwald ripening", "relation": "lowers"}
+{"claim_id": "taylor1998:findings:014", "subject": "Kabal'nov et al. theory", "object": "hyperbolic dependence of rate on additive mole fraction", "relation": "predicts"}
+{"claim_id": "taylor1998:findings:014", "subject": "Kabal'nov et al. theory", "object": "broadening of the size distribution", "relation": "predicts"}
+{"claim_id": "taylor1998:findings:014", "subject": "Kabal'nov et al. theory", "object": "possible bimodal systems", "relation": "predicts"}
+{"claim_id": "varjani2017:findings:000", "subject": "Rhamnolipid biosynthesis", "object": "three enzymatic reactions", "relation": "requires"}
+{"claim_id": "varjani2017:findings:000", "subject": "RhlA", "object": "HAAs", "relation": "produces"}
+{"claim_id": "varjani2017:findings:000", "subject": "RhlB rhamnosyl transferase", "object": "mono-rhamnolipid", "relation": "produces"}
+{"claim_id": "varjani2017:findings:000", "subject": "RhlC", "object": "di-rhamnolipid", "relation": "produces"}
+{"claim_id": "varjani2017:context:000", "subject": "optimized production using renewable substrates and efficient downstream processing", "object": "high production cost", "relation": "motivated_by"}
+{"claim_id": "wenzel1936:findings:001", "subject": "roughened surface", "object": "wetting properties of the solid", "relation": "raises"}
+{"claim_id": "wenzel1936:findings:002", "subject": "roughness factor", "object": "cos value", "relation": "raises"}
+{"claim_id": "wenzel1936:findings:002", "subject": "tar failed to wet ground limestone", "object": "roughness factor", "relation": "explained_by"}
+{"claim_id": "wenzel1936:findings:003", "subject": "roughness factor", "object": "contact angle", "relation": "raises"}
+{"claim_id": "wenzel1936:findings:003", "subject": "contact angle", "object": "effectiveness as a water-repelling agent", "relation": "raises"}
+{"claim_id": "wenzel1936:findings:004", "subject": "contact angle", "object": "tilting plate method", "relation": "measured_by"}
+{"claim_id": "wenzel1936:findings:004", "subject": "Readings must be taken dynamically, with the cell raised slowly", "object": "static readings are described as most unreliable", "relation": "explained_by"}
+{"claim_id": "wenzel1936:findings:007", "subject": "pressing under a hot iron", "object": "contact angle", "relation": "raises"}
+{"claim_id": "wenzel1936:findings:008", "subject": "Hydrostatic pressure", "object": "fabric construction", "relation": "explained_by"}
+{"claim_id": "wenzel1936:findings:008", "subject": "aqueous emulsion", "object": "nonaqueous wax solution", "relation": "outperforms"}
+{"claim_id": "wenzel1936:findings:008", "subject": "resistance to water under pressure", "object": "effects on thread dimensions and air porosity", "relation": "explained_by"}
+{"claim_id": "wenzel1936:context:000", "subject": "Variations in the wetting properties of a solid", "object": "surface contamination", "relation": "explained_by"}
+{"claim_id": "wenzel1936:context:000", "subject": "variations in a solid's wetting properties", "object": "surface roughness", "relation": "explained_by"}
+{"claim_id": "whaval2026:findings:000", "subject": "temperature", "object": "cmc", "relation": "raises"}
+{"claim_id": "whaval2026:findings:000", "subject": "cmc", "object": "conductivity", "relation": "measured_by"}
+{"claim_id": "whaval2026:findings:001", "subject": "Azp-ILBS", "object": "conventional C14/C16 single-chain surfactants", "relation": "outperforms"}
+{"claim_id": "whaval2026:findings:004", "subject": "temperature", "object": "\u0394G\u00b0m", "relation": "raises"}
+{"claim_id": "whaval2026:findings:005", "subject": "temperature", "object": "\u0394G\u00b0m trans", "relation": "lowers"}
+{"claim_id": "whaval2026:findings:005", "subject": "temperature", "object": "cmc", "relation": "raises"}
+{"claim_id": "whaval2026:findings:005", "subject": "\u0394G\u00b0m trans shifted from positive to negative with increasing temperature even as cmc increased", "object": "enthalpy\u2013entropy compensation and temperature-dependent solvent\u2013surfactant interactions", "relation": "explained_by"}
+{"claim_id": "whaval2026:findings:006", "subject": "temperature", "object": "\u0394H\u00b0m", "relation": "lowers"}
+{"claim_id": "whaval2026:context:000", "subject": "carbon in the cyclic ring", "object": "cmc", "relation": "lowers"}
+{"claim_id": "whaval2026:context:000", "subject": "seven-membered azepanium design", "object": "most ILBSs feature five- or six-membered rings", "relation": "motivated_by"}
+{"claim_id": "zisman1964:findings:003", "subject": "wettability", "object": "nature and packing of the exposed surface atoms", "relation": "explained_by"}
+{"claim_id": "zisman1964:findings:005", "subject": "1-octanol and tri-o-cresyl phosphate", "object": "oriented monolayer", "relation": "forms"}
+{"claim_id": "zisman1964:findings:005", "subject": "appreciable contact angles", "object": "an oriented monolayer whose \u03b3c is less than the liquid's own surface tension", "relation": "explained_by"}
+{"claim_id": "zisman1964:findings:006", "subject": "these differences in spreadability", "object": "hydrolysis of the ester", "relation": "explained_by"}
+{"claim_id": "zisman1964:findings:006", "subject": "adsorbed hydrolysis product", "object": "monolayer", "relation": "forms"}
+{"claim_id": "zisman1964:findings:007", "subject": "Retraction of an adsorbed monolayer from a liquid", "object": "\u03b3LV exceeds \u03b3c of the film", "relation": "requires"}
+{"claim_id": "zisman1964:findings:007", "subject": "Oleic acid could not be retracted from hexadecane", "object": "its film has a higher \u03b3c than stearic acid's", "relation": "explained_by"}
+{"claim_id": "zisman1964:findings:011", "subject": "discontinuities", "object": "micelle formation", "relation": "requires"}
+{"claim_id": "zisman1964:context:000", "subject": "liquids containing polar-nonpolar molecules", "object": "adsorbed low-energy films", "relation": "forms"}
+{"claim_id": "zisman1964:findings:013", "subject": "abhesive (mold-release) action", "object": "poor wetting", "relation": "explained_by"}
+{"claim_id": "zisman1964:findings:013", "subject": "roughness and voids or gas pockets at the interface, plus stress concentration", "object": "adhesion", "relation": "lowers"}
+{"claim_id": "zisman1964:findings:013", "subject": "contact angle", "object": "effectiveness of the release agent", "relation": "raises"}
+{"claim_id": "zisman1964:findings:013", "subject": "critical surface tension (\u03b3c)", "object": "effectiveness of the release agent", "relation": "lowers"}
+{"claim_id": "zisman1964:findings:014", "subject": "joints", "object": "the cohesive strength of existing adhesives", "relation": "outperforms"}
+{"claim_id": "zisman1964:findings:015", "subject": "contact angle", "object": "spreading", "relation": "lowers"}
+{"claim_id": "zisman1964:findings:015", "subject": "contact angle", "object": "stress concentrations", "relation": "raises"}
+{"claim_id": "zisman1964:findings:019", "subject": "lateral scatter of points in cos \u03b8 vs \u03b3LV plots", "object": "variation of \u03b3SL among liquids", "relation": "explained_by"}

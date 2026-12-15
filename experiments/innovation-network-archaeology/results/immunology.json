@@ -1,0 +1,163 @@
+{
+ "domain": "immunology",
+ "N": 602,
+ "papers": 173,
+ "distinct_times": 141,
+ "edges": 954,
+ "methods": {
+  "strength": {
+   "group": "baseline",
+   "rho": 0.3706412657875139,
+   "d_vs_strength": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "degree": {
+   "group": "baseline",
+   "rho": 0.37364872071703437,
+   "d_vs_strength": 0.003007454929520481,
+   "lo": -0.014144507742308906,
+   "hi": 0.01996901185739035
+  },
+  "random": {
+   "group": "baseline",
+   "rho": -0.04981066793886631,
+   "d_vs_strength": -0.4204519337263802,
+   "lo": -0.5160021458057222,
+   "hi": -0.31547931217666125
+  },
+  "spectral, claim graph": {
+   "group": "seriation",
+   "rho": 0.11285445834481683,
+   "d_vs_strength": -0.25778680744269705,
+   "lo": -0.3583260691257082,
+   "hi": -0.15190459523708325,
+   "covered": 1.0,
+   "rho_best_orientation": 0.11285445834481683
+  },
+  "spectral, claim graph [oldest-paper orientation]": {
+   "group": "seriation (1 date)",
+   "rho": 0.11285445834481683,
+   "d_vs_strength": -0.25778680744269705,
+   "lo": -0.3583260691257082,
+   "hi": -0.15190459523708325
+  },
+  "spectral, co-occurrence hypergraph": {
+   "group": "seriation",
+   "rho": -0.24068971012752458,
+   "d_vs_strength": -0.6113309759150385,
+   "lo": -0.7173955462751694,
+   "hi": -0.506423089087648,
+   "covered": 1.0,
+   "rho_best_orientation": 0.24068971012752458
+  },
+  "spectral, co-occurrence hypergraph [oldest-paper orientation]": {
+   "group": "seriation (1 date)",
+   "rho": -0.24068971012752458,
+   "d_vs_strength": -0.6113309759150385,
+   "lo": -0.7173955462751694,
+   "hi": -0.506423089087648
+  },
+  "paper seriation, earliest paper": {
+   "group": "seriation",
+   "rho": -0.095582600905534,
+   "d_vs_strength": -0.4662238666930479,
+   "lo": -0.5717226820745346,
+   "hi": -0.36692420243242,
+   "covered": 1.0,
+   "rho_best_orientation": 0.31537369141203886
+  },
+  "paper seriation, earliest paper [oldest-paper orientation]": {
+   "group": "seriation (1 date)",
+   "rho": -0.095582600905534,
+   "d_vs_strength": -0.4662238666930479,
+   "lo": -0.5717226820745346,
+   "hi": -0.36692420243242
+  },
+  "paper seriation + strength (rank mean)": {
+   "group": "seriation",
+   "rho": 0.1652218917534628,
+   "d_vs_strength": -0.20541937403405108,
+   "lo": -0.2690709235845933,
+   "hi": -0.147663009977996
+  },
+  "paper seriation [oldest-paper orientation] + strength (rank mean)": {
+   "group": "seriation (1 date)",
+   "rho": 0.1652218917534628,
+   "d_vs_strength": -0.20541937403405108,
+   "lo": -0.2690709235845933,
+   "hi": -0.147663009977996
+  },
+  "k-core, ties by strength": {
+   "group": "peeling",
+   "rho": 0.37048852519555475,
+   "d_vs_strength": -0.00015274059195913292,
+   "lo": -0.013821450443319566,
+   "hi": 0.014103377045106712
+  },
+  "onion layer, ties by strength": {
+   "group": "peeling",
+   "rho": 0.37100020959608526,
+   "d_vs_strength": 0.000358943808571377,
+   "lo": -0.014870141671428487,
+   "hi": 0.016596067246294335
+  },
+  "min-degree peeling, ties by strength": {
+   "group": "peeling",
+   "rho": 0.37053162522463207,
+   "d_vs_strength": -0.00010964056288181867,
+   "lo": -0.015703588728627618,
+   "hi": 0.01649946374035568
+  },
+  "closeness": {
+   "group": "centrality",
+   "rho": 0.2679009332890187,
+   "d_vs_strength": -0.10274033249849518,
+   "lo": -0.18428387368061888,
+   "hi": -0.024350694480309597
+  },
+  "PageRank": {
+   "group": "centrality",
+   "rho": 0.3064597430449457,
+   "d_vs_strength": -0.06418152274256816,
+   "lo": -0.09223844747509363,
+   "hi": -0.03314833326670504
+  },
+  "hops from Jordan centre, ties by strength": {
+   "group": "centrality",
+   "rho": 0.25036464278726167,
+   "d_vs_strength": -0.12027662300025221,
+   "lo": -0.1947204511494008,
+   "hi": -0.04744749788679473
+  },
+  "PA history sampler": {
+   "group": "history",
+   "rho": 0.3519451750551455,
+   "d_vs_strength": -0.018696090732368387,
+   "lo": -0.052377001008666,
+   "hi": 0.015081480588098562
+  }
+ },
+ "rho_strength_vs_degree": 0.9760110950404703,
+ "spectral_time_signal": {
+  "max_abs_rho": 0.2221491678652147,
+  "eigvec": 2,
+  "fiedler_abs_rho": 0.2221491678652147,
+  "papers": 156
+ },
+ "model_ceiling": {
+  "degree": {
+   "mean": 0.5057796349207396,
+   "sd": 0.029788901513608072
+  },
+  "PA history sampler": {
+   "mean": 0.42739884173167136,
+   "sd": 0.02535904694574452
+  },
+  "k-core, ties by degree": {
+   "mean": 0.4940104789551119,
+   "sd": 0.028649921467985725
+  }
+ },
+ "seconds": 4.856212854385376
+}

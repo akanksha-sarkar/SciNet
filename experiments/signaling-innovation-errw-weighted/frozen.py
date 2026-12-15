@@ -53,8 +53,10 @@ from scipy import sparse, stats
 import substrate as sub
 import werrw
 
-CUTOFFS = [2005, 2010, 2015]
+SIGNALING_CUTOFFS = [2005, 2010, 2015]   # other domains: choose_cutoffs() (CUTOFFS is set at the end)
 HORIZON = 5
+CUTOFF_QUANTILES = [0.3, 0.5, 0.7]       # signaling's cutoffs sit at ~0.29 / 0.51 / 0.66 of its papers
+MIN_CLASS = 10                          # a cutoff needs >= 10 entry points and >= 10 other nodes
 RECENT = 3          # years of "recent attention", t-2..t
 REPS = 300
 DWS = [0.0, 0.3, 3.0, 30.0]
@@ -179,7 +181,7 @@ def run_cutoff(t, keys, year, edges, rng) -> dict:
         out["predictors"][name] = {
             "auc": auc(s, positive),
             "rho_count": float(stats.spearmanr(s, count)[0]),
-            "hit_at": {k: float(hc[k - 1]) for k in HIT_K},
+            "hit_at": {k: float(hc[k - 1]) for k in HIT_K if k <= len(hc)},
             "hit_curve": hc.tolist(),
         }
     # paired bootstrap over nodes: AUC(predictor) - AUC(strength), 95% interval
@@ -287,9 +289,32 @@ def length_sweep(g, focus, T, positive, count, rng, dws=None) -> dict:
     return out
 
 
+def choose_cutoffs() -> list[int]:
+    """Cutoff years for a non-signaling domain: the publication years at CUTOFF_QUANTILES of
+    its papers (chronological), deduplicated, keeping those whose 5-year window gives at
+    least MIN_CLASS entry points and MIN_CLASS non-entry-points."""
+    keys, year, edges = papers()
+    cands = sorted({year[keys[min(len(keys) - 1, int(q * len(keys)))]] for q in CUTOFF_QUANTILES})
+    out = []
+    for t in cands:
+        labels, _ = frozen_graph(keys, year, edges, t)
+        if not labels:
+            continue
+        idx = {v: i for i, v in enumerate(labels)}
+        _, count, _ = window_targets(keys, year, edges, t, idx)
+        pos = int((count > 0).sum())
+        if pos >= MIN_CLASS and len(labels) - pos >= MIN_CLASS and focus_tokens(keys, year, edges, idx, t, 1):
+            out.append(t)
+    return out
+
+
 def main():
     keys, year, edges = papers()
     rng = np.random.default_rng(2024)
+    if not CUTOFFS:
+        print(f"no usable cutoff for domain {sub.base.DOMAIN!r} (needs >= {MIN_CLASS} entry points)")
+        sub.save_json("frozen.json", {"cutoffs": [], "note": "no usable cutoff"})
+        return
     res = []
     for t in CUTOFFS:
         r = run_cutoff(t, keys, year, edges, rng)
@@ -359,6 +384,8 @@ def pool_sweep(res, get, tag) -> list[dict]:
               " / ".join(f"{a:.2f}" for a in rows[-1]["rho_strength"]))
     return rows
 
+
+CUTOFFS = SIGNALING_CUTOFFS if sub.base.DOMAIN == "signaling" else choose_cutoffs()
 
 if __name__ == "__main__":
     main()

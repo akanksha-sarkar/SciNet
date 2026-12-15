@@ -28,8 +28,8 @@ sys.path.append(BASE_DIR)
 
 import common as base  # noqa: E402  (base experiment's data loading)
 
-RESULTS = os.path.join(HERE, "results")
-FIGURES = os.path.join(HERE, "figures")
+RESULTS = base.outdir(HERE, "results")      # results/domains/<d>/ for non-signaling domains
+FIGURES = base.outdir(HERE, "figures")
 
 
 def multiplicities() -> Counter:

@@ -1,0 +1,102 @@
+{"claim_id": "archer2004:findings:000", "subject": "dynamical density functional theory", "object": "Smoluchowski equation", "relation": "derives_from"}
+{"claim_id": "archer2004:findings:000", "subject": "dynamical density functional theory", "object": "general multibody interactions", "relation": "generalizes"}
+{"claim_id": "blanchet2009:findings:000", "subject": "m = md = 2(d-1)/d", "object": "exact balance in the mass-invariant scaling of diffusion and potential drift", "relation": "establishes"}
+{"claim_id": "carrillo2003:findings:011", "subject": "the a priori estimate F(\u03c1t|\u03c1\u221e) \u2264 W2(\u03c10,\u03c1\u221e)\u00b2/(4t) \u2264 C(\u03c10)/t", "object": "the method of Otto and Villani", "relation": "derives_from"}
+{"claim_id": "carrillo2009:findings:000", "subject": "Vlasov equation", "object": "Liouville equation", "relation": "derives_from"}
+{"claim_id": "carrillo2009:findings:000", "subject": "Vlasov equation", "object": "propagation of chaos", "relation": "requires"}
+{"claim_id": "carrillo2009:findings:000", "subject": "Vlasov equation", "object": "weak-coupling M/N scaling", "relation": "requires"}
+{"claim_id": "carrillo2009:findings:004", "subject": "continuity and momentum equations", "object": "previously proposed hydrodynamic system", "relation": "reduces_to"}
+{"claim_id": "carrillo2009:findings:007", "subject": "solutions of the stationary milling system", "object": "velocity field orthogonal to the force", "relation": "requires"}
+{"claim_id": "carrillo2009:findings:009", "subject": "two-mode stationary system", "object": "single-mill system", "relation": "reduces_to"}
+{"claim_id": "carrillo2009:findings:019", "subject": "kinetic theory approach", "object": "continuum description", "relation": "unifies"}
+{"claim_id": "carrillo2015:findings:006", "subject": "computed compactly supported steady states", "object": "porous medium Barenblatt solutions", "relation": "recovers"}
+{"claim_id": "carrillo2015:findings:014", "subject": "self-similar profiles", "object": "Dirac Delta at the origin", "relation": "converges_to"}
+{"claim_id": "carrillo2015:findings:018", "subject": "repulsive-attractive steady state", "object": "small diffusion regularization", "relation": "requires"}
+{"claim_id": "carrillo2019:context:000", "subject": "continuum description", "object": "mean-field limit", "relation": "requires"}
+{"claim_id": "carrillo2019:context:000", "subject": "aggregation-diffusion equations", "object": "aggregation equation", "relation": "motivated_by"}
+{"claim_id": "carrillo2019:context:007", "subject": "Hardy-Littlewood-Sobolev inequality", "object": "critical mass Mc(k,d)", "relation": "establishes"}
+{"claim_id": "carrillo2019:context:007", "subject": "radial compactly supported solutions", "object": "critical-mass steady states", "relation": "converges_to"}
+{"claim_id": "carrillo2019:context:015", "subject": "(\u03c1m, pm)", "object": "Hele-Shaw problem", "relation": "converges_to"}
+{"claim_id": "carrillo2019:context:016", "subject": "gradient flow of E\u221e", "object": "pedestrian crowd motion", "relation": "motivated_by"}
+{"claim_id": "carrillo2019:context:016", "subject": "gradient flows of Em", "object": "gradient flow of E\u221e", "relation": "approximates"}
+{"claim_id": "carrillo2019:context:016", "subject": "patch solutions of the constrained aggregation equation", "object": "characteristic function of a disk", "relation": "converges_to"}
+{"claim_id": "degond2008:findings:000", "subject": "discrete Couzin-Vicsek algorithm", "object": "stochastic differential equation on the sphere", "relation": "converges_to"}
+{"claim_id": "degond2008:findings:002", "subject": "\u00af\u03c9\u03b5", "object": "\u03a9\u03b5", "relation": "approximates"}
+{"claim_id": "degond2008:findings:005", "subject": "collision invariants of Q", "object": "one-dimensional space of constants", "relation": "reduces_to"}
+{"claim_id": "degond2008:findings:005", "subject": "generalized collision invariants", "object": "classical collision invariants of Q", "relation": "generalizes"}
+{"claim_id": "fetecau2011:findings:005", "subject": "particle-trajectory formulation of the 2D aggregation model", "object": "Beale\u2013Kato\u2013Majda type argument", "relation": "requires"}
+{"claim_id": "fetecau2011:findings:005", "subject": "particle-trajectory formulation of the 2D aggregation model", "object": "Biot\u2013Savart law/incompressible fluid framework", "relation": "motivated_by"}
+{"claim_id": "fetecau2011:findings:011", "subject": "force F", "object": "density's moments", "relation": "derives_from"}
+{"claim_id": "levine2000:context:001", "subject": "Toner and Tu", "object": "Vicsek et al.", "relation": "extends"}
+{"claim_id": "levine2000:findings:007", "subject": "continuum model's vortex solution", "object": "discrete model's vortex profile", "relation": "approximates"}
+{"claim_id": "likos2001:context:001", "subject": "Dijkstra et al.", "object": "diagrammatic expansion of the trace over small-particle degrees of freedom", "relation": "establishes"}
+{"claim_id": "likos2001:findings:012", "subject": "universal Gaussian function", "object": "effective potential between the centers of mass of two athermal polymer chains", "relation": "approximates"}
+{"claim_id": "likos2001:context:006", "subject": "Stillinger et al.", "object": "Gaussian core model", "relation": "establishes"}
+{"claim_id": "likos2001:findings:014", "subject": "Gaussian core model", "object": "hard-sphere system", "relation": "reduces_to"}
+{"claim_id": "likos2001:findings:027", "subject": "later improved perturbation theory", "object": "PWDA", "relation": "extends"}
+{"claim_id": "likos2001:findings:039", "subject": "Simulations of the monomer density profile c(r) of star polymers", "object": "Daoud-Cotton scaling exponent -4/3", "relation": "recovers"}
+{"claim_id": "likos2001:findings:042", "subject": "logarithmic-Yukawa potential", "object": "SANS data from 18-arm polyisoprene star solutions", "relation": "approximates"}
+{"claim_id": "likos2001:findings:052", "subject": "Rogers-Young closure calculations", "object": "experimental binodals", "relation": "approximates"}
+{"claim_id": "likos2001:context:016", "subject": "effective interaction between two parallel DNA cylinders", "object": "linearized Poisson-Boltzmann approximation", "relation": "derives_from"}
+{"claim_id": "likos2001:context:016", "subject": "effective interaction between two parallel DNA cylinders", "object": "XY-spin model", "relation": "generalizes"}
+{"claim_id": "marconi1999:findings:001", "subject": "deterministic DDF equation", "object": "continuity equation", "relation": "reduces_to"}
+{"claim_id": "marconi1999:findings:009", "subject": "WDA", "object": "symmetric equilibrium state (j=0)", "relation": "recovers"}
+{"claim_id": "marconi1999:context:002", "subject": "stochastic multiplicative-noise equation for the instantaneous density operator", "object": "Langevin equations of motion", "relation": "derives_from"}
+{"claim_id": "marconi1999:context:002", "subject": "stochastic multiplicative-noise equation for the instantaneous density operator", "object": "density functional formalism", "relation": "establishes"}
+{"claim_id": "marconi1999:context:002", "subject": "stochastic multiplicative-noise equation for the instantaneous density operator", "object": "averaging procedure", "relation": "requires"}
+{"claim_id": "marconi1999:context:005", "subject": "Lifshitz-Slyozov-Wagner theory", "object": "DDF equation", "relation": "derives_from"}
+{"claim_id": "marconi1999:context:006", "subject": "Fokker-Planck equation", "object": "deterministic DDF equation", "relation": "reduces_to"}
+{"claim_id": "motsch2011:context:003", "subject": "normalization pre-factor 1/N", "object": "mean-field limit", "relation": "motivated_by"}
+{"claim_id": "motsch2011:findings:008", "subject": "discrete system (5.3)", "object": "kinetic formulation (5.4)", "relation": "converges_to"}
+{"claim_id": "te2020:context:002", "subject": "Deterministic DDFT", "object": "Langevin equations", "relation": "derives_from"}
+{"claim_id": "te2020:context:002", "subject": "Deterministic DDFT", "object": "Smoluchowski equation", "relation": "derives_from"}
+{"claim_id": "te2020:context:002", "subject": "Deterministic DDFT", "object": "Mori-Zwanzig projection operator method", "relation": "derives_from"}
+{"claim_id": "te2020:findings:002", "subject": "Deterministic DDFT", "object": "H-theorem", "relation": "establishes"}
+{"claim_id": "te2020:findings:003", "subject": "DDFT", "object": "adiabatic approximation", "relation": "requires"}
+{"claim_id": "te2020:findings:004", "subject": "DDFT", "object": "Brownian dynamics simulations", "relation": "approximates"}
+{"claim_id": "te2020:findings:005", "subject": "DDFT with hydrodynamic interactions", "object": "Smoluchowski equation with a two-particle diffusion tensor", "relation": "derives_from"}
+{"claim_id": "te2020:findings:006", "subject": "advected DDFT equation", "object": "standard DDFT equation", "relation": "reduces_to"}
+{"claim_id": "te2020:findings:009", "subject": "advected PFC equation", "object": "advected DDFT", "relation": "derives_from"}
+{"claim_id": "te2020:findings:011", "subject": "Wensink-L\u00f6wen model", "object": "weak activity", "relation": "requires"}
+{"claim_id": "te2020:findings:012", "subject": "DDFT for hydrodynamically interacting microswimmers", "object": "Stokes' equation", "relation": "requires"}
+{"claim_id": "te2020:findings:013", "subject": "Archer's inertial DDFT", "object": "Newton's equations of motion", "relation": "derives_from"}
+{"claim_id": "te2020:findings:013", "subject": "telegrapher's-type equation of motion for the density", "object": "closure assuming the term B(r,t) has the form \u03bd times the time-derivative of the density", "relation": "requires"}
+{"claim_id": "te2020:findings:014", "subject": "order-preserving dynamics (OPD)", "object": "particle-conserving dynamics (PCD)", "relation": "derives_from"}
+{"claim_id": "te2020:findings:016", "subject": "EDDFT", "object": "DDFT", "relation": "extends"}
+{"claim_id": "te2020:findings:017", "subject": "Chan and Finken", "object": "existence result for classical DDFT", "relation": "establishes"}
+{"claim_id": "te2020:findings:018", "subject": "DDFT", "object": "Brownian dynamics simulations", "relation": "recovers"}
+{"claim_id": "te2020:findings:019", "subject": "PFC models", "object": "DDFT", "relation": "derives_from"}
+{"claim_id": "te2020:context:005", "subject": "DDFT", "object": "MCT", "relation": "motivated_by"}
+{"claim_id": "te2020:context:008", "subject": "Titulaer and Wilemski", "object": "multiple-time-scale method", "relation": "establishes"}
+{"claim_id": "te2020:context:008", "subject": "DDFT", "object": "multiple-time-scale method", "relation": "derives_from"}
+{"claim_id": "te2020:findings:022", "subject": "multiple-time-scale expansion of the Kramers equation", "object": "overdamped DDFT", "relation": "recovers"}
+{"claim_id": "te2020:findings:022", "subject": "multiple-time-scale expansion of the Kramers equation", "object": "overdamped DDFT", "relation": "extends"}
+{"claim_id": "te2020:findings:023", "subject": "full renormalized perturbation theory result of Kim et al.", "object": "MCT", "relation": "recovers"}
+{"claim_id": "te2020:findings:026", "subject": "order-preserving dynamics (OPD)", "object": "Schindler et al.", "relation": "motivated_by"}
+{"claim_id": "te2020:findings:026", "subject": "order-preserving dynamics (OPD)", "object": "DDFT", "relation": "extends"}
+{"claim_id": "te2020:findings:027", "subject": "DDFT", "object": "Brownian dynamics simulations", "relation": "approximates"}
+{"claim_id": "te2020:findings:029", "subject": "quasicrystal formation", "object": "two different dominant wavenumbers", "relation": "requires"}
+{"claim_id": "te2020:findings:032", "subject": "dispersion relation \u03c9\u00b2(q) = q\u00b2kBT/(mS(q))", "object": "DDFT for atomic fluids", "relation": "derives_from"}
+{"claim_id": "te2020:findings:032", "subject": "dispersion relation \u03c9\u00b2(q) = q\u00b2kBT/(mS(q))", "object": "speed of sound cs = 1/\u221a(\u03c10 kBT \u03c7T)", "relation": "reduces_to"}
+{"claim_id": "te2020:findings:032", "subject": "dispersion relation \u03c9\u00b2(q) = q\u00b2kBT/(mS(q))", "object": "low temperatures and high densities", "relation": "requires"}
+{"claim_id": "te2020:context:009", "subject": "stochastic DDFT", "object": "hopping effects from thermal fluctuations", "relation": "motivated_by"}
+{"claim_id": "te2020:findings:033", "subject": "stochastic DDFT", "object": "mode coupling mechanisms", "relation": "establishes"}
+{"claim_id": "wu2007:context:002", "subject": "density-expansion method", "object": "van der Waals' theory of capillarity", "relation": "motivated_by"}
+{"claim_id": "wu2007:context:004", "subject": "Ohta & Kawasaki", "object": "Leibler's theory", "relation": "extends"}
+{"claim_id": "wu2007:context:004", "subject": "vertex functions", "object": "uniform fluid at a macroscopically averaged density", "relation": "derives_from"}
+{"claim_id": "wu2007:findings:002", "subject": "Uneyama-Doi theory", "object": "Flory-Huggins-de Gennes-Lifshitz theory", "relation": "reduces_to"}
+{"claim_id": "wu2007:context:005", "subject": "Chandler and coworkers", "object": "RISM", "relation": "establishes"}
+{"claim_id": "wu2007:context:005", "subject": "PRISM", "object": "RISM", "relation": "extends"}
+{"claim_id": "wu2007:findings:006", "subject": "truncation of the Helmholtz energy after quadratic terms", "object": "a small differential density profile", "relation": "requires"}
+{"claim_id": "wu2007:findings:007", "subject": "TPT1", "object": "multibody-cavity correlation function", "relation": "approximates"}
+{"claim_id": "wu2007:findings:009", "subject": "weighted-density approximation", "object": "polymeric systems", "relation": "establishes"}
+{"claim_id": "wu2007:findings:009", "subject": "weighted-density approximation", "object": "density profiles of hard-sphere chains confined in slit-like pores", "relation": "recovers"}
+{"claim_id": "wu2007:findings:010", "subject": "Parsons-Lee method", "object": "second-order virial expansion", "relation": "extends"}
+{"claim_id": "wu2007:context:008", "subject": "Chan and Finken", "object": "time-dependent density-functional theory (TDDFT)", "relation": "establishes"}
+{"claim_id": "wu2007:context:008", "subject": "time-dependent density-functional theory (TDDFT)", "object": "Hamiltonian of classical fluids", "relation": "derives_from"}
+{"claim_id": "wu2007:context:008", "subject": "time-dependent density-functional theory (TDDFT)", "object": "Liouville equation", "relation": "derives_from"}
+{"claim_id": "wu2007:findings:011", "subject": "generalized diffusion equation", "object": "Brownian dynamics simulations", "relation": "approximates"}
+{"claim_id": "wu2007:findings:014", "subject": "DFT", "object": "freezing of a supercooled liquid into a large number of disordered structures", "relation": "establishes"}
+{"claim_id": "wu2007:findings:014", "subject": "random first-order transition theory", "object": "Lindemann criterion", "relation": "derives_from"}
+{"claim_id": "wu2007:findings:014", "subject": "random first-order transition theory", "object": "Adam-Gibbs theory", "relation": "unifies"}
+{"claim_id": "wu2007:findings:014", "subject": "random first-order transition theory", "object": "Vogel-Fulcher law", "relation": "unifies"}

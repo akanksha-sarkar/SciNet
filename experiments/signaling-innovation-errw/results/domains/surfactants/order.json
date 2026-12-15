@@ -1,0 +1,79 @@
+{
+ "T": 448,
+ "walks": 200,
+ "results": {
+  "cooccurrence/dw=0": {
+   "found_mean": 151.41,
+   "rho_single": -0.02423335122625983,
+   "rho_single_sd": 0.22522825482686082,
+   "rho_expected": -0.11148455648144041,
+   "rho_found_only": 0.024868683560555337,
+   "rho_found_only_sd": 0.3317233208446941,
+   "partial_rho_given_degree": -0.6469695787523106,
+   "overlap_at": {
+    "10": 0.0365,
+    "30": 0.09783333333333333,
+    "100": 0.27247368421052637
+   },
+   "substrate": "cooccurrence",
+   "dw": 0.0,
+   "N": 323
+  },
+  "kg/dw=0": {
+   "found_mean": 55.285,
+   "rho_single": -0.023547544331872193,
+   "rho_single_sd": 0.23338075261248353,
+   "rho_expected": -0.16943221502715194,
+   "rho_found_only": 0.010138389372047427,
+   "rho_found_only_sd": 0.23868644562531882,
+   "partial_rho_given_degree": -0.21483225477247087,
+   "overlap_at": {
+    "10": 0.128,
+    "30": 0.39949748743718594
+   },
+   "substrate": "kg",
+   "dw": 0.0,
+   "N": 75
+  },
+  "cooccurrence/degree": {
+   "substrate": "cooccurrence",
+   "N": 323,
+   "rho_single": 0.30936145777914525,
+   "overlap_at": {
+    "10": 0.09999999999999998,
+    "30": 0.033333333333333326,
+    "100": 0.3400000000000001,
+    "300": 0.9333333333333336
+   }
+  },
+  "cooccurrence/random": {
+   "substrate": "cooccurrence",
+   "N": 323,
+   "rho_single": -0.0064320968662064356,
+   "overlap_at": {
+    "10": 0.041999999999999996,
+    "30": 0.096,
+    "100": 0.3106,
+    "300": 0.9284333333333332
+   }
+  },
+  "kg/degree": {
+   "substrate": "kg",
+   "N": 75,
+   "rho_single": 0.05691322901849217,
+   "overlap_at": {
+    "10": 0.136,
+    "30": 0.4176666666666666
+   }
+  },
+  "kg/random": {
+   "substrate": "kg",
+   "N": 75,
+   "rho_single": -0.01718378378378378,
+   "overlap_at": {
+    "10": 0.12500000000000003,
+    "30": 0.389
+   }
+  }
+ }
+}

@@ -1,0 +1,867 @@
+[
+ {
+  "key": "alexopoulou2001",
+  "year": "2001",
+  "pmid": "0"
+ },
+ {
+  "key": "alfei2019",
+  "year": "2019",
+  "pmid": "1"
+ },
+ {
+  "key": "arpaia2013",
+  "year": "2013",
+  "pmid": "2"
+ },
+ {
+  "key": "baggiolini1998",
+  "year": "1998",
+  "pmid": "3"
+ },
+ {
+  "key": "barber2006",
+  "year": "2006",
+  "pmid": "4"
+ },
+ {
+  "key": "barry2002",
+  "year": "2002",
+  "pmid": "5"
+ },
+ {
+  "key": "bazan1997",
+  "year": "1997",
+  "pmid": "6"
+ },
+ {
+  "key": "belkaid2014",
+  "year": "2014",
+  "pmid": "7"
+ },
+ {
+  "key": "bernink2013",
+  "year": "2013",
+  "pmid": "8"
+ },
+ {
+  "key": "brown1993",
+  "year": "1993",
+  "pmid": "9"
+ },
+ {
+  "key": "broz2016",
+  "year": "2016",
+  "pmid": "10"
+ },
+ {
+  "key": "broz2020",
+  "year": "2020",
+  "pmid": "11"
+ },
+ {
+  "key": "buonocore2010",
+  "year": "2010",
+  "pmid": "12"
+ },
+ {
+  "key": "carswell1975",
+  "year": "1975",
+  "pmid": "13"
+ },
+ {
+  "key": "cella1999",
+  "year": "1999",
+  "pmid": "14"
+ },
+ {
+  "key": "cella2009",
+  "year": "2009",
+  "pmid": "15"
+ },
+ {
+  "key": "chang2013",
+  "year": "2013",
+  "pmid": "16"
+ },
+ {
+  "key": "chen2003",
+  "year": "2003",
+  "pmid": "17"
+ },
+ {
+  "key": "chen2010",
+  "year": "2010",
+  "pmid": "18"
+ },
+ {
+  "key": "chen2016",
+  "year": "2016",
+  "pmid": "19"
+ },
+ {
+  "key": "cheng2014",
+  "year": "2014",
+  "pmid": "20"
+ },
+ {
+  "key": "collison2007",
+  "year": "2007",
+  "pmid": "21"
+ },
+ {
+  "key": "courtney2018",
+  "year": "2018",
+  "pmid": "22"
+ },
+ {
+  "key": "crotty2014",
+  "year": "2014",
+  "pmid": "23"
+ },
+ {
+  "key": "curotto2009",
+  "year": "2009",
+  "pmid": "24"
+ },
+ {
+  "key": "cyster2019",
+  "year": "2019",
+  "pmid": "25"
+ },
+ {
+  "key": "dardalhon2008",
+  "year": "2008",
+  "pmid": "26"
+ },
+ {
+  "key": "davis2006",
+  "year": "2006",
+  "pmid": "27"
+ },
+ {
+  "key": "dent1997",
+  "year": "1997",
+  "pmid": "28"
+ },
+ {
+  "key": "di2007",
+  "year": "2007",
+  "pmid": "29"
+ },
+ {
+  "key": "diebold2004",
+  "year": "2004",
+  "pmid": "30"
+ },
+ {
+  "key": "dominguezsola2012",
+  "year": "2012",
+  "pmid": "31"
+ },
+ {
+  "key": "duhen2009",
+  "year": "2009",
+  "pmid": "32"
+ },
+ {
+  "key": "farrar1993",
+  "year": "1993",
+  "pmid": "33"
+ },
+ {
+  "key": "fernandesalnemri2009",
+  "year": "2009",
+  "pmid": "34"
+ },
+ {
+  "key": "fiorentino1989",
+  "year": "1989",
+  "pmid": "35"
+ },
+ {
+  "key": "fitzgerald2003",
+  "year": "2003",
+  "pmid": "36"
+ },
+ {
+  "key": "fontenot2003",
+  "year": "2003",
+  "pmid": "37"
+ },
+ {
+  "key": "freeman2000",
+  "year": "2000",
+  "pmid": "38"
+ },
+ {
+  "key": "gaboriaurouthiau2009",
+  "year": "2009",
+  "pmid": "39"
+ },
+ {
+  "key": "groom2012",
+  "year": "2012",
+  "pmid": "40"
+ },
+ {
+  "key": "gross2006",
+  "year": "2006",
+  "pmid": "41"
+ },
+ {
+  "key": "guermonprez2003",
+  "year": "2003",
+  "pmid": "42"
+ },
+ {
+  "key": "guilliams2014",
+  "year": "2014",
+  "pmid": "43"
+ },
+ {
+  "key": "guilliams2020",
+  "year": "2020",
+  "pmid": "44"
+ },
+ {
+  "key": "guilliams2022",
+  "year": "2022",
+  "pmid": "45"
+ },
+ {
+  "key": "harrington2005",
+  "year": "2005",
+  "pmid": "46"
+ },
+ {
+  "key": "hayashi2001",
+  "year": "2001",
+  "pmid": "47"
+ },
+ {
+  "key": "hildner2008",
+  "year": "2008",
+  "pmid": "48"
+ },
+ {
+  "key": "hooper2012",
+  "year": "2012",
+  "pmid": "49"
+ },
+ {
+  "key": "hsieh1993",
+  "year": "1993",
+  "pmid": "50"
+ },
+ {
+  "key": "hughes2018",
+  "year": "2018",
+  "pmid": "51"
+ },
+ {
+  "key": "intlekofer2005",
+  "year": "2005",
+  "pmid": "52"
+ },
+ {
+  "key": "isakov2002",
+  "year": "2002",
+  "pmid": "53"
+ },
+ {
+  "key": "ishikawa2008",
+  "year": "2008",
+  "pmid": "54"
+ },
+ {
+  "key": "ivanov2006",
+  "year": "2006",
+  "pmid": "55"
+ },
+ {
+  "key": "jameson2002",
+  "year": "2002",
+  "pmid": "56"
+ },
+ {
+  "key": "jameson2018",
+  "year": "2018",
+  "pmid": "57"
+ },
+ {
+  "key": "jenkins2011",
+  "year": "2011",
+  "pmid": "58"
+ },
+ {
+  "key": "joffre2012",
+  "year": "2012",
+  "pmid": "59"
+ },
+ {
+  "key": "johnston2009",
+  "year": "2009",
+  "pmid": "60"
+ },
+ {
+  "key": "josefowicz2012",
+  "year": "2012",
+  "pmid": "61"
+ },
+ {
+  "key": "june1990",
+  "year": "1990",
+  "pmid": "62"
+ },
+ {
+  "key": "kaech2002",
+  "year": "2002",
+  "pmid": "63"
+ },
+ {
+  "key": "kaech2012",
+  "year": "2012",
+  "pmid": "64"
+ },
+ {
+  "key": "kallies2009",
+  "year": "2009",
+  "pmid": "65"
+ },
+ {
+  "key": "kanaya2012",
+  "year": "2012",
+  "pmid": "66"
+ },
+ {
+  "key": "kastenmller2012",
+  "year": "2012",
+  "pmid": "67"
+ },
+ {
+  "key": "kastenmller2013",
+  "year": "2013",
+  "pmid": "68"
+ },
+ {
+  "key": "kato2006",
+  "year": "2006",
+  "pmid": "69"
+ },
+ {
+  "key": "kawai2010",
+  "year": "2010",
+  "pmid": "70"
+ },
+ {
+  "key": "kayagaki2011",
+  "year": "2011",
+  "pmid": "71"
+ },
+ {
+  "key": "kayagaki2015",
+  "year": "2015",
+  "pmid": "72"
+ },
+ {
+  "key": "keir2008",
+  "year": "2008",
+  "pmid": "73"
+ },
+ {
+  "key": "khan2019",
+  "year": "2019",
+  "pmid": "74"
+ },
+ {
+  "key": "kim2005",
+  "year": "2005",
+  "pmid": "75"
+ },
+ {
+  "key": "klein2006",
+  "year": "2006",
+  "pmid": "76"
+ },
+ {
+  "key": "klein2014",
+  "year": "2014",
+  "pmid": "77"
+ },
+ {
+  "key": "klose2014",
+  "year": "2014",
+  "pmid": "78"
+ },
+ {
+  "key": "kolaczkowska2013",
+  "year": "2013",
+  "pmid": "79"
+ },
+ {
+  "key": "kono2008",
+  "year": "2008",
+  "pmid": "80"
+ },
+ {
+  "key": "korn2007",
+  "year": "2007",
+  "pmid": "81"
+ },
+ {
+  "key": "korn2009",
+  "year": "2009",
+  "pmid": "82"
+ },
+ {
+  "key": "kotenko2003",
+  "year": "2003",
+  "pmid": "83"
+ },
+ {
+  "key": "krummel1995",
+  "year": "1995",
+  "pmid": "84"
+ },
+ {
+  "key": "lawrence1991",
+  "year": "1991",
+  "pmid": "85"
+ },
+ {
+  "key": "le1990",
+  "year": "1990",
+  "pmid": "86"
+ },
+ {
+  "key": "leal2021",
+  "year": "2021",
+  "pmid": "87"
+ },
+ {
+  "key": "lee2009",
+  "year": "2009",
+  "pmid": "88"
+ },
+ {
+  "key": "levy2001",
+  "year": "2001",
+  "pmid": "89"
+ },
+ {
+  "key": "ley2007",
+  "year": "2007",
+  "pmid": "90"
+ },
+ {
+  "key": "lmmermann2013",
+  "year": "2013",
+  "pmid": "91"
+ },
+ {
+  "key": "mackay2013",
+  "year": "2013",
+  "pmid": "92"
+ },
+ {
+  "key": "mangan2006",
+  "year": "2006",
+  "pmid": "93"
+ },
+ {
+  "key": "mariathasan2006",
+  "year": "2006",
+  "pmid": "94"
+ },
+ {
+  "key": "martinon2006",
+  "year": "2006",
+  "pmid": "95"
+ },
+ {
+  "key": "massonibadosa2024",
+  "year": "2024",
+  "pmid": "96"
+ },
+ {
+  "key": "medzhitov1998",
+  "year": "1998",
+  "pmid": "97"
+ },
+ {
+  "key": "medzhitov2008",
+  "year": "2008",
+  "pmid": "98"
+ },
+ {
+  "key": "merle2015",
+  "year": "2015",
+  "pmid": "99"
+ },
+ {
+  "key": "mesin2016",
+  "year": "2016",
+  "pmid": "100"
+ },
+ {
+  "key": "michelucci2013",
+  "year": "2013",
+  "pmid": "101"
+ },
+ {
+  "key": "mills2016",
+  "year": "2016",
+  "pmid": "102"
+ },
+ {
+  "key": "mller1993",
+  "year": "1993",
+  "pmid": "103"
+ },
+ {
+  "key": "mondor2019",
+  "year": "2019",
+  "pmid": "104"
+ },
+ {
+  "key": "moore1993",
+  "year": "1993",
+  "pmid": "105"
+ },
+ {
+  "key": "moro2010",
+  "year": "2010",
+  "pmid": "106"
+ },
+ {
+  "key": "mowat2014",
+  "year": "2014",
+  "pmid": "107"
+ },
+ {
+  "key": "muramatsu1999",
+  "year": "1999",
+  "pmid": "108"
+ },
+ {
+  "key": "murphy2002",
+  "year": "2002",
+  "pmid": "109"
+ },
+ {
+  "key": "murray2014",
+  "year": "2014",
+  "pmid": "110"
+ },
+ {
+  "key": "naik2012",
+  "year": "2012",
+  "pmid": "111"
+ },
+ {
+  "key": "neefjes2011",
+  "year": "2011",
+  "pmid": "112"
+ },
+ {
+  "key": "neill2010",
+  "year": "2010",
+  "pmid": "113"
+ },
+ {
+  "key": "nurieva2008",
+  "year": "2008",
+  "pmid": "114"
+ },
+ {
+  "key": "nurieva2009",
+  "year": "2009",
+  "pmid": "115"
+ },
+ {
+  "key": "nutt2015",
+  "year": "2015",
+  "pmid": "116"
+ },
+ {
+  "key": "oneill2016",
+  "year": "2016",
+  "pmid": "117"
+ },
+ {
+  "key": "park2005",
+  "year": "2005",
+  "pmid": "118"
+ },
+ {
+  "key": "pereira2009",
+  "year": "2009",
+  "pmid": "119"
+ },
+ {
+  "key": "peterson2014",
+  "year": "2014",
+  "pmid": "120"
+ },
+ {
+  "key": "qureshi2011",
+  "year": "2011",
+  "pmid": "121"
+ },
+ {
+  "key": "rao1997",
+  "year": "1997",
+  "pmid": "122"
+ },
+ {
+  "key": "ricklin2010",
+  "year": "2010",
+  "pmid": "123"
+ },
+ {
+  "key": "rodda2018",
+  "year": "2018",
+  "pmid": "124"
+ },
+ {
+  "key": "scaffidi2002",
+  "year": "2002",
+  "pmid": "125"
+ },
+ {
+  "key": "schenkel2013",
+  "year": "2013",
+  "pmid": "126"
+ },
+ {
+  "key": "schwartz2003",
+  "year": "2003",
+  "pmid": "127"
+ },
+ {
+  "key": "serhan2000",
+  "year": "2000",
+  "pmid": "128"
+ },
+ {
+  "key": "serhan2002",
+  "year": "2002",
+  "pmid": "129"
+ },
+ {
+  "key": "serwold2002",
+  "year": "2002",
+  "pmid": "130"
+ },
+ {
+  "key": "seth2005",
+  "year": "2005",
+  "pmid": "131"
+ },
+ {
+  "key": "sheppard2003",
+  "year": "2003",
+  "pmid": "132"
+ },
+ {
+  "key": "shi2015",
+  "year": "2015",
+  "pmid": "133"
+ },
+ {
+  "key": "smith2013",
+  "year": "2013",
+  "pmid": "134"
+ },
+ {
+  "key": "smithgarvin2009",
+  "year": "2009",
+  "pmid": "135"
+ },
+ {
+  "key": "sonnenberg2012",
+  "year": "2012",
+  "pmid": "136"
+ },
+ {
+  "key": "stark2012",
+  "year": "2012",
+  "pmid": "137"
+ },
+ {
+  "key": "stavnezer2008",
+  "year": "2008",
+  "pmid": "138"
+ },
+ {
+  "key": "straus1992",
+  "year": "1992",
+  "pmid": "139"
+ },
+ {
+  "key": "sun2013",
+  "year": "2013",
+  "pmid": "140"
+ },
+ {
+  "key": "sung2012",
+  "year": "2012",
+  "pmid": "141"
+ },
+ {
+  "key": "surh2008",
+  "year": "2008",
+  "pmid": "142"
+ },
+ {
+  "key": "swanson2019",
+  "year": "2019",
+  "pmid": "143"
+ },
+ {
+  "key": "taga1989",
+  "year": "1989",
+  "pmid": "144"
+ },
+ {
+  "key": "takeuchi2010",
+  "year": "2010",
+  "pmid": "145"
+ },
+ {
+  "key": "tannahill2013",
+  "year": "2013",
+  "pmid": "146"
+ },
+ {
+  "key": "tivol1995",
+  "year": "1995",
+  "pmid": "147"
+ },
+ {
+  "key": "trapani2002",
+  "year": "2002",
+  "pmid": "148"
+ },
+ {
+  "key": "turner1994",
+  "year": "1994",
+  "pmid": "149"
+ },
+ {
+  "key": "uderhardt2019",
+  "year": "2019",
+  "pmid": "150"
+ },
+ {
+  "key": "vaishnava2008",
+  "year": "2008",
+  "pmid": "151"
+ },
+ {
+  "key": "veldhoen2006",
+  "year": "2006",
+  "pmid": "152"
+ },
+ {
+  "key": "veldhoen2008",
+  "year": "2008",
+  "pmid": "153"
+ },
+ {
+  "key": "victora2012",
+  "year": "2012",
+  "pmid": "154"
+ },
+ {
+  "key": "vignali2008",
+  "year": "2008",
+  "pmid": "155"
+ },
+ {
+  "key": "villarino2017",
+  "year": "2017",
+  "pmid": "156"
+ },
+ {
+  "key": "wang2004",
+  "year": "2004",
+  "pmid": "157"
+ },
+ {
+  "key": "wang2011",
+  "year": "2011",
+  "pmid": "158"
+ },
+ {
+  "key": "wearsch2008",
+  "year": "2008",
+  "pmid": "159"
+ },
+ {
+  "key": "weiss1994",
+  "year": "1994",
+  "pmid": "160"
+ },
+ {
+  "key": "wherry2003",
+  "year": "2003",
+  "pmid": "161"
+ },
+ {
+  "key": "yablonski1998",
+  "year": "1998",
+  "pmid": "162"
+ },
+ {
+  "key": "yamamoto2003",
+  "year": "2003",
+  "pmid": "163"
+ },
+ {
+  "key": "yoneyama2004",
+  "year": "2004",
+  "pmid": "164"
+ },
+ {
+  "key": "york2002",
+  "year": "2002",
+  "pmid": "165"
+ },
+ {
+  "key": "yu2009",
+  "year": "2009",
+  "pmid": "166"
+ },
+ {
+  "key": "zhao2011",
+  "year": "2011",
+  "pmid": "167"
+ },
+ {
+  "key": "zhou2007",
+  "year": "2007",
+  "pmid": "168"
+ },
+ {
+  "key": "zhou2009",
+  "year": "2009",
+  "pmid": "169"
+ },
+ {
+  "key": "zhou2010",
+  "year": "2010",
+  "pmid": "170"
+ },
+ {
+  "key": "zhu2008",
+  "year": "2008",
+  "pmid": "171"
+ },
+ {
+  "key": "zhu2010",
+  "year": "2010",
+  "pmid": "172"
+ }
+]

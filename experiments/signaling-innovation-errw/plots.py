@@ -113,13 +113,21 @@ def fig_heaps(with_rw: bool = True):
     f = fit["cooccurrence/distinct/early"]
     t = np.arange(1, T + 1)
     fig, ax = plt.subplots(figsize=(5, 3.6))
-    ax.loglog(t, S, color=INK, label=f"literature (β = {t1['sequences']['distinct']['beta']['full']:.2f})")
     if with_rw:
+        ax.loglog(t, S, color=INK, label=f"literature (β = {t1['sequences']['distinct']['beta']['full']:.2f})")
         rw, _ = errw.simulate(errw.Graph(len(labels), edges), T, 0.0, run.REPS, 3)
         ax.loglog(t, rw, color=BLUE, label="random walk, δw = 0")
-    ax.loglog(t, f["S_mean"], color=ORANGE if with_rw else BLUE, label=f"ERRW, δw* = {f['dw']:.3g}")
-    ax.axvline(1000, color=NEUTRAL, lw=1, ls=":")
-    ax.text(1050, 3, "early-fit\nwindow ends", color=INK2, fontsize=8)
+        ax.loglog(t, f["S_mean"], color=ORANGE, label=f"ERRW, δw* = {f['dw']:.3g}")
+        ax.axvline(1000, color=NEUTRAL, lw=1, ls=":")
+        ax.text(1050, 3, "early-fit\nwindow ends", color=INK2, fontsize=8)
+    else:
+        # beta on the shaded early-fit window t in [10, 1000], the window dw* was fitted on
+        early = common.early_t()
+        ax.axvspan(10, early, color=GRID, alpha=0.45, lw=0, zorder=0)
+        ax.text(np.sqrt(10 * early), 1.25, "early-fit window", color=INK2, fontsize=8, ha="center")
+        ax.loglog(t, S, color=INK, label=f"literature (β = {errw.fit_beta(S.astype(float), 10, early):.3f})")
+        b = errw.fit_beta(np.array(f["S_mean"]), 10, early)
+        ax.loglog(t, f["S_mean"], color=BLUE, label=f"ERRW (β = {b:.3f}), δw* = {f['dw']:.3g}")
     ax.axhline(len(labels), color=NEUTRAL, lw=1, ls=":")
     ax.text(150, len(labels) * 1.12, f"N = {len(labels):,} (network size)", color=INK2, fontsize=8)
     ax.set_xlabel("t (concept tokens / walk steps)")
